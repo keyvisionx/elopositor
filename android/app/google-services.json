@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1084085759237",
+    "project_id": "elopositor-leo",
+    "storage_bucket": "elopositor-leo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1084085759237:android:7c4b8609903d8c724f9b6c",
+        "android_client_info": {
+          "package_name": "com.leo.elopositor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnh1gowNmveA3qMJ-SSPu63tFsC6tyGQc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

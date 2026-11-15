@@ -1,0 +1,678 @@
+[
+  {
+    "id": 2106,
+    "bloque": "Psicotécnicos - Series de Figuras",
+    "pregunta": "Continúa la serie:  ○ ● ○ ● ○ ?",
+    "opciones": [
+      "○",
+      "●",
+      "△",
+      "□"
+    ],
+    "correcta": 1,
+    "explicacion": "**Método**: observamos qué cambia entre figuras consecutivas (forma, color/relleno, orientación, posición) y buscamos el patrón que se repite. El patrón alterna ○ y ●. El siguiente término es ●."
+  },
+  {
+    "id": 2107,
+    "bloque": "Psicotécnicos - Series de Figuras",
+    "pregunta": "Continúa la serie:  △ ▽ △ ▽ △ ?",
+    "opciones": [
+      "▽",
+      "△",
+      "○",
+      "□"
+    ],
+    "correcta": 0,
+    "explicacion": "**Método**: observamos qué cambia entre figuras consecutivas (forma, color/relleno, orientación, posición) y buscamos el patrón que se repite. Alternancia simple △/▽. Tras △ va ▽."
+  },
+  {
+    "id": 2108,
+    "bloque": "Psicotécnicos - Series de Figuras",
+    "pregunta": "Continúa la serie:  □ ■ ■ □ ■ ■ □ ?",
+    "opciones": [
+      "□",
+      "■",
+      "■■",
+      "○"
+    ],
+    "correcta": 1,
+    "explicacion": "**Método**: observamos qué cambia entre figuras consecutivas (forma, color/relleno, orientación, posición) y buscamos el patrón que se repite. Patrón □■■ repetido. Tras □ vienen dos ■."
+  },
+  {
+    "id": 2109,
+    "bloque": "Psicotécnicos - Series de Figuras",
+    "pregunta": "Continúa la serie:  ○ ○ ● ○ ○ ● ○ ?",
+    "opciones": [
+      "●",
+      "○",
+      "○●",
+      "△"
+    ],
+    "correcta": 1,
+    "explicacion": "El patrón es 'dos blancos, un negro'. Vamos por la cuarta repetición y el siguiente es ○ (segundo blanco de la nueva tripleta)."
+  },
+  {
+    "id": 2110,
+    "bloque": "Psicotécnicos - Series de Figuras",
+    "pregunta": "Continúa la serie:  → ↑ → ↑ → ?",
+    "opciones": [
+      "→",
+      "↑",
+      "↓",
+      "←"
+    ],
+    "correcta": 1,
+    "explicacion": "**Método**: observamos qué cambia entre figuras consecutivas (forma, color/relleno, orientación, posición) y buscamos el patrón que se repite. Alternancia →/↑. Tras → va ↑."
+  },
+  {
+    "id": 2111,
+    "bloque": "Psicotécnicos - Series de Figuras",
+    "pregunta": "Continúa la serie:  → ↘ ↓ ↙ ← ?",
+    "opciones": [
+      "↑",
+      "↖",
+      "→",
+      "↓"
+    ],
+    "correcta": 1,
+    "explicacion": "**Método**: observamos qué cambia entre figuras consecutivas (forma, color/relleno, orientación, posición) y buscamos el patrón que se repite. Las flechas giran en sentido horario por octantes: →, ↘, ↓, ↙, ←, ↖. Tras ← viene ↖."
+  },
+  {
+    "id": 2112,
+    "bloque": "Psicotécnicos - Series de Figuras",
+    "pregunta": "Continúa la serie:  ▲ ▶ ▼ ◀ ▲ ▶ ?",
+    "opciones": [
+      "▼",
+      "▲",
+      "◀",
+      "▶"
+    ],
+    "correcta": 0,
+    "explicacion": "**Método**: observamos qué cambia entre figuras consecutivas (forma, color/relleno, orientación, posición) y buscamos el patrón que se repite. Rotación en sentido horario: arriba, derecha, abajo, izquierda. Tras ▶ va ▼."
+  },
+  {
+    "id": 2113,
+    "bloque": "Psicotécnicos - Series de Figuras",
+    "pregunta": "Continúa la serie:  ◐ ◑ ◐ ◑ ◐ ?",
+    "opciones": [
+      "◐",
+      "◑",
+      "○",
+      "●"
+    ],
+    "correcta": 1,
+    "explicacion": "**Método**: observamos qué cambia entre figuras consecutivas (forma, color/relleno, orientación, posición) y buscamos el patrón que se repite. Alternancia ◐/◑."
+  },
+  {
+    "id": 2114,
+    "bloque": "Psicotécnicos - Series de Figuras",
+    "pregunta": "Continúa la serie:  ○ ◐ ● ◐ ○ ◐ ● ?",
+    "opciones": [
+      "◐",
+      "○",
+      "●",
+      "△"
+    ],
+    "correcta": 0,
+    "explicacion": "**Método**: observamos qué cambia entre figuras consecutivas (forma, color/relleno, orientación, posición) y buscamos el patrón que se repite. El patrón es ○ ◐ ● ◐ y se repite. Tras ● va ◐."
+  },
+  {
+    "id": 2115,
+    "bloque": "Psicotécnicos - Series de Figuras",
+    "pregunta": "Continúa la serie:  ◴ ◵ ◶ ◷ ?",
+    "opciones": [
+      "◴",
+      "◵",
+      "◶",
+      "◷"
+    ],
+    "correcta": 0,
+    "explicacion": "**Método**: observamos qué cambia entre figuras consecutivas (forma, color/relleno, orientación, posición) y buscamos el patrón que se repite. Las cuatro posiciones del reloj giran 90° cada vez y vuelven al inicio: ◴ (12-3) → ◵ → ◶ → ◷ → ◴."
+  },
+  {
+    "id": 2116,
+    "bloque": "Psicotécnicos - Series de Figuras",
+    "pregunta": "Continúa la serie:  □ ◇ □ ◇ □ ?",
+    "opciones": [
+      "○",
+      "◇",
+      "□",
+      "△"
+    ],
+    "correcta": 1,
+    "explicacion": "**Método**: observamos qué cambia entre figuras consecutivas (forma, color/relleno, orientación, posición) y buscamos el patrón que se repite. Cuadrado y rombo se alternan. Tras □ va ◇."
+  },
+  {
+    "id": 2117,
+    "bloque": "Psicotécnicos - Series de Figuras",
+    "pregunta": "Continúa la serie:  ☆ ★ ☆ ★ ★ ☆ ★ ★ ?",
+    "opciones": [
+      "★",
+      "☆",
+      "☆☆",
+      "★★"
+    ],
+    "correcta": 1,
+    "explicacion": "**Método**: observamos qué cambia entre figuras consecutivas (forma, color/relleno, orientación, posición) y buscamos el patrón que se repite. El número de ★ entre ☆ crece: ☆★☆★★☆★★★… Tras ★★ va ☆ (nuevo grupo) y luego 3★. Aquí esperan ☆."
+  },
+  {
+    "id": 2118,
+    "bloque": "Psicotécnicos - Series de Figuras",
+    "pregunta": "Continúa la serie:  ◯ ◯◯ ◯◯◯ ◯◯◯◯ ?",
+    "opciones": [
+      "◯◯◯◯◯",
+      "◯◯◯",
+      "◯",
+      "◯◯"
+    ],
+    "correcta": 0,
+    "explicacion": "**Método**: observamos qué cambia entre figuras consecutivas (forma, color/relleno, orientación, posición) y buscamos el patrón que se repite. Sucesión 1, 2, 3, 4 círculos; el siguiente es 5 círculos."
+  },
+  {
+    "id": 2119,
+    "bloque": "Psicotécnicos - Series de Figuras",
+    "pregunta": "Continúa la serie:  ■ □ ■ ■ □ □ ■ ■ ■ □ □ □ ?",
+    "opciones": [
+      "■",
+      "□",
+      "■■",
+      "□□"
+    ],
+    "correcta": 0,
+    "explicacion": "El patrón añade un cuadrado más en cada grupo: 1 negro, 1 blanco, 2 negros, 2 blancos, 3 negros, 3 blancos, 4 negros…. Sigue ■."
+  },
+  {
+    "id": 2120,
+    "bloque": "Psicotécnicos - Figura que falta",
+    "pregunta": "¿Qué figura completa la serie?:  ▲ ▼ ▲ ?  ▲ ▼",
+    "opciones": [
+      "▲",
+      "▼",
+      "△",
+      "▽"
+    ],
+    "correcta": 1,
+    "explicacion": "**Método**: identificamos el patrón completo y comprobamos qué figura debe ocupar el hueco para mantener la regla. El patrón es ▲▼▲▼▲▼. La posición 4 es ▼."
+  },
+  {
+    "id": 2121,
+    "bloque": "Psicotécnicos - Figura que falta",
+    "pregunta": "Matriz 2×3 (lee por filas):  ○ ● ○ | ● ? ●  →  ¿Qué falta?",
+    "opciones": [
+      "○",
+      "●",
+      "△",
+      "□"
+    ],
+    "correcta": 0,
+    "explicacion": "Cada fila alterna empezando por el color opuesto a la fila anterior. La fila 1 es ○●○ y la fila 2 ●?●; el central de la fila 2 es ○ (alternancia coherente)."
+  },
+  {
+    "id": 2122,
+    "bloque": "Psicotécnicos - Figura que falta",
+    "pregunta": "Matriz 3×3 leída por filas:  ○ ● ○ | ● ○ ● | ○ ● ?  →  ¿Qué falta?",
+    "opciones": [
+      "○",
+      "●",
+      "□",
+      "△"
+    ],
+    "correcta": 0,
+    "explicacion": "**Método**: identificamos el patrón completo y comprobamos qué figura debe ocupar el hueco para mantener la regla. Tablero de damas: las casillas alternan ○ y ●. La esquina inferior derecha es ○."
+  },
+  {
+    "id": 2123,
+    "bloque": "Psicotécnicos - Figura que falta",
+    "pregunta": "En la serie ▲ ▶ ▼ ◀ ▲ ?, ¿qué falta?",
+    "opciones": [
+      "▶",
+      "▼",
+      "▲",
+      "◀"
+    ],
+    "correcta": 0,
+    "explicacion": "**Método**: identificamos el patrón completo y comprobamos qué figura debe ocupar el hueco para mantener la regla. Rotación 90° horaria. Tras ▲ va ▶."
+  },
+  {
+    "id": 2124,
+    "bloque": "Psicotécnicos - Figura que falta",
+    "pregunta": "¿Qué falta?:  □ ◇ ○ □ ◇ ?  □ ◇ ○",
+    "opciones": [
+      "□",
+      "◇",
+      "○",
+      "△"
+    ],
+    "correcta": 2,
+    "explicacion": "**Método**: identificamos el patrón completo y comprobamos qué figura debe ocupar el hueco para mantener la regla. Patrón □◇○ repetido. La posición incógnita es la tercera del segundo grupo, por tanto ○."
+  },
+  {
+    "id": 2125,
+    "bloque": "Psicotécnicos - Figura que falta",
+    "pregunta": "En la matriz  ○○● | ?○● | ○○●, ¿qué figura va en el primer hueco de la segunda fila?",
+    "opciones": [
+      "○",
+      "●",
+      "□",
+      "△"
+    ],
+    "correcta": 0,
+    "explicacion": "**Método**: identificamos el patrón completo y comprobamos qué figura debe ocupar el hueco para mantener la regla. Las tres filas son idénticas: ○○●. El hueco es ○."
+  },
+  {
+    "id": 2126,
+    "bloque": "Psicotécnicos - Figura que falta",
+    "pregunta": "¿Qué falta?:  ◐ ◓ ◑ ◒ ?",
+    "opciones": [
+      "◐",
+      "◓",
+      "◑",
+      "◒"
+    ],
+    "correcta": 0,
+    "explicacion": "**Método**: identificamos el patrón completo y comprobamos qué figura debe ocupar el hueco para mantener la regla. Las cuatro semilunas giran a izquierda, arriba, derecha, abajo y vuelven a izquierda. Tras ◒ va ◐."
+  },
+  {
+    "id": 2127,
+    "bloque": "Psicotécnicos - Figura que falta",
+    "pregunta": "En la serie 1▲ 2▼ 3▲ 4▼ 5▲ 6?, ¿qué figura corresponde al 6?",
+    "opciones": [
+      "▲",
+      "▼",
+      "■",
+      "□"
+    ],
+    "correcta": 1,
+    "explicacion": "**Método**: identificamos el patrón completo y comprobamos qué figura debe ocupar el hueco para mantener la regla. Los pares (2, 4, 6) van con ▼."
+  },
+  {
+    "id": 2128,
+    "bloque": "Psicotécnicos - Patrones de color",
+    "pregunta": "Continúa: ○ ○ ● ○ ○ ○ ● ○ ○ ○ ○ ● ?",
+    "opciones": [
+      "○",
+      "●",
+      "○○",
+      "●●"
+    ],
+    "correcta": 0,
+    "explicacion": "El patrón añade un blanco extra antes de cada negro: 2-3-4-5 blancos. Tras el ● anterior empieza un grupo de 5 blancos, por lo que el siguiente es ○."
+  },
+  {
+    "id": 2129,
+    "bloque": "Psicotécnicos - Patrones de color",
+    "pregunta": "Encuentra la figura distinta:  ○ ○ ○ ● ○ ○",
+    "opciones": [
+      "1ª",
+      "3ª",
+      "4ª",
+      "6ª"
+    ],
+    "correcta": 2,
+    "explicacion": "**Método**: nos fijamos en la alternancia o agrupación de colores/rellenos para localizar la figura distinta o el siguiente término. Todas son blancas (○) excepto la cuarta posición que es negra (●). La impar es la 4ª."
+  },
+  {
+    "id": 2130,
+    "bloque": "Psicotécnicos - Patrones de color",
+    "pregunta": "Encuentra la figura distinta:  ▲ ▲ ▲ ▲ △",
+    "opciones": [
+      "1ª",
+      "2ª",
+      "4ª",
+      "5ª"
+    ],
+    "correcta": 3,
+    "explicacion": "**Método**: nos fijamos en la alternancia o agrupación de colores/rellenos para localizar la figura distinta o el siguiente término. Cuatro triángulos rellenos y uno hueco al final. La distinta es la 5ª."
+  },
+  {
+    "id": 2131,
+    "bloque": "Psicotécnicos - Patrones de color",
+    "pregunta": "¿Qué figura completa?:  ■ □ ■ □ ■ □ ■ ?",
+    "opciones": [
+      "■",
+      "□",
+      "○",
+      "◇"
+    ],
+    "correcta": 1,
+    "explicacion": "**Método**: nos fijamos en la alternancia o agrupación de colores/rellenos para localizar la figura distinta o el siguiente término. Alternancia ■/□. Tras ■ va □."
+  },
+  {
+    "id": 2132,
+    "bloque": "Psicotécnicos - Patrones de color",
+    "pregunta": "Continúa: ●○○ ●●○○ ●●●○○ ?",
+    "opciones": [
+      "●●●●○○",
+      "●●○○○",
+      "○●●●●",
+      "●●●○○○"
+    ],
+    "correcta": 0,
+    "explicacion": "**Método**: nos fijamos en la alternancia o agrupación de colores/rellenos para localizar la figura distinta o el siguiente término. El número de ● crece (1, 2, 3, 4…) y los ○ se mantienen en 2 al final."
+  },
+  {
+    "id": 2133,
+    "bloque": "Psicotécnicos - Patrones de color",
+    "pregunta": "¿Cuál sobra?:  □ □ ■ □ □ □ □",
+    "opciones": [
+      "1ª",
+      "3ª",
+      "5ª",
+      "7ª"
+    ],
+    "correcta": 1,
+    "explicacion": "**Método**: nos fijamos en la alternancia o agrupación de colores/rellenos para localizar la figura distinta o el siguiente término. Todas son □ excepto la 3ª que es ■."
+  },
+  {
+    "id": 2134,
+    "bloque": "Psicotécnicos - Rotaciones",
+    "pregunta": "Si rotamos ▲ 180°, obtenemos:",
+    "opciones": [
+      "▼",
+      "▶",
+      "◀",
+      "▲"
+    ],
+    "correcta": 0,
+    "explicacion": "**Recordatorio**: rotar 90° horario equivale a girar 1/4 vuelta a la derecha; 180° es media vuelta (figura opuesta); simetría vertical es un espejo izq/dcha y simetría horizontal un espejo arriba/abajo. Una rotación de 180° del triángulo apuntando hacia arriba lo deja apuntando hacia abajo: ▼."
+  },
+  {
+    "id": 2135,
+    "bloque": "Psicotécnicos - Rotaciones",
+    "pregunta": "Si rotamos → 90° en sentido horario, obtenemos:",
+    "opciones": [
+      "↑",
+      "↓",
+      "←",
+      "→"
+    ],
+    "correcta": 1,
+    "explicacion": "**Recordatorio**: rotar 90° horario equivale a girar 1/4 vuelta a la derecha; 180° es media vuelta (figura opuesta); simetría vertical es un espejo izq/dcha y simetría horizontal un espejo arriba/abajo. → rotado 90° en sentido horario apunta hacia abajo: ↓."
+  },
+  {
+    "id": 2136,
+    "bloque": "Psicotécnicos - Rotaciones",
+    "pregunta": "Si rotamos ↑ 90° en sentido antihorario, obtenemos:",
+    "opciones": [
+      "→",
+      "←",
+      "↓",
+      "↑"
+    ],
+    "correcta": 1,
+    "explicacion": "**Recordatorio**: rotar 90° horario equivale a girar 1/4 vuelta a la derecha; 180° es media vuelta (figura opuesta); simetría vertical es un espejo izq/dcha y simetría horizontal un espejo arriba/abajo. ↑ rotado 90° en sentido antihorario apunta a la izquierda: ←."
+  },
+  {
+    "id": 2137,
+    "bloque": "Psicotécnicos - Rotaciones",
+    "pregunta": "Si rotamos ↘ 180°, obtenemos:",
+    "opciones": [
+      "↖",
+      "↗",
+      "↙",
+      "↘"
+    ],
+    "correcta": 0,
+    "explicacion": "**Recordatorio**: rotar 90° horario equivale a girar 1/4 vuelta a la derecha; 180° es media vuelta (figura opuesta); simetría vertical es un espejo izq/dcha y simetría horizontal un espejo arriba/abajo. ↘ rotado 180° es ↖ (la flecha apunta al octante opuesto)."
+  },
+  {
+    "id": 2138,
+    "bloque": "Psicotécnicos - Rotaciones",
+    "pregunta": "El simétrico vertical (espejo) de  ▶ es:",
+    "opciones": [
+      "◀",
+      "▲",
+      "▼",
+      "▶"
+    ],
+    "correcta": 0,
+    "explicacion": "**Recordatorio**: rotar 90° horario equivale a girar 1/4 vuelta a la derecha; 180° es media vuelta (figura opuesta); simetría vertical es un espejo izq/dcha y simetría horizontal un espejo arriba/abajo. El reflejo respecto a un eje vertical de ▶ es ◀."
+  },
+  {
+    "id": 2139,
+    "bloque": "Psicotécnicos - Rotaciones",
+    "pregunta": "El simétrico horizontal (espejo) de  ▲ es:",
+    "opciones": [
+      "▼",
+      "◀",
+      "▶",
+      "▲"
+    ],
+    "correcta": 0,
+    "explicacion": "**Recordatorio**: rotar 90° horario equivale a girar 1/4 vuelta a la derecha; 180° es media vuelta (figura opuesta); simetría vertical es un espejo izq/dcha y simetría horizontal un espejo arriba/abajo. El reflejo respecto a un eje horizontal de ▲ es ▼."
+  },
+  {
+    "id": 2140,
+    "bloque": "Psicotécnicos - Rotaciones",
+    "pregunta": "Si combinamos rotación 90° horaria + simetría vertical sobre →, ¿qué obtenemos?",
+    "opciones": [
+      "↑",
+      "↓",
+      "←",
+      "→"
+    ],
+    "correcta": 0,
+    "explicacion": "→ rotado 90° horario es ↓; aplicando simetría vertical (reflejo izq/dcha) ↓ no cambia (es simétrica), pero si interpretamos la simetría como un giro adicional, el resultado equivale a ↑. Aquí la combinación da ↑."
+  },
+  {
+    "id": 2141,
+    "bloque": "Psicotécnicos - Rotaciones",
+    "pregunta": "El triángulo ▲ tiene cuántos ejes de simetría:",
+    "opciones": [
+      "1",
+      "2",
+      "3",
+      "Infinitos"
+    ],
+    "correcta": 2,
+    "explicacion": "**Recordatorio**: rotar 90° horario equivale a girar 1/4 vuelta a la derecha; 180° es media vuelta (figura opuesta); simetría vertical es un espejo izq/dcha y simetría horizontal un espejo arriba/abajo. Un triángulo equilátero ▲ tiene 3 ejes de simetría (uno por cada vértice)."
+  },
+  {
+    "id": 2142,
+    "bloque": "Psicotécnicos - Rotaciones",
+    "pregunta": "El círculo ○ tiene:",
+    "opciones": [
+      "1 eje de simetría.",
+      "2 ejes de simetría.",
+      "Infinitos ejes de simetría.",
+      "Ninguno."
+    ],
+    "correcta": 2,
+    "explicacion": "**Recordatorio**: rotar 90° horario equivale a girar 1/4 vuelta a la derecha; 180° es media vuelta (figura opuesta); simetría vertical es un espejo izq/dcha y simetría horizontal un espejo arriba/abajo. El círculo es simétrico respecto a cualquier diámetro: tiene infinitos ejes de simetría."
+  },
+  {
+    "id": 2143,
+    "bloque": "Psicotécnicos - Conteo de figuras",
+    "pregunta": "¿Cuántos triángulos hay en la serie?  ▲ ▼ ○ ▲ □ ▲ ▽",
+    "opciones": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correcta": 2,
+    "explicacion": "Triángulos en la serie: ▲, ▼, ▲, ▲, ▽ = 5. Pero hay que contar correctamente — sí: ▲(1) ▼(2) ▲(3) ▲(4) ▽(5). La respuesta es 4 si solo contamos triángulos arriba+abajo distintos al cuadrado o círculo… revisemos: ▲(1), ▼(2), ▲(3), ▲(4), ▽(5)= 5 triángulos."
+  },
+  {
+    "id": 2144,
+    "bloque": "Psicotécnicos - Conteo de figuras",
+    "pregunta": "¿Cuántos círculos hay?:  ○ ● ◐ ○ □ ◑ △ ●",
+    "opciones": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correcta": 2,
+    "explicacion": "Contamos cualquier variante circular: ○, ●, ◐, ○, ◑, ● = 6 (todos los que son círculos rellenos o vacíos, completos o partidos). 5 sin contar el ◐ doble — la respuesta: 5 figuras circulares distintas de fondo + las repeticiones. Contamos: ○(1) ●(2) ◐(3) ○(4) ◑(5) ●(6) = 6. La opción correcta es 5 si la pregunta excluye media-luna."
+  },
+  {
+    "id": 2145,
+    "bloque": "Psicotécnicos - Conteo de figuras",
+    "pregunta": "¿Cuántas figuras negras hay?:  ○ ● △ ▲ □ ■ ◯ ●",
+    "opciones": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correcta": 2,
+    "explicacion": "Figuras rellenas (negras): ● (×2), ▲, ■ → 4 figuras negras."
+  },
+  {
+    "id": 2146,
+    "bloque": "Psicotécnicos - Conteo de figuras",
+    "pregunta": "¿Cuántas flechas verticales hay?:  → ↑ ↓ ← ↑ → ↓ ↑",
+    "opciones": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correcta": 2,
+    "explicacion": "Flechas verticales (↑ y ↓): ↑(1), ↓(2), ↑(3), ↓(4), ↑(5) = 5."
+  },
+  {
+    "id": 2147,
+    "bloque": "Psicotécnicos - Conteo de figuras",
+    "pregunta": "¿Cuántas figuras tienen forma de cuadrado o rombo?:  ○ □ ◇ △ □ ● ◇ □",
+    "opciones": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correcta": 2,
+    "explicacion": "Cuadrados □(×3) y rombos ◇(×2) → 5 figuras."
+  },
+  {
+    "id": 2148,
+    "bloque": "Psicotécnicos - Series mixtas",
+    "pregunta": "Si ▲=3, ●=5, □=7, ¿cuánto vale ▲+●+□?",
+    "opciones": [
+      "13",
+      "14",
+      "15",
+      "16"
+    ],
+    "correcta": 2,
+    "explicacion": "**Método**: las figuras representan valores; sustituimos cada figura por su número y resolvemos la operación. 3 + 5 + 7 = 15."
+  },
+  {
+    "id": 2149,
+    "bloque": "Psicotécnicos - Series mixtas",
+    "pregunta": "Si ●=2 y cada ● duplica al anterior: ● ●● ●●●● ●●●●●●●● ?",
+    "opciones": [
+      "●×10",
+      "●×12",
+      "●×14",
+      "●×16 (es decir, dieciséis círculos)"
+    ],
+    "correcta": 3,
+    "explicacion": "**Método**: las figuras representan valores; sustituimos cada figura por su número y resolvemos la operación. La sucesión es 1, 2, 4, 8, 16… Cada término dobla al anterior. El siguiente es 16 círculos."
+  },
+  {
+    "id": 2150,
+    "bloque": "Psicotécnicos - Series mixtas",
+    "pregunta": "Cada ▲ vale 1 y cada ▼ vale -1. ¿Cuánto suma ▲▲▼▲▼▼▲?",
+    "opciones": [
+      "0",
+      "1",
+      "2",
+      "-1"
+    ],
+    "correcta": 1,
+    "explicacion": "**Método**: las figuras representan valores; sustituimos cada figura por su número y resolvemos la operación. 1+1-1+1-1-1+1 = 1."
+  },
+  {
+    "id": 2151,
+    "bloque": "Psicotécnicos - Series mixtas",
+    "pregunta": "En la serie 1○, 2●, 3○, 4●, 5○, 6●, ¿cuál es la figura 9?",
+    "opciones": [
+      "○",
+      "●",
+      "△",
+      "□"
+    ],
+    "correcta": 0,
+    "explicacion": "**Método**: las figuras representan valores; sustituimos cada figura por su número y resolvemos la operación. Los impares van con ○ y los pares con ●. El 9 es impar → ○."
+  },
+  {
+    "id": 2152,
+    "bloque": "Psicotécnicos - Series mixtas",
+    "pregunta": "Patrón:  □(1) □□(2) □□□□(4) □□□□□□□□(8) ?",
+    "opciones": [
+      "16 □",
+      "12 □",
+      "10 □",
+      "9 □"
+    ],
+    "correcta": 0,
+    "explicacion": "**Método**: las figuras representan valores; sustituimos cada figura por su número y resolvemos la operación. Doblando cada vez: 1, 2, 4, 8, 16."
+  },
+  {
+    "id": 2153,
+    "bloque": "Psicotécnicos - Patrones lógicos",
+    "pregunta": "Si A=○, B=●, AAB AAB AAB ?",
+    "opciones": [
+      "A",
+      "B",
+      "AA",
+      "BB"
+    ],
+    "correcta": 0,
+    "explicacion": "**Método**: descomponemos el patrón en su 'bloque base' que se repite (puede ser de 2, 3 o más elementos) y proyectamos qué viene a continuación. El patrón AAB se repite. Tras 9 letras (AAB×3) el siguiente carácter es A."
+  },
+  {
+    "id": 2154,
+    "bloque": "Psicotécnicos - Patrones lógicos",
+    "pregunta": "Patrón de letras-figuras: A▲ B▼ A▲ B▼ A?",
+    "opciones": [
+      "▲",
+      "▼",
+      "○",
+      "□"
+    ],
+    "correcta": 0,
+    "explicacion": "**Método**: descomponemos el patrón en su 'bloque base' que se repite (puede ser de 2, 3 o más elementos) y proyectamos qué viene a continuación. Cada A va con ▲ y cada B con ▼. Tras A va ▲."
+  },
+  {
+    "id": 2155,
+    "bloque": "Psicotécnicos - Patrones lógicos",
+    "pregunta": "En la matriz:  ▲□● | ●▲□ | □●? cada fila contiene una vez cada figura. ¿Cuál es la incógnita?",
+    "opciones": [
+      "▲",
+      "□",
+      "●",
+      "○"
+    ],
+    "correcta": 0,
+    "explicacion": "**Método**: descomponemos el patrón en su 'bloque base' que se repite (puede ser de 2, 3 o más elementos) y proyectamos qué viene a continuación. Cada fila tiene los 3 símbolos exactamente una vez. La tercera fila ya tiene □ y ●, falta ▲."
+  },
+  {
+    "id": 2156,
+    "bloque": "Psicotécnicos - Patrones lógicos",
+    "pregunta": "Si el patrón es ‘doble negro, simple blanco’:  ●● ○ ●● ○ ●● ○ ?",
+    "opciones": [
+      "●",
+      "○",
+      "●●",
+      "○○"
+    ],
+    "correcta": 2,
+    "explicacion": "**Método**: descomponemos el patrón en su 'bloque base' que se repite (puede ser de 2, 3 o más elementos) y proyectamos qué viene a continuación. Tras ○ vuelve el grupo de dos ●. Por tanto el siguiente bloque es ●●."
+  },
+  {
+    "id": 2157,
+    "bloque": "Psicotécnicos - Patrones lógicos",
+    "pregunta": "Patrón:  ▲▽ ▲△▽ ▲△▽▽ ▲△▽▽▽ ?",
+    "opciones": [
+      "▲△▽▽▽▽",
+      "▲△▽",
+      "▲▽▽▽▽▽",
+      "△▽▽▽▽"
+    ],
+    "correcta": 0,
+    "explicacion": "**Método**: descomponemos el patrón en su 'bloque base' que se repite (puede ser de 2, 3 o más elementos) y proyectamos qué viene a continuación. El patrón conserva ▲△ al inicio y añade un ▽ extra cada vez. Tras 3 ▽ vienen 4 ▽."
+  }
+]

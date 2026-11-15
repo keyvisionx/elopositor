@@ -1,0 +1,457 @@
+[
+  {
+    "id": 1001,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cómo se define LogiRAIL en su Memoria corporativa?",
+    "opciones": [
+      "Una empresa privada de transporte ferroviario de viajeros con sede en Barcelona.",
+      "Una Empresa Mercantil Pública definida como operador global de servicios logísticos, de operaciones, tecnológicos y handling ferroviario líder en España.",
+      "Una filial de Adif encargada exclusivamente del mantenimiento de infraestructuras ferroviarias.",
+      "Una sociedad anónima cotizada en bolsa especializada en el transporte de mercancías por carretera."
+    ],
+    "correcta": 1,
+    "explicacion": "LogiRAIL se configura como una Empresa Mercantil Pública definida como operador global de servicios logísticos y de operaciones, además de servicios tecnológicos y handling ferroviario líder en España."
+  },
+  {
+    "id": 1002,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Quién es el único accionista de LogiRAIL?",
+    "opciones": [
+      "El Estado español a través del Ministerio de Transportes.",
+      "Adif, el administrador de infraestructuras ferroviarias.",
+      "El Grupo Renfe.",
+      "Un consorcio de empresas ferroviarias europeas."
+    ],
+    "correcta": 2,
+    "explicacion": "El único accionista de LogiRAIL es el Grupo RENFE, de quien absorbe la experiencia en el ámbito ferroviario."
+  },
+  {
+    "id": 1003,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cuáles son las tres grandes áreas de servicios que ofrece LogiRAIL actualmente?",
+    "opciones": [
+      "Transporte de viajeros, venta de billetes y mantenimiento de vías.",
+      "Operaciones y logística, Handling y Servicios tecnológicos.",
+      "Limpieza de trenes, seguridad ferroviaria y gestión de estaciones.",
+      "Alta Velocidad, Cercanías y Media Distancia."
+    ],
+    "correcta": 1,
+    "explicacion": "LogiRAIL ofrece servicios en tres áreas: Operaciones y logística (servicio integral para la movilidad ferroviaria), Handling (servicios auxiliares en estaciones) y Servicios tecnológicos (desarrollo de tecnología de valor para clientes)."
+  },
+  {
+    "id": 1004,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿En cuántas Gerencias Territoriales se divide el área de Logística & Operaciones de LogiRAIL?",
+    "opciones": [
+      "Dos gerencias: Norte y Sur.",
+      "Tres gerencias: Norte, Centro y Sur.",
+      "Cuatro gerencias: Norte, Noreste, Sur y Centro.",
+      "Cinco gerencias, una por cada gran región española."
+    ],
+    "correcta": 2,
+    "explicacion": "El área de Logística & Operaciones de LogiRAIL se estructura en cuatro gerencias territoriales: Norte, Noreste, Sur y Centro."
+  },
+  {
+    "id": 1005,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Qué territorio abarca la Gerencia Norte de LogiRAIL?",
+    "opciones": [
+      "Navarra, La Rioja, Aragón y el corredor Mediterráneo.",
+      "Todo el corredor Cantábrico, desde Galicia hasta el País Vasco, incluyendo León y Burgos.",
+      "Las comunidades de Madrid, Castilla-La Mancha y Castilla y León.",
+      "Andalucía y Extremadura."
+    ],
+    "correcta": 1,
+    "explicacion": "La Gerencia Norte abarca todo el corredor Cantábrico, desde Galicia hasta el País Vasco, incluyendo las provincias de León y Burgos."
+  },
+  {
+    "id": 1006,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Qué comunidades autónomas comprende la Gerencia Noreste de LogiRAIL?",
+    "opciones": [
+      "Galicia, Asturias, Cantabria y País Vasco.",
+      "Navarra, La Rioja, Aragón y el corredor Mediterráneo (Cataluña, C. Valenciana y Región de Murcia).",
+      "Madrid, Castilla-La Mancha y Castilla y León.",
+      "Andalucía, Extremadura y Murcia."
+    ],
+    "correcta": 1,
+    "explicacion": "La Gerencia Noreste desarrolla su actividad en Navarra, La Rioja, Aragón y todo el corredor Mediterráneo, incluyendo Cataluña, Comunidad Valenciana y la Región de Murcia."
+  },
+  {
+    "id": 1007,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cuál es el principal reto que afronta el área de Logística & Operaciones de LogiRAIL según su Memoria?",
+    "opciones": [
+      "La digitalización total de los procesos de venta de billetes.",
+      "La gran dispersión geográfica y funcional de sus actividades.",
+      "La competencia con otras empresas ferroviarias europeas.",
+      "La reducción del número de trabajadores por automatización."
+    ],
+    "correcta": 1,
+    "explicacion": "Según la Memoria, uno de los principales retos que afronta esta área es la gran dispersión geográfica y funcional de sus actividades, razón por la que está dividida territorialmente en cuatro gerencias."
+  },
+  {
+    "id": 1008,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cuál es la principal actividad de la Gerencia Norte de LogiRAIL?",
+    "opciones": [
+      "La gestión de terminales de Alta Velocidad.",
+      "La prestación de servicios auxiliares a los trenes de Renfe Mercancías.",
+      "El mantenimiento de la infraestructura ferroviaria del corredor norte.",
+      "La venta de billetes en estaciones del norte de España."
+    ],
+    "correcta": 1,
+    "explicacion": "La principal actividad de la Gerencia Norte es la prestación de servicios auxiliares a los trenes de Renfe Mercancías, actividad que desempeñan aproximadamente 80 trabajadores."
+  },
+  {
+    "id": 1009,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cuáles son los clientes mayoritarios de la Gerencia Norte de LogiRAIL?",
+    "opciones": [
+      "Empresas privadas de logística y transporte por carretera.",
+      "Las sociedades de Renfe Viajeros, Renfe Mercancías y Renfe Ingeniería y Mantenimiento.",
+      "El Ministerio de Transportes y los ayuntamientos del norte.",
+      "Empresas portuarias de Bilbao, Santander y Gijón."
+    ],
+    "correcta": 1,
+    "explicacion": "Los clientes mayoritarios de la Gerencia Norte son las sociedades de Renfe Viajeros, Renfe Mercancías y Renfe Ingeniería y Mantenimiento."
+  },
+  {
+    "id": 1010,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Qué peculiaridad ferroviaria destaca la Memoria en el norte de España?",
+    "opciones": [
+      "La existencia de la única línea de tren de alta velocidad en servicio.",
+      "La presencia de dos redes ferroviarias de diferente ancho: convencional y Ancho Métrico.",
+      "La mayor densidad de estaciones por kilómetro cuadrado de toda España.",
+      "La ausencia de tráfico de mercancías por la complejidad orográfica."
+    ],
+    "correcta": 1,
+    "explicacion": "Una peculiaridad del norte es la existencia de dos redes ferroviarias de diferente ancho: el ancho convencional y la red de Ancho Métrico, siendo ambas redes explotadas tanto por el transporte de viajeros como de mercancías."
+  },
+  {
+    "id": 1011,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cuál es la distancia que hay entre los extremos del territorio de la Gerencia Norte, según la Memoria?",
+    "opciones": [
+      "Desde Madrid a Bilbao, hay 400 kilómetros.",
+      "Desde Hendaya a Vigo, hay 780 kilómetros.",
+      "Desde A Coruña a San Sebastián, hay 650 kilómetros.",
+      "Desde Burgos a Ferrol, hay 500 kilómetros."
+    ],
+    "correcta": 1,
+    "explicacion": "El gran hándicap de la Gerencia Norte es la dispersión geográfica. Por ejemplo, desde Hendaya a Vigo hay 780 kilómetros."
+  },
+  {
+    "id": 1012,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿En qué comunidad autónoma reside el principal núcleo de trabajadores de la Gerencia Norte?",
+    "opciones": [
+      "País Vasco, donde se concentran los principales puertos marítimos.",
+      "Galicia, por ser el extremo oeste del territorio.",
+      "El Principado de Asturias, al que pertenecen 2 de cada 5 trabajadores.",
+      "Cantabria, por ser el centro geográfico de la gerencia."
+    ],
+    "correcta": 2,
+    "explicacion": "El principal núcleo de trabajadores es el Principado de Asturias, al cual pertenecen 2 de cada 5 trabajadores de la gerencia."
+  },
+  {
+    "id": 1013,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Qué proyecto es el de mayor envergadura en la Gerencia Sur de LogiRAIL?",
+    "opciones": [
+      "La gestión de las Bases de Mantenimiento de Alta Velocidad de Sevilla.",
+      "El Trambahía, el Tren-Tranvía de la Bahía de Cádiz.",
+      "El apoyo a los trenes de Cercanías en el núcleo de Málaga.",
+      "El servicio de mercancías en el Puerto de Algeciras."
+    ],
+    "correcta": 1,
+    "explicacion": "La actividad de la Gerencia Sur está distribuida en diferentes proyectos, siendo el del Trambahía (Tren-Tranvía de la Bahía de Cádiz) el proyecto de mayor envergadura."
+  },
+  {
+    "id": 1014,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Con qué Tren Turístico de Lujo colabora activamente la Gerencia Sur de LogiRAIL?",
+    "opciones": [
+      "El Transcantábrico Clásico.",
+      "El Tren Al Ándalus.",
+      "El Expreso de La Robla.",
+      "El Tren de Felipe II."
+    ],
+    "correcta": 1,
+    "explicacion": "La Gerencia Sur contribuye activamente en el Tren Al Ándalus, colaborando en actividades de ocio de los viajeros, aportando personal a bordo de atención al viajero y realizando labores de mantenimiento."
+  },
+  {
+    "id": 1015,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Dónde está situada la oficina de la Gerencia Sur de LogiRAIL?",
+    "opciones": [
+      "En Málaga, por ser el mayor núcleo de Cercanías andaluz.",
+      "En Granada, centro geográfico de Andalucía.",
+      "En Sevilla, donde se realizan labores de gestión de Producción, RRHH, Financieras y PRL.",
+      "En Cádiz, por ser donde se concentra su proyecto principal."
+    ],
+    "correcta": 2,
+    "explicacion": "En Sevilla está situada la oficina de la Gerencia Sur, donde se realizan labores de gestión de Producción, de Recursos Humanos, Financieras y de Prevención de Riesgos Laborales."
+  },
+  {
+    "id": 1016,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Qué actividades realiza LogiRAIL en las Bases de Mantenimiento de la Gerencia Sur?",
+    "opciones": [
+      "Únicamente la venta de billetes y atención al cliente en taquilla.",
+      "Gestión del tráfico interno, ocupación de vías, conducción de vehículos y maniobras de remolcado.",
+      "El mantenimiento eléctrico y mecánico completo de los trenes de Alta Velocidad.",
+      "La supervisión de seguridad y control de accesos a las instalaciones."
+    ],
+    "correcta": 1,
+    "explicacion": "En las Bases de Mantenimiento, LogiRAIL realiza funciones como la gestión del tráfico interno de la base y de la ocupación de vías, conducción de vehículos y maniobras de remolcado de material en reparación o en pruebas."
+  },
+  {
+    "id": 1017,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cuál es la principal actividad de la Gerencia Centro de LogiRAIL?",
+    "opciones": [
+      "La gestión de los servicios de Alta Velocidad con salida desde Madrid.",
+      "Su actividad principal se desarrolla en las Bases de Mantenimiento.",
+      "La gestión de los servicios de Cercanías del núcleo de Madrid.",
+      "La explotación comercial de la estación de Madrid-Puerta de Atocha."
+    ],
+    "correcta": 1,
+    "explicacion": "La actividad principal de la Gerencia Centro se desarrolla en el seno de las Bases de Mantenimiento, donde LogiRAIL realiza funciones como gestión del tráfico interno, conducción de vehículos autopropulsados y maniobras de remolcado."
+  },
+  {
+    "id": 1018,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cuáles son los centros de trabajo más relevantes de la Gerencia Centro?",
+    "opciones": [
+      "Las estaciones de Atocha, Chamartín y Nuevos Ministerios.",
+      "Las Bases de Mantenimiento de Madrid (Fuencarral, Cerro Negro, Santa Catalina, Humanes) y Valladolid, y terminales de mercancías.",
+      "Los talleres de mantenimiento de trenes de Alta Velocidad de Segovia y Toledo.",
+      "Los depósitos de locomotoras de Alcázar de San Juan y Aranjuez."
+    ],
+    "correcta": 1,
+    "explicacion": "Los centros de trabajo más relevantes de la Gerencia Centro son las Bases de Mantenimiento de Madrid (Fuencarral, Cerro Negro, Santa Catalina, Humanes) y Valladolid, y las terminales de mercancías de Villaverde Bajo, Salamanca y Venta de Baños."
+  },
+  {
+    "id": 1019,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Qué proporción de trabajadores de la Gerencia Centro reside en Madrid?",
+    "opciones": [
+      "1 de cada 2 trabajadores reside en Madrid.",
+      "3 de cada 4 trabajadores reside en Madrid.",
+      "4 de cada 5 trabajadores reside en Madrid.",
+      "Prácticamente todos los trabajadores residen en Madrid."
+    ],
+    "correcta": 2,
+    "explicacion": "A diferencia de otras gerencias, la Gerencia Centro cuenta con escasa dispersión geográfica, puesto que 4 de cada 5 trabajadores reside en Madrid."
+  },
+  {
+    "id": 1020,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cómo describe la Memoria la posición de Madrid en el sistema ferroviario de mercancías?",
+    "opciones": [
+      "Madrid es el principal origen y destino de las circulaciones de mercancías en España.",
+      "Madrid es solo un punto de paso y de transferencia intermodal en el ámbito de las mercancías.",
+      "Madrid concentra el mayor volumen de tráfico de mercancías de toda la red ferroviaria.",
+      "Madrid actúa como hub internacional de mercancías por su posición central en la Península."
+    ],
+    "correcta": 1,
+    "explicacion": "En el ámbito de las mercancías, Madrid es solo un punto de paso y de transferencia intermodal, debido a la descentralización de la industria nacional y al tráfico portuario."
+  },
+  {
+    "id": 1021,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Qué tipo de servicios presta LogiRAIL en el área de Logística & Operaciones?",
+    "opciones": [
+      "Exclusivamente la venta de billetes y atención al cliente en estaciones.",
+      "Maniobras en terminales, conducción de locomotoras, mantenimiento de vagones, gestión de tráfico en Bases y gestión de almacenes, entre otros.",
+      "Únicamente el mantenimiento de la infraestructura de vías y señalización.",
+      "Solo servicios de transporte de viajeros en servicios de Alta Velocidad."
+    ],
+    "correcta": 1,
+    "explicacion": "El área de Logística & Operaciones presta servicios como: maniobras en terminales de mercancías, conducción de locomotoras y vehículos autopropulsados, mantenimiento de vagones, gestión del tráfico en Bases de Mantenimiento, gestión de almacenes, labores administrativas y elaboración de documentación comercial y de seguridad."
+  },
+  {
+    "id": 1022,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cuál es la ventaja que aporta la división territorial en cuatro gerencias según la Memoria de LogiRAIL?",
+    "opciones": [
+      "Permite reducir los costes operativos mediante economías de escala.",
+      "Facilita la entrada de nuevos accionistas en cada región.",
+      "Permite acercar los órganos de gestión a los clientes, atender nuevas necesidades y resolver incidencias de forma más efectiva, además de una gestión de RRHH más eficiente.",
+      "Garantiza que cada gerencia pueda fijar sus propias tarifas de manera independiente."
+    ],
+    "correcta": 2,
+    "explicacion": "La división territorial permite acercar los órganos de gestión a los clientes para atender más efectivamente nuevas necesidades de servicio y resolver incidencias, y también permite una mayor cercanía con los equipos humanos, haciendo más eficiente la gestión de RRHH."
+  },
+  {
+    "id": 1023,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿En qué puertos de la Gerencia Noreste opera LogiRAIL?",
+    "opciones": [
+      "Algeciras, Cádiz, Huelva y Cartagena.",
+      "Barcelona, Tarragona, Valencia, Sagunto y Cartagena.",
+      "Bilbao, Santander, Gijón y A Coruña.",
+      "Ferrol, Vigo, Marín y Villagarcía de Arosa."
+    ],
+    "correcta": 1,
+    "explicacion": "La Gerencia Noreste opera en los puertos de Barcelona, Tarragona, Valencia, Sagunto y Cartagena, además de en la frontera para el flujo de mercancías y pasajeros hacia/desde Europa."
+  },
+  {
+    "id": 1024,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cuál es el rol de LogiRAIL respecto a Renfe Mercancías según la Memoria de la Gerencia Sur?",
+    "opciones": [
+      "LogiRAIL es el propietario de las locomotoras de Renfe Mercancías.",
+      "LogiRAIL es el proveedor de 'Servicios Logísticos en Tierra' para las Áreas de Negocio de Renfe Mercancías.",
+      "LogiRAIL supervisa y audita las operaciones de Renfe Mercancías.",
+      "LogiRAIL gestiona la comercialización y venta de capacidad de Renfe Mercancías."
+    ],
+    "correcta": 1,
+    "explicacion": "LogiRAIL es el proveedor de 'Servicios Logísticos en Tierra' para las Áreas de Negocio de Renfe Mercancías, realizando actividades de formación de trenes, maniobras y conducción de locomotoras."
+  },
+  {
+    "id": 1025,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cuáles son los centros de trabajo en Cataluña mencionados en la Memoria de la Gerencia Noreste?",
+    "opciones": [
+      "Barcelona, Girona, Lleida y Tarragona únicamente.",
+      "Puerto de Barcelona, Estación de Sants, Sant Andreu Comtal, Tarragona, Castellbisbal, Portbou, Lleida y Vilanova y la Geltrú.",
+      "Solo el Puerto de Barcelona y la Estación de Sants por su volumen de actividad.",
+      "Barcelona, Badalona, Sabadell y Terrassa."
+    ],
+    "correcta": 1,
+    "explicacion": "Los principales centros de trabajo en Cataluña son: Puerto de Barcelona, Estación de Sants, Sant Andreu Comtal, Tarragona, Castellbisbal, Portbou, Lleida y Vilanova y la Geltrú."
+  },
+  {
+    "id": 1026,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿Cuál es el objeto principal de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres?",
+    "opciones": [
+      "Regular exclusivamente las condiciones laborales de las mujeres en empresas públicas.",
+      "Hacer efectivo el principio de igualdad de trato y de oportunidades entre mujeres y hombres, en particular mediante la eliminación de la discriminación de la mujer.",
+      "Establecer cuotas obligatorias del 50% de mujeres en todos los puestos directivos.",
+      "Crear un organismo independiente de control de igualdad con competencias sancionadoras."
+    ],
+    "correcta": 1,
+    "explicacion": "La LO 3/2007 tiene por objeto hacer efectivo el derecho de igualdad de trato y de oportunidades entre mujeres y hombres, en particular mediante la eliminación de la discriminación de la mujer, sea cual fuere la circunstancia o condición en que se encuentre."
+  },
+  {
+    "id": 1027,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿Qué se entiende por discriminación directa por razón de sexo según la LO 3/2007?",
+    "opciones": [
+      "Cualquier trato diferenciado que favorezca a las mujeres sobre los hombres en el acceso al empleo.",
+      "La situación en que una persona sea tratada de manera menos favorable en razón de su sexo que otra en situación comparable.",
+      "Las medidas de acción positiva establecidas para corregir situaciones de desigualdad.",
+      "El acoso sexual producido en el entorno laboral por parte de compañeros de trabajo."
+    ],
+    "correcta": 1,
+    "explicacion": "Según la LO 3/2007, la discriminación directa por razón de sexo es la situación en que una persona sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable."
+  },
+  {
+    "id": 1028,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿Qué son los 'planes de igualdad' según la LO 3/2007?",
+    "opciones": [
+      "Documentos de carácter voluntario que pueden elaborar las empresas con más de 500 trabajadores.",
+      "Conjuntos ordenados de medidas adoptadas tras realizar un diagnóstico de situación, tendentes a alcanzar la igualdad de trato y oportunidades entre mujeres y hombres en la empresa.",
+      "Informes anuales que las empresas deben presentar ante la Inspección de Trabajo sobre la brecha salarial.",
+      "Acuerdos entre sindicatos y empresa para fijar cuotas de contratación femenina."
+    ],
+    "correcta": 1,
+    "explicacion": "Los planes de igualdad son conjuntos ordenados de medidas adoptadas después de realizar un diagnóstico de situación, tendentes a alcanzar en la empresa la igualdad de trato y de oportunidades entre mujeres y hombres y a eliminar la discriminación por razón de sexo."
+  },
+  {
+    "id": 1029,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿Qué se entiende por acoso sexual según la LO 3/2007?",
+    "opciones": [
+      "Cualquier comportamiento verbal o físico de naturaleza sexual que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona.",
+      "Todo comportamiento no deseado relacionado con el sexo de una persona que tenga como propósito atentar contra su dignidad y crear un entorno intimidatorio.",
+      "Únicamente las conductas de contacto físico no deseado de carácter sexual en el entorno laboral.",
+      "Los comentarios de carácter sexista realizados en el ámbito privado fuera del horario laboral."
+    ],
+    "correcta": 0,
+    "explicacion": "Según la LO 3/2007, constituye acoso sexual cualquier comportamiento verbal o físico, de naturaleza sexual, que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona, en particular cuando se crea un entorno intimidatorio, degradante u ofensivo."
+  },
+  {
+    "id": 1030,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿Qué obligaciones en materia de igualdad tienen las empresas según el Título IV de la LO 3/2007?",
+    "opciones": [
+      "Únicamente publicar anualmente su brecha salarial en el BOE.",
+      "Respetar la igualdad de trato y oportunidades en el ámbito laboral, y con esta finalidad adoptar medidas dirigidas a evitar cualquier tipo de discriminación laboral entre mujeres y hombres.",
+      "Contratar obligatoriamente al menos un 30% de mujeres en todos sus departamentos.",
+      "Crear un departamento exclusivo de igualdad con al menos dos personas dedicadas a tiempo completo."
+    ],
+    "correcta": 1,
+    "explicacion": "Según el Título IV de la LO 3/2007, las empresas están obligadas a respetar la igualdad de trato y de oportunidades en el ámbito laboral y, con esta finalidad, deberán adoptar medidas dirigidas a evitar cualquier tipo de discriminación laboral entre mujeres y hombres."
+  },
+  {
+    "id": 1031,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "¿Cuál es el objeto de la Ley 31/1995 de Prevención de Riesgos Laborales?",
+    "opciones": [
+      "Regular exclusivamente las indemnizaciones por accidente de trabajo en el sector ferroviario.",
+      "Promover la seguridad y la salud de los trabajadores mediante la aplicación de medidas y el desarrollo de las actividades necesarias para la prevención de riesgos derivados del trabajo.",
+      "Establecer las sanciones económicas aplicables a las empresas que incumplan la normativa de seguridad.",
+      "Crear el sistema de Inspección de Trabajo y Seguridad Social como organismo independiente."
+    ],
+    "correcta": 1,
+    "explicacion": "La Ley 31/1995 tiene por objeto promover la seguridad y la salud de los trabajadores mediante la aplicación de medidas y el desarrollo de las actividades necesarias para la prevención de riesgos derivados del trabajo."
+  },
+  {
+    "id": 1032,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "¿Cuál es el deber básico del empresario en materia de prevención de riesgos laborales según la Ley 31/1995?",
+    "opciones": [
+      "Contratar un seguro de responsabilidad civil que cubra todos los accidentes laborales.",
+      "Garantizar la seguridad y la salud de los trabajadores a su servicio en todos los aspectos relacionados con el trabajo.",
+      "Informar a la Inspección de Trabajo de todos los riesgos existentes en su empresa.",
+      "Proporcionar equipos de protección individual a todos los trabajadores sin excepción."
+    ],
+    "correcta": 1,
+    "explicacion": "Según la Ley 31/1995, el empresario deberá garantizar la seguridad y la salud de los trabajadores a su servicio en todos los aspectos relacionados con el trabajo."
+  },
+  {
+    "id": 1033,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "¿Cuáles son los derechos de los trabajadores en materia de prevención de riesgos según el Capítulo III de la Ley 31/1995?",
+    "opciones": [
+      "Exclusivamente el derecho a recibir formación teórica en materia de seguridad laboral.",
+      "Derecho a una protección eficaz en materia de seguridad y salud en el trabajo, que incluye recibir información, consulta, participación, formación, paralización de la actividad en caso de riesgo grave e inminente y vigilancia de su estado de salud.",
+      "Únicamente el derecho a ser informados de los riesgos de su puesto de trabajo.",
+      "El derecho a negarse a trabajar en cualquier circunstancia que consideren insegura, sin necesidad de justificación."
+    ],
+    "correcta": 1,
+    "explicacion": "Según el Capítulo III de la Ley 31/1995, los trabajadores tienen derecho a una protección eficaz en materia de seguridad y salud, lo que incluye: información, consulta y participación, formación, paralización de actividad ante riesgo grave e inminente, y vigilancia de su estado de salud."
+  },
+  {
+    "id": 1034,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "¿Qué obligación tienen los trabajadores en materia de prevención de riesgos según la Ley 31/1995?",
+    "opciones": [
+      "Pagar una parte del coste de los equipos de protección individual que utilicen.",
+      "Velar por su propia seguridad y salud y por la de aquellas personas a las que pueda afectar su actividad profesional, utilizando correctamente los medios y equipos de protección.",
+      "Elaborar el plan de prevención de riesgos de su puesto de trabajo.",
+      "Sustituir al empresario en la gestión preventiva cuando este se ausente de la empresa."
+    ],
+    "correcta": 1,
+    "explicacion": "Los trabajadores tienen la obligación de velar, según sus posibilidades, por su propia seguridad y salud y por la de aquellas personas a las que pueda afectar su actividad profesional, usando correctamente máquinas, aparatos, herramientas y equipos de protección."
+  },
+  {
+    "id": 1035,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "¿Qué son los Delegados de Prevención según el Capítulo V de la Ley 31/1995?",
+    "opciones": [
+      "Inspectores de trabajo designados por la Administración para supervisar las empresas.",
+      "Técnicos en prevención contratados directamente por el empresario.",
+      "Representantes de los trabajadores con funciones específicas en materia de prevención de riesgos en el trabajo.",
+      "Miembros del comité de dirección encargados de la seguridad laboral."
+    ],
+    "correcta": 2,
+    "explicacion": "Los Delegados de Prevención son los representantes de los trabajadores con funciones específicas en materia de prevención de riesgos en el trabajo, designados por y entre los representantes del personal."
+  }
+]

@@ -1,0 +1,1562 @@
+[
+  {
+    "id": 5001,
+    "bloque": "Ley Orgánica 3/2007 (Igualdad efectiva mujeres y hombres)",
+    "pregunta": "¿Cuál es el objeto de la Ley Orgánica 3/2007?",
+    "opciones": [
+      "Regular exclusivamente el permiso de paternidad.",
+      "Hacer efectivo el derecho de igualdad de trato y de oportunidades entre mujeres y hombres, eliminando la discriminación de la mujer en cualquier ámbito de la vida.",
+      "Crear el Ministerio de Igualdad.",
+      "Modificar únicamente el Código Penal en materia de violencia de género."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 1 de la Ley Orgánica 3/2007 establece que su objeto es hacer efectivo el derecho de igualdad de trato y de oportunidades entre mujeres y hombres, en particular mediante la eliminación de la discriminación de la mujer en cualesquiera ámbitos de la vida."
+  },
+  {
+    "id": 5002,
+    "bloque": "Ley Orgánica 3/2007 (Igualdad efectiva mujeres y hombres)",
+    "pregunta": "Según el artículo 6.1 de la Ley, ¿qué se considera discriminación directa por razón de sexo?",
+    "opciones": [
+      "Una disposición o práctica aparentemente neutra que perjudica a un sexo.",
+      "La situación en que una persona sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable.",
+      "Cualquier diferencia salarial justificada objetivamente.",
+      "Solo la discriminación cometida por la Administración Pública."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 6.1 define la discriminación directa por razón de sexo como el trato menos favorable a una persona en atención a su sexo respecto de otra en situación comparable."
+  },
+  {
+    "id": 5003,
+    "bloque": "Ley Orgánica 3/2007 (Igualdad efectiva mujeres y hombres)",
+    "pregunta": "¿Qué caracteriza a la discriminación indirecta por razón de sexo, según el artículo 6.2 de la Ley?",
+    "opciones": [
+      "Un trato abiertamente desfavorable declarado por escrito.",
+      "Una disposición, criterio o práctica aparentemente neutros que ponen a personas de un sexo en desventaja particular respecto a las del otro, salvo justificación objetiva y proporcionada.",
+      "Únicamente la que se produce en el ámbito educativo.",
+      "La que se produce exclusivamente entre particulares, nunca por los poderes públicos."
+    ],
+    "correcta": 1,
+    "explicacion": "La discriminación indirecta consiste en una disposición, criterio o práctica aparentemente neutros que ponen a un sexo en desventaja particular, salvo justificación objetiva por finalidad legítima y medios necesarios y adecuados (art. 6.2)."
+  },
+  {
+    "id": 5004,
+    "bloque": "Ley Orgánica 3/2007 (Igualdad efectiva mujeres y hombres)",
+    "pregunta": "¿Cómo define el artículo 7.1 de la Ley el acoso sexual?",
+    "opciones": [
+      "Cualquier comportamiento, verbal o físico, de naturaleza sexual que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona, especialmente al crear un entorno intimidatorio, degradante u ofensivo.",
+      "Únicamente el contacto físico no consentido.",
+      "Solo las conductas tipificadas expresamente en el Código Penal.",
+      "Cualquier comentario realizado fuera del horario laboral."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 7.1 define el acoso sexual como cualquier comportamiento verbal o físico de naturaleza sexual que atente contra la dignidad de la persona, especialmente al crear un entorno intimidatorio, degradante u ofensivo."
+  },
+  {
+    "id": 5005,
+    "bloque": "Ley Orgánica 3/2007 (Igualdad efectiva mujeres y hombres)",
+    "pregunta": "Según el artículo 8 de la Ley, ¿qué constituye todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad?",
+    "opciones": [
+      "Una infracción administrativa leve.",
+      "Discriminación directa por razón de sexo.",
+      "Una conducta permitida si existe causa económica.",
+      "Discriminación indirecta únicamente."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 8 establece que todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad constituye discriminación directa por razón de sexo."
+  },
+  {
+    "id": 5006,
+    "bloque": "Ley Orgánica 3/2007 (Igualdad efectiva mujeres y hombres)",
+    "pregunta": "¿Qué son las acciones positivas reguladas en el artículo 11 de la Ley?",
+    "opciones": [
+      "Medidas específicas que los Poderes Públicos adoptan en favor de las mujeres para corregir situaciones patentes de desigualdad de hecho respecto de los hombres, aplicables mientras subsistan dichas situaciones.",
+      "Sanciones penales impuestas a empresas discriminatorias.",
+      "Cuotas obligatorias del 50% en cualquier circunstancia sin excepción.",
+      "Medidas exclusivamente dirigidas a hombres."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 11 define las acciones positivas como medidas específicas en favor de las mujeres para corregir desigualdades de hecho, que deben ser razonables y proporcionadas y aplicarse mientras subsista la situación de desigualdad."
+  },
+  {
+    "id": 5007,
+    "bloque": "Ley Orgánica 3/2007 (Igualdad efectiva mujeres y hombres)",
+    "pregunta": "En los procedimientos donde las alegaciones se fundamenten en actuaciones discriminatorias por razón de sexo, ¿a quién corresponde probar la ausencia de discriminación?",
+    "opciones": [
+      "A la parte demandante en todo caso.",
+      "A la persona demandada, que debe probar la ausencia de discriminación en las medidas adoptadas y su proporcionalidad.",
+      "Al Ministerio Fiscal exclusivamente.",
+      "No existe inversión de la carga de la prueba en esta materia."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 13 establece la inversión de la carga de la prueba: corresponde a la parte demandada probar la ausencia de discriminación y la proporcionalidad de las medidas adoptadas."
+  },
+  {
+    "id": 5008,
+    "bloque": "Ley Orgánica 3/2007 (Igualdad efectiva mujeres y hombres)",
+    "pregunta": "Según la disposición adicional primera de la Ley, ¿qué se entiende por composición equilibrada?",
+    "opciones": [
+      "Que ambos sexos tengan exactamente el 50% de representación.",
+      "La presencia de mujeres y hombres de forma que, en el conjunto, las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento.",
+      "Que al menos exista una persona de cada sexo, sin más requisitos.",
+      "Un mínimo del 25% para el sexo menos representado."
+    ],
+    "correcta": 1,
+    "explicacion": "La disposición adicional primera fija el criterio de composición equilibrada en la horquilla 40%-60% para cada sexo."
+  },
+  {
+    "id": 5009,
+    "bloque": "Ley Orgánica 3/2007 (Igualdad efectiva mujeres y hombres)",
+    "pregunta": "¿A partir de qué número de trabajadores están obligadas las empresas a elaborar y aplicar un plan de igualdad, según el artículo 45.2 de la Ley?",
+    "opciones": [
+      "A partir de 10 trabajadores.",
+      "A partir de 50 o más trabajadores.",
+      "A partir de 500 trabajadores.",
+      "Solo las empresas públicas están obligadas, sin importar su tamaño."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 45.2 establece la obligación de negociar y aplicar un plan de igualdad en las empresas de cincuenta o más trabajadores."
+  },
+  {
+    "id": 5010,
+    "bloque": "Ley Orgánica 3/2007 (Igualdad efectiva mujeres y hombres)",
+    "pregunta": "Señala una de las materias que, como mínimo, debe contener el diagnóstico previo de un plan de igualdad según el artículo 46.2 de la Ley.",
+    "opciones": [
+      "El plan de pensiones de la empresa.",
+      "La auditoría salarial entre mujeres y hombres, incluida en las condiciones de trabajo.",
+      "El plan de expansión internacional de la empresa.",
+      "El calendario laboral de festivos locales."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 46.2 incluye, entre las materias mínimas del diagnóstico, las condiciones de trabajo, incluida la auditoría salarial entre mujeres y hombres."
+  },
+  {
+    "id": 5011,
+    "bloque": "Ley Orgánica 3/2007 (Igualdad efectiva mujeres y hombres)",
+    "pregunta": "¿Qué Ministerio crea el distintivo para reconocer a las empresas que destaquen por sus políticas de igualdad, según el artículo 50 de la Ley?",
+    "opciones": [
+      "El Ministerio de Trabajo y Asuntos Sociales.",
+      "El Ministerio de Industria.",
+      "El Ministerio de Hacienda.",
+      "El Ministerio de Justicia."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 50.1 atribuye al Ministerio de Trabajo y Asuntos Sociales la creación del distintivo empresarial en materia de igualdad."
+  },
+  {
+    "id": 5012,
+    "bloque": "Ley Orgánica 3/2007 (Igualdad efectiva mujeres y hombres)",
+    "pregunta": "Según el artículo 53 de la Ley, ¿a qué principio deben responder los tribunales y órganos de selección de personal de la Administración General del Estado?",
+    "opciones": [
+      "Al principio de antigüedad de sus miembros.",
+      "Al principio de presencia equilibrada de mujeres y hombres, salvo razones fundadas y objetivas debidamente motivadas.",
+      "Al principio de rotación anual obligatoria.",
+      "No existe ninguna previsión al respecto."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 53 exige que los órganos de selección respondan al principio de presencia equilibrada de mujeres y hombres, salvo razones fundadas y objetivas debidamente motivadas."
+  },
+  {
+    "id": 5013,
+    "bloque": "Ley Orgánica 3/2007 (Igualdad efectiva mujeres y hombres)",
+    "pregunta": "¿Cuál era la duración del permiso de paternidad reconocido como novedad por la Ley Orgánica 3/2007, incorporado como artículo 48 bis del Estatuto de los Trabajadores?",
+    "opciones": [
+      "4 semanas.",
+      "Trece días ininterrumpidos, ampliables en supuestos de parto, adopción o acogimiento múltiples.",
+      "Un año completo.",
+      "Un solo día."
+    ],
+    "correcta": 1,
+    "explicacion": "La disposición adicional décimo primera, que añade el artículo 48 bis al Estatuto de los Trabajadores, reconoce un permiso de paternidad de trece días ininterrumpidos, ampliable en dos días más por cada hijo a partir del segundo en partos, adopciones o acogimientos múltiples."
+  },
+  {
+    "id": 5014,
+    "bloque": "Ley Orgánica 3/2007 (Igualdad efectiva mujeres y hombres)",
+    "pregunta": "Según el artículo 62 de la Ley, ¿qué deben negociar las Administraciones Públicas con la representación legal de trabajadoras y trabajadores para la prevención del acoso sexual y por razón de sexo?",
+    "opciones": [
+      "Un convenio colectivo específico exclusivamente salarial.",
+      "Un protocolo de actuación.",
+      "Un reglamento disciplinario sin participación sindical.",
+      "No existe obligación de negociar nada al respecto."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 62 obliga a las Administraciones Públicas a negociar con la representación legal del personal un protocolo de actuación frente al acoso sexual y al acoso por razón de sexo."
+  },
+  {
+    "id": 5015,
+    "bloque": "Ley Orgánica 3/2007 (Igualdad efectiva mujeres y hombres)",
+    "pregunta": "¿Qué prohíbe el artículo 71.1 de la Ley respecto de los contratos de seguros?",
+    "opciones": [
+      "La contratación de seguros de vida para mujeres.",
+      "Considerar el sexo como factor de cálculo de primas y prestaciones cuando ello genere diferencias entre las personas aseguradas.",
+      "La suscripción de pólizas colectivas.",
+      "Nada, los seguros quedan excluidos del ámbito de la Ley."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 71.1 prohíbe que se generen diferencias en primas y prestaciones por considerar el sexo como factor de cálculo actuarial."
+  },
+  {
+    "id": 5016,
+    "bloque": "Ley Orgánica 3/2007 (Igualdad efectiva mujeres y hombres)",
+    "pregunta": "Según el artículo 75 de la Ley, ¿en qué plazo debían procurar las sociedades obligadas a presentar cuenta de pérdidas y ganancias no abreviada alcanzar una presencia equilibrada de mujeres y hombres en su Consejo de administración?",
+    "opciones": [
+      "En un plazo de ocho años desde la entrada en vigor de la Ley.",
+      "De forma inmediata, sin plazo alguno.",
+      "En un plazo de veinte años.",
+      "La Ley no establece plazo alguno."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 75 concede un plazo de ocho años, a partir de la entrada en vigor de la Ley, para procurar una presencia equilibrada de mujeres y hombres en los Consejos de administración de las sociedades obligadas."
+  },
+  {
+    "id": 5017,
+    "bloque": "Ley Orgánica 3/2007 (Igualdad efectiva mujeres y hombres)",
+    "pregunta": "¿Cuál es la función de la Comisión Interministerial de Igualdad entre mujeres y hombres, según el artículo 76 de la Ley?",
+    "opciones": [
+      "Imponer sanciones penales por discriminación.",
+      "Ser el órgano colegiado responsable de la coordinación de las políticas y medidas adoptadas por los departamentos ministeriales para garantizar el derecho a la igualdad.",
+      "Sustituir al Instituto de la Mujer en todas sus funciones.",
+      "Gestionar directamente los planes de igualdad de las empresas privadas."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 76 configura la Comisión Interministerial de Igualdad como el órgano colegiado de coordinación de las políticas y medidas de los departamentos ministeriales en materia de igualdad."
+  },
+  {
+    "id": 5018,
+    "bloque": "Ley Orgánica 3/2007 (Igualdad efectiva mujeres y hombres)",
+    "pregunta": "Según el artículo 2.2 de la Ley, ¿a quién se aplican las obligaciones establecidas en la misma?",
+    "opciones": [
+      "Únicamente a personas de nacionalidad española.",
+      "A toda persona, física o jurídica, que se encuentre o actúe en territorio español, cualquiera que sea su nacionalidad, domicilio o residencia.",
+      "Solo a las Administraciones Públicas.",
+      "Únicamente a las empresas cotizadas en bolsa."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 2.2 extiende las obligaciones de la Ley a toda persona física o jurídica que actúe en territorio español, con independencia de su nacionalidad, domicilio o residencia."
+  },
+  {
+    "id": 5019,
+    "bloque": "Ley Orgánica 3/2007 (Igualdad efectiva mujeres y hombres)",
+    "pregunta": "¿Qué establece el artículo 65 de la Ley respecto de las Fuerzas Armadas?",
+    "opciones": [
+      "Que las Fuerzas Armadas quedan excluidas de la aplicación del principio de igualdad.",
+      "Que las normas sobre personal de las Fuerzas Armadas procurarán la efectividad del principio de igualdad entre mujeres y hombres, especialmente en acceso, formación, ascensos, destinos y situaciones administrativas.",
+      "Que solo se aplica a partir del grado de oficial.",
+      "Que se remite íntegramente a la normativa de la OTAN."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 65 obliga a que las normas de personal de las Fuerzas Armadas procuren la efectividad del principio de igualdad, en especial en acceso, formación, ascensos, destinos y situaciones administrativas."
+  },
+  {
+    "id": 5020,
+    "bloque": "Ley Orgánica 3/2007 (Igualdad efectiva mujeres y hombres)",
+    "pregunta": "¿Qué modificación introduce la disposición adicional duodécima de la Ley Orgánica 3/2007 en la Ley 31/1995 de Prevención de Riesgos Laborales?",
+    "opciones": [
+      "Deroga íntegramente la Ley 31/1995.",
+      "Añade un apartado que obliga a las Administraciones Públicas a promover la efectividad del principio de igualdad, considerando las variables relacionadas con el sexo en los estudios e investigación sobre prevención de riesgos laborales.",
+      "Elimina la licencia por riesgo durante el embarazo.",
+      "Traspasa la competencia de prevención de riesgos laborales a las Comunidades Autónomas."
+    ],
+    "correcta": 1,
+    "explicacion": "La disposición adicional duodécima añade un nuevo apartado 4 al artículo 5 de la Ley 31/1995 sobre promoción de la igualdad en la recogida y tratamiento de datos y en la investigación en materia de prevención de riesgos laborales."
+  },
+  {
+    "id": 5101,
+    "bloque": "Estatuto ADIF (RD 2395/2004)",
+    "pregunta": "¿Cuál es la naturaleza jurídica del ADIF según el artículo 1.1 de su Estatuto?",
+    "opciones": [
+      "Una sociedad anónima estatal adscrita al Ministerio de Hacienda.",
+      "Un organismo público del artículo 43.1.b) de la Ley 6/1997, adscrito al Ministerio de Fomento a través de la Secretaría General de Infraestructuras.",
+      "Un organismo autónomo dependiente directamente del Consejo de Ministros.",
+      "Una entidad de derecho privado sin personalidad jurídica propia."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 1.1 configura al ADIF como organismo público del art. 43.1.b) de la Ley 6/1997, adscrito al Ministerio de Fomento a través de la Secretaría General de Infraestructuras, con personalidad jurídica propia."
+  },
+  {
+    "id": 5102,
+    "bloque": "Estatuto ADIF (RD 2395/2004)",
+    "pregunta": "¿Qué debe tener en cuenta el ADIF en el ejercicio de su autonomía de gestión según el artículo 2 de su Estatuto?",
+    "opciones": [
+      "Únicamente la maximización del beneficio económico de la entidad.",
+      "La garantía del interés público, la satisfacción de las necesidades sociales con la máxima calidad, la seguridad de los usuarios y la eficacia global del sistema ferroviario.",
+      "Exclusivamente las directrices del Ministerio de Economía y Hacienda.",
+      "Los intereses de las comunidades autónomas por encima del interés general."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 2 exige que el ADIF, en su autonomía de gestión, tenga en cuenta la garantía del interés público, la máxima calidad, la seguridad de los usuarios y la eficacia global del sistema ferroviario."
+  },
+  {
+    "id": 5103,
+    "bloque": "Estatuto ADIF (RD 2395/2004)",
+    "pregunta": "¿Puede el ADIF prestar servicios de transporte ferroviario según el artículo 3.2 de su Estatuto?",
+    "opciones": [
+      "Sí, sin ninguna limitación.",
+      "No, en ningún caso.",
+      "No, salvo aquellos que sean inherentes a su propia actividad.",
+      "Sí, pero solo mediante concesión a RENFE-Operadora."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 3.2 establece que el ADIF no podrá prestar servicios de transporte ferroviario, salvo aquellos que sean inherentes a su propia actividad."
+  },
+  {
+    "id": 5104,
+    "bloque": "Estatuto ADIF (RD 2395/2004)",
+    "pregunta": "Según el artículo 4 del Estatuto, ¿con quién puede el ADIF celebrar convenios de colaboración?",
+    "opciones": [
+      "Únicamente con la Unión Europea.",
+      "Con las Comunidades Autónomas, la Administración General del Estado, RENFE-Operadora y cualquier entidad pública o privada.",
+      "Solo con empresas ferroviarias extranjeras.",
+      "Únicamente con Ayuntamientos."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 4 permite al ADIF celebrar convenios con Comunidades Autónomas, con la Administración General del Estado y otras Administraciones, así como convenios de colaboración con RENFE-Operadora, empresas ferroviarias o cualquier entidad pública o privada."
+  },
+  {
+    "id": 5105,
+    "bloque": "Estatuto ADIF (RD 2395/2004)",
+    "pregunta": "En materia de expropiaciones para la construcción de infraestructuras ferroviarias, ¿quién ejerce la potestad expropiatoria y quién es el beneficiario, según el artículo 7?",
+    "opciones": [
+      "La potestad expropiatoria y la condición de beneficiario corresponden ambas al ADIF.",
+      "La potestad expropiatoria la ejerce la Administración General del Estado y el beneficiario es el ADIF, que abona el justiprecio.",
+      "La potestad expropiatoria corresponde a las Comunidades Autónomas afectadas.",
+      "La potestad expropiatoria y la condición de beneficiario corresponden al Ministerio de Hacienda."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 7.1.a) atribuye la potestad expropiatoria a la Administración General del Estado, siendo el ADIF el beneficiario de la expropiación, que abona el justiprecio."
+  },
+  {
+    "id": 5106,
+    "bloque": "Estatuto ADIF (RD 2395/2004)",
+    "pregunta": "¿Qué se entiende por mantenimiento de infraestructura ferroviaria según el artículo 10 del Estatuto del ADIF?",
+    "opciones": [
+      "Solo las obras de nueva construcción de líneas ferroviarias.",
+      "El conjunto de operaciones de conservación, reparación, reposición y actualización tecnológica de elementos que permitan preservar las infraestructuras en condiciones de operatividad y seguridad adecuadas.",
+      "Exclusivamente la limpieza de estaciones.",
+      "La gestión comercial de billetes."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 10.1 define el mantenimiento de infraestructura ferroviaria como el conjunto de operaciones de conservación, reparación, reposición y actualización tecnológica que preserven la operatividad y seguridad de la infraestructura."
+  },
+  {
+    "id": 5107,
+    "bloque": "Estatuto ADIF (RD 2395/2004)",
+    "pregunta": "¿Pueden encomendarse a terceros las funciones de gestión del sistema de control, circulación y seguridad de la infraestructura ferroviaria, según el artículo 11.2?",
+    "opciones": [
+      "Sí, sin restricción alguna.",
+      "No, con la única excepción prevista en el artículo 1.7 del Real Decreto-ley 15/2013, de 13 de diciembre.",
+      "Sí, siempre que lo autorice la Comunidad Autónoma correspondiente.",
+      "No se regula esta cuestión en el Estatuto."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 11.2 establece que las funciones inherentes a la gestión del sistema de control, circulación y seguridad no podrán encomendarse a terceros, salvo la excepción del artículo 1.7 del Real Decreto-ley 15/2013."
+  },
+  {
+    "id": 5108,
+    "bloque": "Estatuto ADIF (RD 2395/2004)",
+    "pregunta": "¿A qué normativa se somete con carácter general la contratación del ADIF según el artículo 13.2 de su Estatuto?",
+    "opciones": [
+      "Exclusivamente al Código Civil.",
+      "A la Ley 31/2007, de 30 de octubre, sobre procedimientos de contratación en los sectores del agua, la energía, los transportes y los servicios postales.",
+      "A la normativa de contratación de la Unión Europea directamente aplicable sin transposición.",
+      "A ninguna normativa específica, rigiéndose por sus propias instrucciones internas en todo caso."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 13.2 dispone que el ADIF contratará con arreglo a la Ley 31/2007, sobre procedimientos de contratación en los sectores del agua, la energía, los transportes y los servicios postales."
+  },
+  {
+    "id": 5109,
+    "bloque": "Estatuto ADIF (RD 2395/2004)",
+    "pregunta": "¿Cuáles son los órganos de gobierno del ADIF según el artículo 14 de su Estatuto?",
+    "opciones": [
+      "El Consejo de Administración y el Presidente.",
+      "La Junta General de Accionistas y el Consejero Delegado.",
+      "El Ministro de Fomento y el Secretario de Estado.",
+      "El Presidente, el Vicepresidente y el Director General únicamente."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 14 establece que los órganos de gobierno del ADIF son el Consejo de Administración y el Presidente."
+  },
+  {
+    "id": 5110,
+    "bloque": "Estatuto ADIF (RD 2395/2004)",
+    "pregunta": "¿Cómo está formado el Consejo de Administración del ADIF según el artículo 15.1?",
+    "opciones": [
+      "Por el Presidente y un mínimo de nueve y un máximo de diez Vocales, nombrados y cesados por el Ministerio de Fomento.",
+      "Por quince miembros elegidos por sufragio entre los trabajadores.",
+      "Por el Presidente y exactamente cinco Vocales designados por el Consejo de Ministros.",
+      "Por representantes exclusivamente de las Comunidades Autónomas."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 15.1 dispone que el Consejo de Administración está formado por el Presidente y por un mínimo de nueve y un máximo de diez Vocales, cuyo nombramiento y cese corresponde al Ministerio de Fomento."
+  },
+  {
+    "id": 5111,
+    "bloque": "Estatuto ADIF (RD 2395/2004)",
+    "pregunta": "¿Con qué frecuencia mínima debe reunirse el Consejo de Administración del ADIF según el artículo 19.1?",
+    "opciones": [
+      "Una vez cada dos años.",
+      "Al menos once veces al año.",
+      "Solo cuando lo solicite el Ministerio de Fomento.",
+      "Trimestralmente, cuatro veces al año."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 19.1 establece que el Consejo de Administración se reunirá tantas veces como sea necesario y, al menos, once veces al año."
+  },
+  {
+    "id": 5112,
+    "bloque": "Estatuto ADIF (RD 2395/2004)",
+    "pregunta": "¿Cómo se adoptan los acuerdos del Consejo de Administración del ADIF y qué ocurre en caso de empate, según el artículo 20.1?",
+    "opciones": [
+      "Por mayoría simple; en caso de empate se repite la votación al día siguiente.",
+      "Por mayoría absoluta de los miembros presentes o representados; en caso de empate el Presidente tiene voto de calidad.",
+      "Por unanimidad obligatoria en todos los casos.",
+      "Por sorteo entre los Vocales presentes."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 20.1 fija que los acuerdos se toman por mayoría absoluta de votos de los miembros presentes o representados, y que en caso de empate el Presidente dispone de voto de calidad."
+  },
+  {
+    "id": 5113,
+    "bloque": "Estatuto ADIF (RD 2395/2004)",
+    "pregunta": "¿Quién nombra al Presidente del ADIF según el artículo 23.1 de su Estatuto?",
+    "opciones": [
+      "El Consejo de Ministros, a propuesta del Ministro de Fomento.",
+      "El propio Consejo de Administración por mayoría simple.",
+      "El Rey, a propuesta del Congreso de los Diputados.",
+      "El Secretario General de Infraestructuras directamente."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 23.1 atribuye el nombramiento del Presidente del ADIF al Consejo de Ministros, a propuesta del Ministro de Fomento."
+  },
+  {
+    "id": 5114,
+    "bloque": "Estatuto ADIF (RD 2395/2004)",
+    "pregunta": "¿A qué régimen de incompatibilidades está sujeto el personal del ADIF según el artículo 28 de su Estatuto?",
+    "opciones": [
+      "Al régimen establecido en la Ley 53/1984, de 26 de diciembre, de Incompatibilidades del Personal al Servicio de las Administraciones Públicas.",
+      "No existe régimen de incompatibilidades para el personal del ADIF.",
+      "Al Convenio Colectivo de RENFE-Operadora exclusivamente.",
+      "Al Código de Comercio."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 28.1 sujeta al personal del ADIF al régimen de incompatibilidades de la Ley 53/1984, de Incompatibilidades del Personal al Servicio de las Administraciones Públicas."
+  },
+  {
+    "id": 5115,
+    "bloque": "Estatuto ADIF (RD 2395/2004)",
+    "pregunta": "¿A qué rama del Derecho se ajusta el régimen jurídico del personal laboral del ADIF según el artículo 27?",
+    "opciones": [
+      "Al Derecho administrativo funcionarial.",
+      "Al Derecho laboral, conforme al artículo 25 de la Ley del Sector Ferroviario.",
+      "Al Derecho mercantil societario.",
+      "Al Derecho militar."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 27 establece que el régimen jurídico del personal laboral del ADIF se ajusta al Derecho laboral, conforme al artículo 25 de la Ley del Sector Ferroviario."
+  },
+  {
+    "id": 5116,
+    "bloque": "Estatuto ADIF (RD 2395/2004)",
+    "pregunta": "Según el artículo 30 del Estatuto, ¿tiene el ADIF patrimonio propio?",
+    "opciones": [
+      "No, todo su patrimonio pertenece a la Administración General del Estado.",
+      "Sí, tiene un patrimonio propio, distinto del de la Administración General del Estado, integrado por el conjunto de bienes, derechos y obligaciones de los que sea titular.",
+      "Solo tiene patrimonio propio en materia de bienes muebles.",
+      "Su patrimonio pertenece a RENFE-Operadora."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 30.1 reconoce al ADIF un patrimonio propio, distinto del de la Administración General del Estado, para el cumplimiento de sus fines."
+  },
+  {
+    "id": 5117,
+    "bloque": "Estatuto ADIF (RD 2395/2004)",
+    "pregunta": "¿Quién debe declarar la innecesariedad de un bien de dominio público del ADIF antes de su desafectación, según el artículo 31?",
+    "opciones": [
+      "El Ministerio de Hacienda.",
+      "El Consejo de Administración.",
+      "El Tribunal de Cuentas.",
+      "La Comisión Nacional de los Mercados y la Competencia."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 31 exige que la desafectación se lleve a cabo previa declaración de innecesariedad realizada por el Consejo de Administración."
+  },
+  {
+    "id": 5118,
+    "bloque": "Estatuto ADIF (RD 2395/2004)",
+    "pregunta": "Del remanente resultante de la aplicación de resultados del ADIF, ¿qué porcentaje se detrae para dotar un fondo destinado a futuras necesidades de organización, según el artículo 43?",
+    "opciones": [
+      "El 50 por 100.",
+      "El 20 por 100.",
+      "El 5 por 100.",
+      "No se detrae ningún porcentaje."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 43 dispone que del remanente ingresado en el Tesoro Público se detraerá previamente un 20 por 100 destinado a un fondo para futuras necesidades de organización y operativas, hasta un máximo del 10 por 100 de los gastos de explotación del último ejercicio cerrado."
+  },
+  {
+    "id": 5119,
+    "bloque": "Estatuto ADIF (RD 2395/2004)",
+    "pregunta": "Además de ADIF, ¿con qué otra denominación puede identificarse el Administrador de Infraestructuras Ferroviarias en sus relaciones externas, según la disposición adicional primera del Real Decreto?",
+    "opciones": [
+      "RENFE-Infraestructura.",
+      "ADIF-Alta Velocidad.",
+      "Gestor de Infraestructuras Ferroviarias.",
+      "Red Nacional Ferroviaria."
+    ],
+    "correcta": 0,
+    "explicacion": "La disposición adicional primera permite que el ADIF pueda identificarse en sus relaciones externas como RENFE-Infraestructura, sin perjuicio del acrónimo ADIF."
+  },
+  {
+    "id": 5120,
+    "bloque": "Estatuto ADIF (RD 2395/2004)",
+    "pregunta": "¿Qué se entiende que existe entre la extinta entidad Gestor de Infraestructuras Ferroviarias (GIF) y el ADIF a efectos del artículo 44 del Estatuto de los Trabajadores, según la disposición adicional segunda?",
+    "opciones": [
+      "Una fusión por absorción sin efectos laborales.",
+      "Una sucesión de empresas, integrándose los trabajadores del GIF en el ADIF.",
+      "Ninguna relación jurídica, ya que son entidades independientes.",
+      "Una cesión ilegal de trabajadores."
+    ],
+    "correcta": 1,
+    "explicacion": "La disposición adicional segunda establece que, a efectos del artículo 44 del Estatuto de los Trabajadores, existe sucesión de empresas entre el GIF y el ADIF, integrándose los trabajadores del primero en el segundo."
+  },
+  {
+    "id": 5201,
+    "bloque": "Ley 31/1995 (Prevención de Riesgos Laborales)",
+    "pregunta": "Según el artículo 3 de la Ley 31/1995, ¿en qué ámbito de las funciones públicas no será de aplicación la Ley cuando sus particularidades lo impidan?",
+    "opciones": [
+      "En el personal de limpieza y mantenimiento de edificios administrativos.",
+      "En las actividades de policía, seguridad y resguardo aduanero, entre otras.",
+      "En el personal docente universitario a tiempo completo.",
+      "En el personal directivo de las sociedades mercantiles públicas."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 3.2 excluye la aplicación de la Ley en las funciones públicas de policía, seguridad y resguardo aduanero, servicios operativos de protección civil y peritaje forense en casos de grave riesgo, y Fuerzas Armadas y actividades militares de la Guardia Civil, sin perjuicio de que la Ley inspire su normativa específica."
+  },
+  {
+    "id": 5202,
+    "bloque": "Ley 31/1995 (Prevención de Riesgos Laborales)",
+    "pregunta": "¿Cómo define el artículo 4 de la Ley 31/1995 el concepto de «riesgo laboral»?",
+    "opciones": [
+      "La posibilidad de que un trabajador sufra un determinado daño derivado del trabajo.",
+      "El conjunto de medidas adoptadas para evitar accidentes en el centro de trabajo.",
+      "Cualquier máquina o instalación utilizada en el desarrollo de la actividad laboral.",
+      "La probabilidad de que se produzca un accidente de tráfico in itinere."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 4.2º define el riesgo laboral como la posibilidad de que un trabajador sufra un determinado daño derivado del trabajo, debiendo valorarse conjuntamente la probabilidad de que se produzca el daño y la severidad del mismo para calificar su gravedad."
+  },
+  {
+    "id": 5203,
+    "bloque": "Ley 31/1995 (Prevención de Riesgos Laborales)",
+    "pregunta": "De acuerdo con el artículo 4 de la Ley 31/1995, ¿qué se entiende por «riesgo laboral grave e inminente»?",
+    "opciones": [
+      "Aquel que se ha materializado ya en un accidente con baja laboral superior a un día.",
+      "Aquel que resulte probable racionalmente que se materialice en un futuro inmediato y pueda suponer un daño grave para la salud.",
+      "Cualquier riesgo detectado por la Inspección de Trabajo en una visita programada.",
+      "El riesgo derivado exclusivamente del uso de equipos de trabajo sin certificación CE."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 4.4º define el riesgo laboral grave e inminente como aquel que resulte probable racionalmente que se materialice en un futuro inmediato y pueda suponer un daño grave para la salud de los trabajadores."
+  },
+  {
+    "id": 5204,
+    "bloque": "Ley 31/1995 (Prevención de Riesgos Laborales)",
+    "pregunta": "¿Qué órgano tiene la consideración de científico-técnico especializado de la Administración General del Estado en materia de seguridad y salud en el trabajo, conforme al artículo 8 de la Ley 31/1995?",
+    "opciones": [
+      "La Comisión Nacional de Seguridad y Salud en el Trabajo.",
+      "El Instituto Nacional de Seguridad e Higiene en el Trabajo.",
+      "La Inspección de Trabajo y Seguridad Social.",
+      "El Consejo Económico y Social."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 8 atribuye al Instituto Nacional de Seguridad e Higiene en el Trabajo la condición de órgano científico técnico especializado de la Administración General del Estado, con funciones de análisis, estudio y promoción de la mejora de las condiciones de seguridad y salud en el trabajo."
+  },
+  {
+    "id": 5205,
+    "bloque": "Ley 31/1995 (Prevención de Riesgos Laborales)",
+    "pregunta": "Según el artículo 9 de la Ley 31/1995, ¿qué facultad tiene el Inspector de Trabajo cuando advierte un riesgo grave e inminente para la seguridad o salud de los trabajadores?",
+    "opciones": [
+      "Ordenar la paralización inmediata de los trabajos.",
+      "Imponer directamente el cierre definitivo del centro de trabajo.",
+      "Suspender la actividad de la empresa durante un año.",
+      "Iniciar un procedimiento penal contra el empresario."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 9.1.f) faculta a la Inspección de Trabajo y Seguridad Social para ordenar la paralización inmediata de trabajos cuando, a juicio del inspector, se advierta la existencia de riesgo grave e inminente para la seguridad o salud de los trabajadores."
+  },
+  {
+    "id": 5206,
+    "bloque": "Ley 31/1995 (Prevención de Riesgos Laborales)",
+    "pregunta": "¿Cómo se configura la Comisión Nacional de Seguridad y Salud en el Trabajo según el artículo 13 de la Ley 31/1995?",
+    "opciones": [
+      "Como órgano colegiado asesor de las Administraciones públicas y de participación institucional en materia de seguridad y salud en el trabajo.",
+      "Como organismo autónomo dependiente en exclusiva del Ministerio de Sanidad.",
+      "Como tribunal arbitral para resolver conflictos entre empresarios y trabajadores.",
+      "Como entidad gestora de la Seguridad Social especializada en accidentes de trabajo."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 13.1 crea la Comisión Nacional de Seguridad y Salud en el Trabajo como órgano colegiado asesor de las Administraciones públicas en la formulación de las políticas de prevención y órgano de participación institucional en la materia."
+  },
+  {
+    "id": 5207,
+    "bloque": "Ley 31/1995 (Prevención de Riesgos Laborales)",
+    "pregunta": "Conforme al artículo 14 de la Ley 31/1995, ¿sobre quién debe recaer el coste de las medidas relativas a la seguridad y la salud en el trabajo?",
+    "opciones": [
+      "Sobre los trabajadores, mediante descuento proporcional en nómina.",
+      "En ningún caso deberá recaer sobre los trabajadores.",
+      "Sobre la Mutua colaboradora, con independencia del tipo de medida.",
+      "Se reparte a partes iguales entre empresa y trabajador."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 14.5 establece expresamente que el coste de las medidas relativas a la seguridad y la salud en el trabajo no deberá recaer en modo alguno sobre los trabajadores."
+  },
+  {
+    "id": 5208,
+    "bloque": "Ley 31/1995 (Prevención de Riesgos Laborales)",
+    "pregunta": "¿Cuál de los siguientes es un principio de la acción preventiva recogido en el artículo 15 de la Ley 31/1995?",
+    "opciones": [
+      "Adoptar medidas que antepongan la protección individual a la colectiva.",
+      "Combatir los riesgos en su origen.",
+      "Sustituir lo seguro por procedimientos más económicos.",
+      "Priorizar la corrección de daños ya producidos frente a su evaluación previa."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 15.1.c) recoge entre los principios de la acción preventiva «combatir los riesgos en su origen», frente a otros principios como evitar los riesgos, evaluar los que no se puedan evitar o anteponer la protección colectiva a la individual."
+  },
+  {
+    "id": 5209,
+    "bloque": "Ley 31/1995 (Prevención de Riesgos Laborales)",
+    "pregunta": "Según el artículo 16 de la Ley 31/1995, ¿a través de qué instrumento debe integrarse la prevención de riesgos laborales en el sistema general de gestión de la empresa?",
+    "opciones": [
+      "Del plan de prevención de riesgos laborales.",
+      "De la auditoría anual de cuentas de la empresa.",
+      "Del convenio colectivo sectorial aplicable.",
+      "Del contrato de seguro de responsabilidad civil."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 16.1 dispone que la prevención de riesgos laborales deberá integrarse en el sistema general de gestión de la empresa mediante la implantación y aplicación de un plan de prevención de riesgos laborales, que incluirá la estructura organizativa, responsabilidades, funciones, prácticas y recursos necesarios."
+  },
+  {
+    "id": 5210,
+    "bloque": "Ley 31/1995 (Prevención de Riesgos Laborales)",
+    "pregunta": "¿En qué supuesto deben utilizarse los equipos de protección individual, según el artículo 17 de la Ley 31/1995?",
+    "opciones": [
+      "Siempre, con independencia de que existan medios de protección colectiva.",
+      "Cuando los riesgos no se puedan evitar o no puedan limitarse suficientemente por medios de protección colectiva o por medidas de organización del trabajo.",
+      "Únicamente cuando lo solicite expresamente el trabajador afectado.",
+      "Solo en las empresas de más de cincuenta trabajadores."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 17.2 establece que los equipos de protección individual deberán utilizarse cuando los riesgos no se puedan evitar o no puedan limitarse suficientemente por medios técnicos de protección colectiva o mediante medidas, métodos o procedimientos de organización del trabajo."
+  },
+  {
+    "id": 5211,
+    "bloque": "Ley 31/1995 (Prevención de Riesgos Laborales)",
+    "pregunta": "¿En qué momentos debe garantizar el empresario que el trabajador reciba formación en materia preventiva, según el artículo 19 de la Ley 31/1995?",
+    "opciones": [
+      "Únicamente al finalizar el período de prueba del contrato.",
+      "En el momento de su contratación, y cuando se produzcan cambios de funciones o se introduzcan nuevas tecnologías o cambios en los equipos de trabajo.",
+      "Solo cuando lo exija expresamente la Inspección de Trabajo.",
+      "Cada cinco años, con independencia de los cambios en el puesto de trabajo."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 19.1 obliga al empresario a garantizar formación teórica y práctica suficiente y adecuada tanto en el momento de la contratación como cuando se produzcan cambios en las funciones desempeñadas o se introduzcan nuevas tecnologías o cambios en los equipos de trabajo."
+  },
+  {
+    "id": 5212,
+    "bloque": "Ley 31/1995 (Prevención de Riesgos Laborales)",
+    "pregunta": "El artículo 20 de la Ley 31/1995 obliga al empresario a analizar las posibles situaciones de emergencia y a adoptar medidas en materia de...",
+    "opciones": [
+      "Primeros auxilios, lucha contra incendios y evacuación de los trabajadores.",
+      "Formación continua exclusivamente en idiomas técnicos.",
+      "Contratación de un seguro de vida obligatorio para toda la plantilla.",
+      "Publicidad institucional sobre la política de calidad de la empresa."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 20 exige al empresario analizar las posibles situaciones de emergencia y adoptar las medidas necesarias en materia de primeros auxilios, lucha contra incendios y evacuación de los trabajadores, designando personal encargado y garantizando su formación y medios adecuados."
+  },
+  {
+    "id": 5213,
+    "bloque": "Ley 31/1995 (Prevención de Riesgos Laborales)",
+    "pregunta": "Cuando el empresario no adopte las medidas necesarias ante un riesgo grave e inminente, ¿qué pueden acordar los representantes legales de los trabajadores según el artículo 21.3 de la Ley 31/1995?",
+    "opciones": [
+      "La paralización de la actividad de los trabajadores afectados por el riesgo, por mayoría de sus miembros.",
+      "El despido colectivo inmediato del personal directivo responsable.",
+      "La disolución del Comité de Seguridad y Salud.",
+      "La imposición directa de una sanción económica al empresario."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 21.3 permite a los representantes legales de los trabajadores acordar, por mayoría de sus miembros, la paralización de la actividad de los trabajadores afectados por el riesgo, debiendo comunicarse de inmediato a la empresa y a la autoridad laboral, que en veinticuatro horas anulará o ratificará la paralización."
+  },
+  {
+    "id": 5214,
+    "bloque": "Ley 31/1995 (Prevención de Riesgos Laborales)",
+    "pregunta": "Según el artículo 22 de la Ley 31/1995, ¿qué carácter tiene, con carácter general, la vigilancia periódica del estado de salud de los trabajadores?",
+    "opciones": [
+      "Obligatorio en todo caso, sin necesidad de consentimiento del trabajador.",
+      "Voluntario, salvo determinadas excepciones legalmente previstas.",
+      "Facultativo únicamente para el personal directivo de la empresa.",
+      "Trimestral y siempre a cargo del propio trabajador."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 22.1 establece que la vigilancia de la salud solo podrá llevarse a cabo cuando el trabajador preste su consentimiento, exceptuándose ese carácter voluntario en supuestos tasados, como cuando sea imprescindible para evaluar los efectos de las condiciones de trabajo o para verificar si el estado de salud del trabajador supone un peligro."
+  },
+  {
+    "id": 5215,
+    "bloque": "Ley 31/1995 (Prevención de Riesgos Laborales)",
+    "pregunta": "Si el cambio de puesto de trabajo de una trabajadora embarazada no resulta técnica u objetivamente posible, ¿qué prevé el artículo 26.3 de la Ley 31/1995?",
+    "opciones": [
+      "El despido automático de la trabajadora con indemnización reducida.",
+      "La suspensión del contrato por riesgo durante el embarazo.",
+      "La reducción de su jornada laboral al cincuenta por ciento sin derecho a prestación.",
+      "El traslado forzoso a un centro de trabajo distinto sin compensación."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 26.3 prevé que, si el cambio de puesto no resulta técnica u objetivamente posible o no puede razonablemente exigirse, podrá declararse el paso de la trabajadora a la situación de suspensión del contrato por riesgo durante el embarazo, conforme al artículo 45.1.d) del Estatuto de los Trabajadores."
+  },
+  {
+    "id": 5216,
+    "bloque": "Ley 31/1995 (Prevención de Riesgos Laborales)",
+    "pregunta": "¿Cuál de las siguientes es una obligación de los trabajadores en materia de prevención de riesgos según el artículo 29 de la Ley 31/1995?",
+    "opciones": [
+      "Elaborar y aprobar el plan de prevención de riesgos laborales de la empresa.",
+      "Usar adecuadamente las máquinas, aparatos y sustancias peligrosas con las que desarrollen su actividad.",
+      "Contratar por su cuenta un servicio de prevención ajeno.",
+      "Realizar la evaluación inicial de riesgos del puesto de trabajo."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 29.2.1º obliga a los trabajadores a usar adecuadamente, de acuerdo con su naturaleza y los riesgos previsibles, las máquinas, aparatos, herramientas, sustancias peligrosas y demás medios con los que desarrollen su actividad."
+  },
+  {
+    "id": 5217,
+    "bloque": "Ley 31/1995 (Prevención de Riesgos Laborales)",
+    "pregunta": "Según el artículo 30 de la Ley 31/1995, ¿en qué empresas puede el empresario asumir personalmente las funciones de prevención de riesgos profesionales?",
+    "opciones": [
+      "En empresas de hasta diez trabajadores, y hasta veinticinco si disponen de un único centro de trabajo, cumpliendo los requisitos legales.",
+      "En cualquier empresa, con independencia de su tamaño o actividad.",
+      "Solo en empresas del sector público con menos de cinco empleados.",
+      "Nunca; siempre debe recurrirse a un servicio de prevención ajeno."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 30.5 permite al empresario asumir personalmente las funciones preventivas en empresas de hasta diez trabajadores, y también en las de hasta veinticinco trabajadores si disponen de un único centro de trabajo, siempre que desarrolle de forma habitual su actividad en el centro y tenga la capacidad necesaria."
+  },
+  {
+    "id": 5218,
+    "bloque": "Ley 31/1995 (Prevención de Riesgos Laborales)",
+    "pregunta": "¿En cuál de estos casos es necesaria la presencia de los recursos preventivos en el centro de trabajo, conforme al artículo 32 bis de la Ley 31/1995?",
+    "opciones": [
+      "Cuando se realicen actividades o procesos reglamentariamente considerados peligrosos o con riesgos especiales.",
+      "Siempre que la empresa tenga más de cien trabajadores en plantilla.",
+      "Únicamente durante el primer mes de actividad de la empresa.",
+      "Cuando lo solicite un cliente externo de la empresa."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 32 bis.1 exige la presencia de recursos preventivos, entre otros supuestos, cuando se realicen actividades o procesos que reglamentariamente sean considerados como peligrosos o con riesgos especiales, o cuando los riesgos puedan verse agravados por la concurrencia de operaciones diversas."
+  },
+  {
+    "id": 5219,
+    "bloque": "Ley 31/1995 (Prevención de Riesgos Laborales)",
+    "pregunta": "Según la escala del artículo 35 de la Ley 31/1995, ¿cuántos Delegados de Prevención corresponden a una empresa de entre 101 y 500 trabajadores?",
+    "opciones": [
+      "2 Delegados de Prevención.",
+      "3 Delegados de Prevención.",
+      "4 Delegados de Prevención.",
+      "5 Delegados de Prevención."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 35.2 establece la escala de Delegados de Prevención en función de la plantilla, correspondiendo 3 Delegados de Prevención a las empresas de entre 101 y 500 trabajadores."
+  },
+  {
+    "id": 5220,
+    "bloque": "Ley 31/1995 (Prevención de Riesgos Laborales)",
+    "pregunta": "¿A partir de qué número de trabajadores es obligatorio constituir un Comité de Seguridad y Salud, según el artículo 38 de la Ley 31/1995?",
+    "opciones": [
+      "A partir de 6 trabajadores.",
+      "A partir de 30 trabajadores.",
+      "A partir de 50 trabajadores.",
+      "A partir de 100 trabajadores."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 38.2 dispone que se constituirá un Comité de Seguridad y Salud en todas las empresas o centros de trabajo que cuenten con 50 o más trabajadores, formado paritariamente por los Delegados de Prevención y el empresario o sus representantes."
+  },
+  {
+    "id": 5301,
+    "bloque": "Ley 53/1984 (Incompatibilidades AAPP)",
+    "pregunta": "¿Cuál es el principio fundamental del que parte la Ley 53/1984 de Incompatibilidades, conforme a su artículo primero?",
+    "opciones": [
+      "La dedicación del personal al servicio de las Administraciones Públicas a un solo puesto de trabajo, salvo las excepciones previstas en la propia Ley.",
+      "La libre concurrencia de los funcionarios a cuantos puestos públicos deseen desempeñar.",
+      "La obligatoriedad de compatibilizar siempre un puesto público con uno privado.",
+      "La prohibición absoluta de cualquier actividad privada, sin excepción alguna."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo primero.1 establece como principio fundamental la dedicación del personal al servicio de las Administraciones Públicas a un solo puesto de trabajo, sin más excepciones que las que demande el propio servicio público."
+  },
+  {
+    "id": 5302,
+    "bloque": "Ley 53/1984 (Incompatibilidades AAPP)",
+    "pregunta": "Según el artículo primero.3 de la Ley 53/1984, ¿con qué es incompatible el desempeño de un puesto de trabajo público en todo caso?",
+    "opciones": [
+      "Con el ejercicio de cualquier cargo, profesión o actividad que pueda impedir o menoscabar el estricto cumplimiento de sus deberes o comprometer su imparcialidad o independencia.",
+      "Exclusivamente con la pertenencia a partidos políticos legalmente inscritos.",
+      "Con la residencia habitual fuera del municipio donde se ubique el puesto de trabajo.",
+      "Con la titularidad de cualquier bien inmueble no afecto a la actividad pública."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo primero.3 dispone que, en cualquier caso, el desempeño de un puesto de trabajo será incompatible con el ejercicio de cualquier cargo, profesión o actividad, público o privado, que pueda impedir o menoscabar el estricto cumplimiento de los deberes o comprometer la imparcialidad o independencia del empleado."
+  },
+  {
+    "id": 5303,
+    "bloque": "Ley 53/1984 (Incompatibilidades AAPP)",
+    "pregunta": "Conforme al artículo segundo de la Ley 53/1984, ¿a qué personal de empresas resulta de aplicación la Ley por razón de la participación pública en su capital?",
+    "opciones": [
+      "Al que preste servicios en empresas en que la participación pública, directa o indirecta, sea superior al 50 por 100.",
+      "Únicamente al que preste servicios en empresas cotizadas en bolsa.",
+      "Al personal de cualquier empresa privada que contrate con la Administración.",
+      "Solo al personal directivo de empresas con capital público minoritario."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo segundo.1.h) incluye en el ámbito de aplicación de la Ley al personal que preste servicios en empresas en que la participación del capital, directa o indirectamente, de las Administraciones Públicas sea superior al 50 por 100."
+  },
+  {
+    "id": 5304,
+    "bloque": "Ley 53/1984 (Incompatibilidades AAPP)",
+    "pregunta": "¿En qué supuestos, según el artículo tercero de la Ley 53/1984, podrá el personal comprendido en su ámbito desempeñar un segundo puesto de trabajo en el sector público?",
+    "opciones": [
+      "En cualquier caso, sin necesidad de autorización previa.",
+      "Solo en los supuestos previstos para las funciones docente y sanitaria, y en los que por razón de interés público se determine reglamentariamente.",
+      "Únicamente cuando el segundo puesto esté situado en otra Comunidad Autónoma.",
+      "Solamente si ambos puestos están retribuidos por debajo del salario mínimo interprofesional."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo tercero.1 limita el desempeño de un segundo puesto público a los supuestos previstos para las funciones docente y sanitaria y a aquellos que, por razón de interés público, determine el Consejo de Ministros u órgano de gobierno autonómico, exigiéndose en todo caso previa y expresa autorización de compatibilidad."
+  },
+  {
+    "id": 5305,
+    "bloque": "Ley 53/1984 (Incompatibilidades AAPP)",
+    "pregunta": "¿Qué establece el artículo tercero.2 de la Ley 53/1984 respecto de la pensión de jubilación o retiro?",
+    "opciones": [
+      "Que es compatible sin límites con el desempeño de cualquier puesto público.",
+      "Que el desempeño de un puesto en el sector público es incompatible con la percepción de pensión de jubilación o retiro, quedando esta en suspenso mientras dure el desempeño del puesto.",
+      "Que la pensión se reduce automáticamente a la mitad si se compatibiliza con un puesto público.",
+      "Que solo afecta a las pensiones del régimen general de la Seguridad Social, no a los Derechos Pasivos."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo tercero.2 declara incompatible el desempeño de un puesto en el sector público con la percepción de pensión de jubilación o retiro por Derechos Pasivos o por cualquier régimen de Seguridad Social público y obligatorio, quedando la pensión en suspenso durante el desempeño del puesto."
+  },
+  {
+    "id": 5306,
+    "bloque": "Ley 53/1984 (Incompatibilidades AAPP)",
+    "pregunta": "Según el artículo cuarto de la Ley 53/1984, ¿para qué puesto docente podrá autorizarse la compatibilidad en régimen de dedicación no superior a tiempo parcial?",
+    "opciones": [
+      "Catedrático de universidad con dedicación exclusiva.",
+      "Profesor universitario asociado.",
+      "Director de un centro de investigación público.",
+      "Inspector de educación con dedicación completa."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo cuarto.1 permite autorizar la compatibilidad, cumplidas las restantes exigencias de la Ley, para el desempeño de un puesto de trabajo en la esfera docente como Profesor universitario asociado, en régimen de dedicación no superior a la de tiempo parcial."
+  },
+  {
+    "id": 5307,
+    "bloque": "Ley 53/1984 (Incompatibilidades AAPP)",
+    "pregunta": "¿Con cuál de los siguientes cargos electivos puede compatibilizar sus actividades el personal incluido en el ámbito de la Ley 53/1984, conforme a su artículo quinto?",
+    "opciones": [
+      "Miembro de las Corporaciones locales, salvo que desempeñe en ellas un cargo retribuido en régimen de dedicación exclusiva.",
+      "Presidente del Gobierno de la Nación, sin restricción alguna.",
+      "Diputado en el Parlamento Europeo, sin necesidad de autorización.",
+      "Alcalde de un municipio de más de cien mil habitantes en cualquier caso."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo quinto.1.b) permite compatibilizar las actividades con la condición de miembro de las Corporaciones locales, salvo que se desempeñe en ellas un cargo retribuido en régimen de dedicación exclusiva."
+  },
+  {
+    "id": 5308,
+    "bloque": "Ley 53/1984 (Incompatibilidades AAPP)",
+    "pregunta": "Según el artículo sexto de la Ley 53/1984, ¿qué tipo de actividad puede autorizarse excepcionalmente aunque no corresponda a las funciones del personal adscrito a la Administración?",
+    "opciones": [
+      "Actividades de investigación de carácter no permanente o de asesoramiento científico o técnico en supuestos concretos.",
+      "Actividades comerciales de venta directa al público sin limitación de horario.",
+      "La dirección permanente de una empresa mercantil privada del mismo sector.",
+      "El ejercicio de la abogacía frente a la propia Administración para la que se trabaja."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo sexto.1 permite autorizar excepcionalmente la compatibilidad para el ejercicio de actividades de investigación de carácter no permanente o de asesoramiento científico o técnico en supuestos concretos que no correspondan a las funciones propias del personal adscrito a la Administración, debiendo acreditarse mediante concurso público o especiales calificaciones."
+  },
+  {
+    "id": 5309,
+    "bloque": "Ley 53/1984 (Incompatibilidades AAPP)",
+    "pregunta": "¿Qué requisito impone el artículo séptimo de la Ley 53/1984 para autorizar la compatibilidad de actividades públicas en cuanto a las retribuciones?",
+    "opciones": [
+      "Que la cantidad total percibida por ambos puestos no supere la remuneración prevista para el cargo de Director General ni la del puesto principal incrementada en el porcentaje correspondiente según el grupo.",
+      "Que la retribución del segundo puesto duplique la del puesto principal.",
+      "Que ambos puestos estén remunerados exclusivamente mediante dietas.",
+      "Que no exista ningún límite retributivo si media autorización del Consejo de Ministros."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo séptimo.1 exige que la cantidad total percibida por ambos puestos no supere la remuneración prevista en los Presupuestos Generales del Estado para el cargo de Director General ni la del puesto principal incrementada en un porcentaje que varía, según el grupo del funcionario, entre el 30 y el 50 por 100."
+  },
+  {
+    "id": 5310,
+    "bloque": "Ley 53/1984 (Incompatibilidades AAPP)",
+    "pregunta": "Según el artículo octavo de la Ley 53/1984, ¿a cuántos Consejos de Administración u órganos de gobierno de Entidades o Empresas puede pertenecer, como máximo, el personal comprendido en su ámbito?",
+    "opciones": [
+      "A uno solo, sin excepción posible.",
+      "A un máximo de dos, salvo autorización excepcional para supuestos concretos.",
+      "A un máximo de cinco, sin necesidad de autorización.",
+      "No existe límite alguno si se trata de empresas públicas."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo octavo.1 establece que no se podrá pertenecer a más de dos Consejos de Administración u órganos de gobierno, salvo que excepcionalmente se autorice para supuestos concretos mediante acuerdo del Gobierno, órgano competente de la Comunidad Autónoma o Pleno de la Corporación Local."
+  },
+  {
+    "id": 5311,
+    "bloque": "Ley 53/1984 (Incompatibilidades AAPP)",
+    "pregunta": "¿A quién corresponde, con carácter general, la autorización o denegación de compatibilidad para un segundo puesto público en la Administración del Estado, según el artículo noveno de la Ley 53/1984?",
+    "opciones": [
+      "Al Ministerio de la Presidencia, a propuesta de la Subsecretaría del Departamento correspondiente.",
+      "Al Congreso de los Diputados, mediante votación en Pleno.",
+      "Al Tribunal Constitucional, previo recurso del interesado.",
+      "A la Agencia Estatal de Administración Tributaria en todo caso."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo noveno atribuye la autorización o denegación de compatibilidad para un segundo puesto público, en la Administración del Estado, al Ministerio de la Presidencia, a propuesta de la Subsecretaría del Departamento correspondiente, sin perjuicio de las competencias equivalentes en Comunidades Autónomas y Corporaciones Locales."
+  },
+  {
+    "id": 5312,
+    "bloque": "Ley 53/1984 (Incompatibilidades AAPP)",
+    "pregunta": "Si una persona accede a un nuevo puesto del sector público incompatible con el que venía desempeñando, ¿qué establece el artículo diez de la Ley 53/1984?",
+    "opciones": [
+      "Que deberá optar por uno de ellos dentro del plazo de toma de posesión, entendiéndose, a falta de opción, que opta por el nuevo puesto.",
+      "Que ambos puestos se declaran automáticamente extinguidos.",
+      "Que conservará ambos puestos hasta que se resuelva un expediente disciplinario.",
+      "Que deberá renunciar necesariamente al puesto de mayor antigüedad."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo diez obliga a optar por uno de los puestos dentro del plazo de toma de posesión; a falta de opción expresa, se entiende que se opta por el nuevo puesto, pasando a la situación de excedencia voluntaria en el que se venía desempeñando."
+  },
+  {
+    "id": 5313,
+    "bloque": "Ley 53/1984 (Incompatibilidades AAPP)",
+    "pregunta": "¿Qué prohíbe con carácter general el artículo once de la Ley 53/1984 en materia de actividades privadas?",
+    "opciones": [
+      "Ejercer actividades privadas, por cuenta propia o ajena, que se relacionen directamente con las que desarrolle el Departamento, Organismo o Entidad donde se preste servicio.",
+      "Cualquier actividad privada, sin excepción, aunque no guarde relación con el puesto público desempeñado.",
+      "Únicamente las actividades privadas remuneradas con más de 500 euros mensuales.",
+      "Las actividades privadas desarrolladas fuera del territorio nacional."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo once.1 prohíbe ejercer actividades privadas, incluidas las profesionales, por cuenta propia o ajena, cuando se relacionen directamente con las que desarrolle el Departamento, Organismo o Entidad en que se esté destinado, exceptuando las actividades particulares en ejercicio de un derecho legalmente reconocido."
+  },
+  {
+    "id": 5314,
+    "bloque": "Ley 53/1984 (Incompatibilidades AAPP)",
+    "pregunta": "Según el artículo doce de la Ley 53/1984, ¿en qué supuesto está prohibido en todo caso el ejercicio de actividades privadas?",
+    "opciones": [
+      "En los asuntos en que el empleado público esté interviniendo, haya intervenido en los dos últimos años o tenga que intervenir por razón de su puesto.",
+      "En cualquier actividad desarrollada durante las vacaciones anuales retribuidas.",
+      "En actividades privadas realizadas fuera del horario de la jornada laboral.",
+      "En actividades de voluntariado social no remuneradas."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo doce.1.a) prohíbe en todo caso el desempeño de actividades privadas en los asuntos en que el empleado esté interviniendo, haya intervenido en los dos últimos años o tenga que intervenir por razón de su puesto público."
+  },
+  {
+    "id": 5315,
+    "bloque": "Ley 53/1984 (Incompatibilidades AAPP)",
+    "pregunta": "¿Qué porcentaje máximo de participación en el capital de determinadas Empresas o Sociedades fija el artículo doce.1.d) de la Ley 53/1984 para el personal incluido en su ámbito de aplicación?",
+    "opciones": [
+      "El 10 por 100.",
+      "El 25 por 100.",
+      "El 33 por 100.",
+      "El 50 por 100."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo doce.1.d) prohíbe la participación superior al 10 por 100 en el capital de las Empresas o Sociedades concesionarias, contratistas o arrendatarias de servicios públicos a que se refiere el propio artículo."
+  },
+  {
+    "id": 5316,
+    "bloque": "Ley 53/1984 (Incompatibilidades AAPP)",
+    "pregunta": "¿Qué límite establece el artículo trece de la Ley 53/1984 para reconocer compatibilidad con actividades privadas a quien ya tiene autorizada la compatibilidad de un segundo puesto público?",
+    "opciones": [
+      "No podrá reconocerse compatibilidad si la suma de jornadas de ambos puestos es igual o superior a la jornada máxima en las Administraciones Públicas.",
+      "No existe límite si la actividad privada se ejerce en fin de semana.",
+      "El límite se fija en un máximo de tres actividades privadas simultáneas.",
+      "Basta con que la actividad privada no supere las diez horas semanales."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo trece impide reconocer compatibilidad para actividades privadas a quienes tengan autorizada la compatibilidad para un segundo puesto público, siempre que la suma de jornadas de ambos sea igual o superior a la máxima establecida en las Administraciones Públicas."
+  },
+  {
+    "id": 5317,
+    "bloque": "Ley 53/1984 (Incompatibilidades AAPP)",
+    "pregunta": "Según el artículo catorce de la Ley 53/1984, ¿en qué plazo debe dictarse la resolución motivada sobre el reconocimiento o denegación de compatibilidad para el ejercicio de actividades privadas?",
+    "opciones": [
+      "En el plazo de un mes.",
+      "En el plazo de dos meses.",
+      "En el plazo de seis meses.",
+      "En el plazo de un año."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo catorce dispone que la resolución motivada reconociendo la compatibilidad o declarando la incompatibilidad para el ejercicio de actividades privadas se dictará en el plazo de dos meses."
+  },
+  {
+    "id": 5318,
+    "bloque": "Ley 53/1984 (Incompatibilidades AAPP)",
+    "pregunta": "¿A qué personal no podrá autorizarse o reconocerse compatibilidad, conforme al artículo dieciséis de la Ley 53/1984?",
+    "opciones": [
+      "Al personal cuyas retribuciones complementarias incluyan el factor de incompatibilidad, al retribuido por arancel y al personal directivo.",
+      "Al personal interino con menos de un año de antigüedad.",
+      "Al personal laboral fijo con jornada reducida por conciliación familiar.",
+      "A los funcionarios en situación de servicios especiales."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo dieciséis.1 excluye de la posibilidad de compatibilidad al personal cuyas retribuciones complementarias incluyan el factor de incompatibilidad, al retribuido por arancel y al personal directivo, incluido el sujeto a la relación laboral especial de alta dirección."
+  },
+  {
+    "id": 5319,
+    "bloque": "Ley 53/1984 (Incompatibilidades AAPP)",
+    "pregunta": "¿Cuál de las siguientes actividades queda exceptuada del régimen de incompatibilidades según el artículo diecinueve de la Ley 53/1984?",
+    "opciones": [
+      "La producción y creación literaria, artística, científica y técnica, así como sus publicaciones, siempre que no deriven de una relación de empleo o prestación de servicios.",
+      "La dirección de una empresa constructora concesionaria de obra pública.",
+      "El desempeño simultáneo de dos puestos de trabajo a jornada completa en distintas Administraciones.",
+      "La pertenencia a un Consejo de Administración de una entidad relacionada con el Departamento de destino."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo diecinueve.f) exceptúa del régimen de incompatibilidades la producción y creación literaria, artística, científica y técnica, así como las publicaciones derivadas de aquéllas, siempre que no se originen como consecuencia de una relación de empleo o de prestación de servicios."
+  },
+  {
+    "id": 5320,
+    "bloque": "Ley 53/1984 (Incompatibilidades AAPP)",
+    "pregunta": "¿Cómo se sanciona el incumplimiento del régimen de incompatibilidades, según el artículo veinte de la Ley 53/1984?",
+    "opciones": [
+      "Conforme al régimen disciplinario de aplicación, sin perjuicio de la ejecutividad de la incompatibilidad en que se haya incurrido.",
+      "Únicamente mediante sanción penal impuesta por los Tribunales de Justicia.",
+      "Con la pérdida automática y definitiva de la condición de funcionario, sin expediente previo.",
+      "Con una multa civil fijada por el Tribunal de Cuentas, sin más trámite."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo veinte.1 establece que el incumplimiento de lo dispuesto en la Ley será sancionado conforme al régimen disciplinario de aplicación, sin perjuicio de la ejecutividad de la incompatibilidad en que se haya incurrido."
+  },
+  {
+    "id": 5401,
+    "bloque": "EBEP - Código de Conducta (Tít. III, Cap. VI)",
+    "pregunta": "Según el artículo 52 del TREBEP, ¿cuál de los siguientes NO se encuentra entre los principios enumerados que deben inspirar la actuación de los empleados públicos?",
+    "opciones": [
+      "La eficacia",
+      "La eficiencia",
+      "La accesibilidad",
+      "La honradez"
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 52 enumera expresamente la eficacia entre los principios que inspiran el Código de Conducta, pero no cita la eficiencia, que sí aparece en el artículo 53.8 como principio ético de actuación junto a la economía."
+  },
+  {
+    "id": 5402,
+    "bloque": "EBEP - Código de Conducta (Tít. III, Cap. VI)",
+    "pregunta": "El Capítulo VI del Título III del TREBEP configura el Código de Conducta de los empleados públicos a partir de:",
+    "opciones": [
+      "Los deberes y derechos individuales recogidos en el Capítulo I del Título III",
+      "Las infracciones y sanciones tipificadas en el régimen disciplinario",
+      "Los principios éticos y los principios de conducta regulados en los artículos 53 y 54",
+      "Los principios de mérito, capacidad e igualdad en el acceso al empleo público"
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 52 dispone que el Código de Conducta de los empleados públicos está configurado por los principios éticos (artículo 53) y los principios de conducta (artículo 54)."
+  },
+  {
+    "id": 5403,
+    "bloque": "EBEP - Código de Conducta (Tít. III, Cap. VI)",
+    "pregunta": "De acuerdo con el último párrafo del artículo 52 del TREBEP, los principios y reglas establecidos en el Capítulo VI del Título III:",
+    "opciones": [
+      "Sustituirán íntegramente al régimen disciplinario regulado en el Título VII del TREBEP",
+      "Solo resultarán de aplicación al personal funcionario de carrera",
+      "No tendrán ninguna incidencia sobre el régimen disciplinario",
+      "Informarán la interpretación y aplicación del régimen disciplinario de los empleados públicos"
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 52 establece literalmente que los principios y reglas de este capítulo informarán la interpretación y aplicación del régimen disciplinario de los empleados públicos."
+  },
+  {
+    "id": 5404,
+    "bloque": "EBEP - Código de Conducta (Tít. III, Cap. VI)",
+    "pregunta": "Conforme al artículo 52 del TREBEP, los empleados públicos deberán desempeñar sus tareas con:",
+    "opciones": [
+      "Diligencia en el desempeño de sus tareas, velando por los intereses generales con sujeción a la Constitución y al resto del ordenamiento jurídico",
+      "Subordinación exclusiva a las órdenes de sus superiores jerárquicos, sin más límite que estas",
+      "Prioridad del interés de la unidad administrativa a la que pertenezcan sobre el interés general",
+      "Discrecionalidad plena, sin sujeción a principio alguno distinto de la eficacia"
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 52 exige a los empleados públicos desempeñar con diligencia las tareas asignadas y velar por los intereses generales con sujeción y observancia de la Constitución y del resto del ordenamiento jurídico."
+  },
+  {
+    "id": 5405,
+    "bloque": "EBEP - Código de Conducta (Tít. III, Cap. VI)",
+    "pregunta": "El apartado 1 del artículo 53 del TREBEP (principios éticos) establece que los empleados públicos:",
+    "opciones": [
+      "Aplicarán la Constitución solo cuando ejerzan potestades administrativas",
+      "Quedan exentos de respetar la Constitución en sus relaciones laborales",
+      "Respetarán la Constitución y el resto de normas que integran el ordenamiento jurídico",
+      "Solo deberán respetar la normativa sectorial propia de su puesto de trabajo"
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 53.1 dispone que los empleados públicos respetarán la Constitución y el resto de normas que integran el ordenamiento jurídico, sin excepciones ni limitaciones."
+  },
+  {
+    "id": 5406,
+    "bloque": "EBEP - Código de Conducta (Tít. III, Cap. VI)",
+    "pregunta": "Según el artículo 53.2 del TREBEP, la actuación de los empleados públicos perseguirá la satisfacción de los intereses generales fundamentándose:",
+    "opciones": [
+      "En el criterio de oportunidad política determinado por el partido en el Gobierno",
+      "En consideraciones objetivas orientadas hacia la imparcialidad y el interés común, al margen de posiciones personales, familiares, corporativas o clientelares",
+      "En las instrucciones recibidas de asociaciones sindicales a las que pertenezcan",
+      "En el beneficio económico que la actuación pueda reportar a la unidad administrativa"
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 53.2 exige que la actuación se fundamente en consideraciones objetivas orientadas hacia la imparcialidad y el interés común, al margen de posiciones personales, familiares, corporativas o clientelares."
+  },
+  {
+    "id": 5407,
+    "bloque": "EBEP - Código de Conducta (Tít. III, Cap. VI)",
+    "pregunta": "El artículo 53.3 del TREBEP dispone que los empleados públicos ajustarán su actuación a los principios de lealtad y buena fe:",
+    "opciones": [
+      "Exclusivamente con los ciudadanos, sin extenderse a las relaciones internas de la Administración",
+      "Únicamente con sus superiores jerárquicos directos",
+      "Con la organización sindical a la que, en su caso, se encuentren afiliados",
+      "Con la Administración en la que presten servicios y con sus superiores, compañeros, subordinados y con los ciudadanos"
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 53.3 exige ajustar la actuación a los principios de lealtad y buena fe con la Administración en la que se presten servicios, y con superiores, compañeros, subordinados y ciudadanos."
+  },
+  {
+    "id": 5408,
+    "bloque": "EBEP - Código de Conducta (Tít. III, Cap. VI)",
+    "pregunta": "¿Cuál de los siguientes motivos de discriminación se cita expresamente en el artículo 53.4 del TREBEP, cuya conducta debe evitarse?",
+    "opciones": [
+      "La nacionalidad exclusivamente iberoamericana",
+      "El origen racial o étnico",
+      "El nivel de estudios universitarios",
+      "La pertenencia a un partido político concreto"
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 53.4 cita expresamente, entre otros motivos, el nacimiento, el origen racial o étnico, el género, la orientación e identidad sexual, la religión o convicciones, la discapacidad o la edad."
+  },
+  {
+    "id": 5409,
+    "bloque": "EBEP - Código de Conducta (Tít. III, Cap. VI)",
+    "pregunta": "Conforme al artículo 53.5 del TREBEP, los empleados públicos:",
+    "opciones": [
+      "Se abstendrán en los asuntos en que tengan un interés personal y de toda actividad que suponga riesgo de conflicto de intereses con su puesto público",
+      "Podrán intervenir en cualquier asunto siempre que lo comuniquen previamente a su superior jerárquico",
+      "Únicamente deberán abstenerse cuando el conflicto de intereses sea de naturaleza económica",
+      "Bastará con hacer constar por escrito su interés personal para poder intervenir válidamente en el asunto"
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 53.5 obliga a abstenerse en aquellos asuntos en los que exista un interés personal, así como en toda actividad privada o interés que suponga riesgo de conflicto de intereses con el puesto público."
+  },
+  {
+    "id": 5410,
+    "bloque": "EBEP - Código de Conducta (Tít. III, Cap. VI)",
+    "pregunta": "Según el artículo 53.6 del TREBEP, en materia de operaciones financieras y obligaciones económicas, los empleados públicos:",
+    "opciones": [
+      "Podrán intervenir libremente en cualquier operación financiera siempre que la realicen fuera de su horario laboral",
+      "Solo se les prohíbe intervenir en operaciones financieras con otras administraciones públicas",
+      "No contraerán obligaciones económicas ni intervendrán en operaciones financieras cuando puedan suponer un conflicto de intereses con las obligaciones de su puesto público",
+      "Podrán contraer cualquier obligación económica si cuentan con la autorización verbal de un compañero"
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 53.6 prohíbe contraer obligaciones económicas o intervenir en operaciones financieras, patrimoniales o negocios jurídicos cuando puedan suponer un conflicto de intereses con el puesto público."
+  },
+  {
+    "id": 5411,
+    "bloque": "EBEP - Código de Conducta (Tít. III, Cap. VI)",
+    "pregunta": "El artículo 53.9 del TREBEP establece, respecto a la agilización o resolución de trámites administrativos, que los empleados públicos:",
+    "opciones": [
+      "Podrán agilizar libremente cualquier trámite cuando lo soliciten familiares de otros empleados públicos",
+      "Deberán agilizar siempre los procedimientos que afecten a cargos públicos, con independencia de la causa",
+      "Solo se prohíbe la influencia en trámites de naturaleza tributaria",
+      "No influirán en la agilización o resolución de trámite o procedimiento administrativo sin justa causa, y en ningún caso cuando comporte un privilegio para cargos públicos o su entorno"
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 53.9 prohíbe influir en la agilización o resolución de un trámite sin justa causa, en particular cuando ello suponga privilegio para titulares de cargos públicos o su entorno, o menoscabe intereses de terceros."
+  },
+  {
+    "id": 5412,
+    "bloque": "EBEP - Código de Conducta (Tít. III, Cap. VI)",
+    "pregunta": "Según el artículo 53.11 del TREBEP, el principio de dedicación al servicio público implica que los empleados públicos:",
+    "opciones": [
+      "Ejercerán sus atribuciones según el principio de dedicación al servicio público, absteniéndose de conductas que comprometan la neutralidad en el ejercicio de los servicios públicos",
+      "Podrán compatibilizar su dedicación al servicio público con cualquier actividad privada sin necesidad de autorización",
+      "El principio de dedicación al servicio público solo resulta exigible al personal directivo",
+      "La neutralidad en el ejercicio de los servicios públicos no forma parte del principio de dedicación al servicio público"
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 53.11 exige ejercer las atribuciones conforme al principio de dedicación al servicio público, absteniéndose no solo de conductas contrarias a él sino de cualquiera que comprometa la neutralidad."
+  },
+  {
+    "id": 5413,
+    "bloque": "EBEP - Código de Conducta (Tít. III, Cap. VI)",
+    "pregunta": "En relación con el deber de secreto y discreción, el artículo 53.12 del TREBEP dispone que los empleados públicos:",
+    "opciones": [
+      "Podrán divulgar información clasificada siempre que no obtengan beneficio económico directo",
+      "Guardarán secreto de las materias clasificadas u otras cuya difusión esté prohibida legalmente, sin usar la información obtenida en beneficio propio o de terceros",
+      "El deber de discreción solo alcanza a la información clasificada como secreta, no a otros asuntos conocidos por razón del cargo",
+      "Podrán utilizar libremente la información reservada obtenida por razón de su cargo una vez finalizada la relación de servicio"
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 53.12 obliga a guardar secreto de las materias clasificadas y a mantener discreción sobre los asuntos conocidos por razón del cargo, sin usar la información en beneficio propio, de terceros o en perjuicio del interés público."
+  },
+  {
+    "id": 5414,
+    "bloque": "EBEP - Código de Conducta (Tít. III, Cap. VI)",
+    "pregunta": "El artículo 53.10 del TREBEP exige a los empleados públicos:",
+    "opciones": [
+      "Podrán posponer indefinidamente la resolución de expedientes cuando concurran razones de oportunidad",
+      "El cumplimiento de plazos administrativos queda excluido del Código de Conducta",
+      "Cumplirán con diligencia las tareas que les correspondan y, en su caso, resolverán dentro de plazo los procedimientos o expedientes de su competencia",
+      "Solo estarán obligados a resolver dentro de plazo los expedientes que ellos mismos hayan iniciado"
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 53.10 impone cumplir con diligencia las tareas encomendadas y resolver dentro de plazo los procedimientos o expedientes de su competencia."
+  },
+  {
+    "id": 5415,
+    "bloque": "EBEP - Código de Conducta (Tít. III, Cap. VI)",
+    "pregunta": "El apartado 1 del artículo 54 del TREBEP (principios de conducta) establece que los empleados públicos:",
+    "opciones": [
+      "El deber de respeto solo se extiende a los ciudadanos, no a los compañeros de trabajo",
+      "El trato respetuoso únicamente es exigible respecto de los superiores jerárquicos",
+      "El artículo 54 no contempla ningún deber de trato hacia los ciudadanos",
+      "Tratarán con atención y respeto a los ciudadanos, a sus superiores y a los restantes empleados públicos"
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 54.1 impone tratar con atención y respeto tanto a los ciudadanos como a los superiores y al resto de empleados públicos."
+  },
+  {
+    "id": 5416,
+    "bloque": "EBEP - Código de Conducta (Tít. III, Cap. VI)",
+    "pregunta": "Según el artículo 54.2 del TREBEP, el desempeño de las tareas correspondientes al puesto de trabajo se realizará:",
+    "opciones": [
+      "De forma diligente y cumpliendo la jornada y el horario establecidos",
+      "El cumplimiento del horario queda a criterio exclusivo de cada empleado público",
+      "La diligencia en el desempeño solo se exige a quienes ocupen puestos de responsabilidad",
+      "La jornada y el horario no forman parte de los principios de conducta regulados en el artículo 54"
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 54.2 exige que el desempeño de las tareas del puesto de trabajo se realice de forma diligente y cumpliendo la jornada y el horario establecidos."
+  },
+  {
+    "id": 5417,
+    "bloque": "EBEP - Código de Conducta (Tít. III, Cap. VI)",
+    "pregunta": "De acuerdo con el artículo 54.3 del TREBEP, respecto a la obediencia de instrucciones de los superiores, los empleados públicos:",
+    "opciones": [
+      "Deberán obedecer siempre las instrucciones de sus superiores, incluso cuando constituyan una infracción manifiesta del ordenamiento jurídico",
+      "Obedecerán las instrucciones de sus superiores salvo que constituyan una infracción manifiesta del ordenamiento jurídico, en cuyo caso lo pondrán en conocimiento de los órganos de inspección",
+      "Podrán desobedecer cualquier instrucción que consideren inoportuna, sin necesidad de justificación ni comunicación posterior",
+      "Solo podrán cuestionar las instrucciones de sus superiores ante los tribunales de justicia, nunca ante órganos de inspección"
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 54.3 obliga a obedecer las instrucciones y órdenes profesionales de los superiores, salvo que constituyan infracción manifiesta del ordenamiento jurídico, en cuyo caso deben ponerlas inmediatamente en conocimiento de los órganos de inspección."
+  },
+  {
+    "id": 5418,
+    "bloque": "EBEP - Código de Conducta (Tít. III, Cap. VI)",
+    "pregunta": "El artículo 54.5 del TREBEP, respecto a la administración de recursos y bienes públicos, dispone que los empleados públicos:",
+    "opciones": [
+      "Podrán utilizar los bienes públicos en provecho propio siempre que después los repongan",
+      "El deber de velar por la conservación de los bienes públicos corresponde exclusivamente a los órganos de intervención",
+      "Administrarán los recursos y bienes públicos con austeridad, sin utilizarlos en provecho propio o de personas allegadas, y velarán por su conservación",
+      "La austeridad en la administración de recursos públicos no se contempla como principio de conducta"
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 54.5 exige administrar los recursos y bienes públicos con austeridad, sin utilizarlos en provecho propio o de personas allegadas, y velar por su conservación."
+  },
+  {
+    "id": 5419,
+    "bloque": "EBEP - Código de Conducta (Tít. III, Cap. VI)",
+    "pregunta": "Según el artículo 54.6 del TREBEP, en relación con la aceptación de regalos o favores, los empleados públicos:",
+    "opciones": [
+      "Podrán aceptar cualquier regalo siempre que su valor no supere los cien euros",
+      "Los regalos institucionales quedan expresamente excluidos de cualquier limitación",
+      "La aceptación de regalos solo está prohibida cuando proceda de otra Administración pública",
+      "Se rechazará cualquier regalo, favor o servicio en condiciones ventajosas que vaya más allá de los usos habituales, sociales y de cortesía, sin perjuicio de lo establecido en el Código Penal"
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 54.6 impone rechazar cualquier regalo, favor o servicio en condiciones ventajosas que exceda de los usos habituales, sociales y de cortesía, sin perjuicio de lo establecido en el Código Penal."
+  },
+  {
+    "id": 5420,
+    "bloque": "EBEP - Código de Conducta (Tít. III, Cap. VI)",
+    "pregunta": "El artículo 54.11 del TREBEP, sobre la atención al ciudadano, establece que los empleados públicos:",
+    "opciones": [
+      "Garantizarán la atención al ciudadano en la lengua que este solicite siempre que sea oficial en el territorio",
+      "La atención al ciudadano deberá prestarse siempre en castellano, con independencia del territorio",
+      "El uso de lenguas cooficiales queda a la discrecionalidad exclusiva de cada empleado público",
+      "El artículo 54 no contempla ninguna previsión relativa al uso de lenguas cooficiales"
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 54.11 obliga a garantizar la atención al ciudadano en la lengua que este solicite, siempre que sea oficial en el territorio correspondiente."
+  },
+  {
+    "id": 5501,
+    "bloque": "Ley 38/2015 (Sector Ferroviario)",
+    "pregunta": "Según el Preámbulo de la Ley 38/2015, ¿en qué tres pilares se apoyó el régimen legal establecido por la Ley 39/2003, de 17 de noviembre?",
+    "opciones": [
+      "La privatización íntegra de ADIF, la supresión de RENFE-Operadora y la creación de un monopolio único de explotación",
+      "La unificación de la gestión de la infraestructura y el transporte en una sola entidad estatal y la prohibición de nuevos operadores",
+      "La separación de la administración de la infraestructura y la explotación de los servicios, la liberalización progresiva del transporte y la creación de un órgano regulador",
+      "La creación de la Agencia Estatal de Seguridad Ferroviaria, la regulación de pasos a nivel y el régimen sancionador"
+    ],
+    "correcta": 2,
+    "explicacion": "El Preámbulo señala que la Ley 39/2003 se apoyó en tres pilares: la separación orgánica y funcional de la administración de la infraestructura y la explotación de servicios, la liberalización progresiva del transporte y la creación de un órgano regulador (el Comité de Regulación Ferroviaria, cuyas funciones asumió después la CNMC)."
+  },
+  {
+    "id": 5502,
+    "bloque": "Ley 38/2015 (Sector Ferroviario)",
+    "pregunta": "De acuerdo con el Preámbulo de la Ley 38/2015, ¿qué relevancia tuvo la Directiva 2012/34/UE del Parlamento Europeo y del Consejo, de 21 de noviembre de 2012?",
+    "opciones": [
+      "Suprime la obligación de licencia para las empresas ferroviarias que operen en territorio español",
+      "Establece un espacio ferroviario europeo único, refundiendo en un solo texto las directivas del primer paquete ferroviario e introduciendo nuevas disposiciones",
+      "Regula exclusivamente la seguridad en la circulación de mercancías peligrosas por ferrocarril",
+      "Crea la Comisión Nacional de los Mercados y la Competencia como sucesora del Comité de Regulación Ferroviaria"
+    ],
+    "correcta": 1,
+    "explicacion": "El Preámbulo explica que la Directiva 2012/34/UE establece un espacio ferroviario europeo único, refundiendo en un único texto las directivas del primer paquete ferroviario y añadiendo nuevas disposiciones que la Ley 38/2015 incorpora al ordenamiento español."
+  },
+  {
+    "id": 5503,
+    "bloque": "Ley 38/2015 (Sector Ferroviario)",
+    "pregunta": "Conforme al artículo 1.2 de la Ley 38/2015, ¿qué modos de transporte quedan excluidos de la aplicación de la ley?",
+    "opciones": [
+      "La ley se aplica también a los transportes por cable siempre que discurran por la Red Ferroviaria de Interés General",
+      "El objeto de la ley se limita exclusivamente a la seguridad en la circulación ferroviaria, excluyendo las infraestructuras",
+      "La ley excluye de su ámbito de aplicación a los servicios de transporte de mercancías",
+      "No será de aplicación a los modos de transporte que utilicen cable o cables, tractores y portadores sin camino de rodadura fijo"
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 1.2 excluye expresamente del ámbito de la ley a los modos de transporte que utilicen cable o cables, tractores y portadores, sin camino de rodadura fijo, que se rigen por su normativa específica."
+  },
+  {
+    "id": 5504,
+    "bloque": "Ley 38/2015 (Sector Ferroviario)",
+    "pregunta": "¿Cuál de los siguientes es uno de los fines de la Ley 38/2015 recogidos en su artículo 2?",
+    "opciones": [
+      "Regular el sistema de otorgamiento de licencias que permitan el acceso al mercado de las empresas ferroviarias",
+      "Establecer un monopolio estatal permanente sobre la explotación del transporte ferroviario de mercancías",
+      "Suprimir la posibilidad de que las comunidades autónomas dispongan de infraestructuras ferroviarias propias",
+      "Excluir a las personas con discapacidad o movilidad reducida del ámbito de protección de la ley"
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 2.h) recoge entre los fines de la ley regular el sistema de otorgamiento de licencias que permitan el acceso al mercado de las empresas ferroviarias."
+  },
+  {
+    "id": 5505,
+    "bloque": "Ley 38/2015 (Sector Ferroviario)",
+    "pregunta": "Según el artículo 3 de la Ley 38/2015, ¿qué elementos quedan excluidos del concepto de infraestructura ferroviaria?",
+    "opciones": [
+      "Las estaciones de viajeros y las terminales de mercancías integradas en la Red Ferroviaria de Interés General",
+      "Los pasos a nivel y las zonas de dominio público adyacentes a la plataforma",
+      "Las vías situadas dentro de los talleres de reparación de material rodante, los depósitos o garajes de máquinas de tracción y los ramales de desviación para particulares",
+      "Las líneas de titularidad privada conectadas con la Red Ferroviaria de Interés General"
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 3 excluye del concepto de infraestructura ferroviaria las vías situadas dentro de los talleres de reparación de material rodante y de los depósitos o garajes de máquinas de tracción, así como los ramales de desviación para particulares."
+  },
+  {
+    "id": 5506,
+    "bloque": "Ley 38/2015 (Sector Ferroviario)",
+    "pregunta": "De acuerdo con el artículo 4.2 de la Ley 38/2015, ¿a quién corresponde acordar la inclusión de nuevas infraestructuras en la Red Ferroviaria de Interés General?",
+    "opciones": [
+      "La inclusión de nuevas infraestructuras en la Red Ferroviaria de Interés General corresponde en exclusiva al Consejo de Ministros sin informe previo",
+      "Corresponde a la Ministra de Transportes, Movilidad y Agenda Urbana acordar motivadamente, previo informe de las comunidades autónomas afectadas, la inclusión de nuevas infraestructuras en la Red Ferroviaria de Interés General",
+      "Las comunidades autónomas pueden incluir unilateralmente cualquier infraestructura en la Red Ferroviaria de Interés General",
+      "La inclusión en la Red Ferroviaria de Interés General se produce automáticamente por el mero hecho de conectar con otra línea existente"
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 4.2 atribuye a la Ministra de Transportes, Movilidad y Agenda Urbana acordar motivadamente, previo informe de las comunidades autónomas afectadas, la inclusión de nuevas infraestructuras, estaciones o terminales en la Red Ferroviaria de Interés General."
+  },
+  {
+    "id": 5507,
+    "bloque": "Ley 38/2015 (Sector Ferroviario)",
+    "pregunta": "Según el artículo 5.1 de la Ley 38/2015, la estrategia indicativa del desarrollo, mantenimiento y renovación de la Red Ferroviaria de Interés General:",
+    "opciones": [
+      "La estrategia indicativa tiene carácter quinquenal improrrogable y no puede revisarse antes de su vencimiento",
+      "La aprobación de la estrategia indicativa corresponde a cada comunidad autónoma de forma independiente",
+      "La estrategia indicativa se limita a las líneas de alta velocidad, excluyendo el ferrocarril convencional",
+      "El Ministerio hará pública una estrategia indicativa del desarrollo, mantenimiento y renovación de la Red Ferroviaria de Interés General que cubrirá un período de, al menos, cinco años"
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 5.1 dispone que el Ministerio competente hará pública una estrategia indicativa que cubrirá un período temporal de, al menos, cinco años, siendo renovable y basada en la eficiencia económica y social."
+  },
+  {
+    "id": 5508,
+    "bloque": "Ley 38/2015 (Sector Ferroviario)",
+    "pregunta": "Conforme al artículo 6.5 de la Ley 38/2015, antes de la puesta en servicio de líneas, tramos, estaciones o terminales de la Red Ferroviaria de Interés General:",
+    "opciones": [
+      "Antes de la puesta en servicio de líneas, tramos, estaciones o terminales de la Red Ferroviaria de Interés General es necesaria una autorización de la Agencia Estatal de Seguridad Ferroviaria",
+      "La puesta en servicio de nuevas líneas ferroviarias no requiere ninguna autorización previa en materia de seguridad",
+      "La autorización de puesta en servicio corresponde en todo caso al Ministerio de Defensa",
+      "Las infraestructuras ferroviarias pueden entrar en servicio sin más trámite que la comunicación a las empresas ferroviarias"
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 6.5 exige contar con una autorización de la Agencia Estatal de Seguridad Ferroviaria que declare que la línea o el tramo correspondiente cumplen las condiciones de seguridad exigidas antes de su puesta en servicio."
+  },
+  {
+    "id": 5509,
+    "bloque": "Ley 38/2015 (Sector Ferroviario)",
+    "pregunta": "Según el artículo 7.3 de la Ley 38/2015, las obras de construcción, reparación o conservación de líneas ferroviarias:",
+    "opciones": [
+      "Todas las obras ferroviarias, sin excepción, requieren licencia municipal previa conforme a la Ley 7/1985",
+      "El control preventivo municipal sobre las obras ferroviarias corresponde a la comunidad autónoma respectiva",
+      "Las obras de construcción, reparación o conservación de líneas ferroviarias tienen la consideración de obras de interés general y no están sometidas al control preventivo municipal del artículo 84.1.b) de la Ley 7/1985",
+      "Las obras de construcción de líneas ferroviarias quedan sometidas al mismo régimen de licencias que cualquier obra privada"
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 7.3 califica estas obras como de interés general y las excluye del control preventivo municipal previsto en el artículo 84.1.b) de la Ley 7/1985, reguladora de las Bases del Régimen Local."
+  },
+  {
+    "id": 5510,
+    "bloque": "Ley 38/2015 (Sector Ferroviario)",
+    "pregunta": "El artículo 8.8 de la Ley 38/2015, sobre intersecciones en zonas industriales o portuarias no consideradas pasos a nivel, establece que:",
+    "opciones": [
+      "Los cruces de carreteras con líneas férreas podrán realizarse siempre al mismo nivel si así lo decide el titular de la carretera",
+      "En las intersecciones excluidas de la consideración de paso a nivel por ubicarse en zonas industriales o portuarias, los trenes deberán limitar su velocidad máxima a 40 kilómetros por hora",
+      "La velocidad máxima permitida en cualquier paso a nivel de la Red Ferroviaria de Interés General es de 40 kilómetros por hora",
+      "Los pasos a nivel particulares pueden ser utilizados libremente por cualquier persona, con independencia de la autorización otorgada"
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 8.8 dispone que en las intersecciones en zonas industriales o portuarias que no tienen la consideración de paso a nivel, los trenes deberán limitar su velocidad máxima de circulación a 40 kilómetros por hora."
+  },
+  {
+    "id": 5511,
+    "bloque": "Ley 38/2015 (Sector Ferroviario)",
+    "pregunta": "Según el artículo 9.1 de la Ley 38/2015, las zonas de servicio ferroviario:",
+    "opciones": [
+      "El Ministerio de Fomento podrá delimitar zonas de servicio ferroviario que incluyan los terrenos necesarios para las infraestructuras y las actividades propias del administrador, así como espacios de reserva",
+      "Las zonas de servicio ferroviario únicamente pueden destinarse a actividades directamente ferroviarias, sin admitir usos comerciales o industriales",
+      "La delimitación de las zonas de servicio ferroviario corresponde en exclusiva a los ayuntamientos afectados",
+      "Las zonas de servicio ferroviario quedan excluidas del proyecto de delimitación y utilización de espacios ferroviarios"
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 9.1 permite delimitar zonas de servicio ferroviario que incluyan los terrenos necesarios para las infraestructuras, las actividades propias del administrador, tareas complementarias y espacios de reserva."
+  },
+  {
+    "id": 5512,
+    "bloque": "Ley 38/2015 (Sector Ferroviario)",
+    "pregunta": "Conforme al artículo 11.1 de la Ley 38/2015, cuando la explotación de una línea ferroviaria carezca de rentabilidad económica y social:",
+    "opciones": [
+      "La clausura de una línea ferroviaria puede acordarla unilateralmente cualquier administrador de infraestructuras sin necesidad de consulta previa",
+      "Las líneas ferroviarias no pueden ser clausuradas bajo ningún supuesto una vez incluidas en la Red Ferroviaria de Interés General",
+      "La clausura de una línea corresponde en exclusiva a la Agencia Estatal de Seguridad Ferroviaria",
+      "Cuando la explotación de una línea carezca de rentabilidad económica y social, el Consejo de Ministros podrá acordar su clausura y exclusión de la Red Ferroviaria de Interés General"
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 11.1 atribuye al Consejo de Ministros, a instancia del Ministro competente y previa solicitud motivada del administrador, la facultad de acordar la clausura de una línea sin rentabilidad económica y social."
+  },
+  {
+    "id": 5513,
+    "bloque": "Ley 38/2015 (Sector Ferroviario)",
+    "pregunta": "Según el artículo 13 de la Ley 38/2015, la zona de dominio público de las líneas ferroviarias:",
+    "opciones": [
+      "La zona de dominio público tiene una anchura fija de veinte metros en todo tipo de suelo",
+      "La zona de dominio público comprende los terrenos ocupados por la línea y una franja de ocho metros a cada lado de la plataforma, reducida a cinco metros en suelo urbano o urbanizable delimitado",
+      "La zona de dominio público coincide siempre con la zona de protección de setenta metros",
+      "La zona de dominio público desaparece automáticamente en los tramos que discurren en túnel"
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 13 establece con carácter general una franja de dominio público de ocho metros a cada lado de la plataforma, que se reduce a cinco metros en suelo urbano o urbanizable delimitado, sin poder ser inferior a dos metros."
+  },
+  {
+    "id": 5514,
+    "bloque": "Ley 38/2015 (Sector Ferroviario)",
+    "pregunta": "El artículo 14 de la Ley 38/2015, relativo a la zona de protección de las líneas ferroviarias, dispone que:",
+    "opciones": [
+      "La zona de protección tiene una anchura única de 50 metros en cualquier tipo de suelo",
+      "La zona de protección coincide exactamente con la línea límite de edificación",
+      "La zona de protección consiste en una franja delimitada interiormente por la zona de dominio público y exteriormente por dos líneas situadas a 70 metros de las aristas exteriores de la explanación, reducida a 20 metros en suelo urbano",
+      "La zona de protección solo se aplica a las líneas de alta velocidad, no al resto de la Red Ferroviaria de Interés General"
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 14 fija la zona de protección en 70 metros desde las aristas exteriores de la explanación con carácter general, reduciéndose a 20 metros en suelo urbano o urbanizable delimitado."
+  },
+  {
+    "id": 5515,
+    "bloque": "Ley 38/2015 (Sector Ferroviario)",
+    "pregunta": "Según el artículo 15.2 de la Ley 38/2015, la línea límite de edificación:",
+    "opciones": [
+      "La línea límite de edificación se sitúa a 50 metros de la arista exterior más próxima de la plataforma, reduciéndose a 20 metros en las líneas que discurran por zonas urbanas",
+      "La línea límite de edificación coincide siempre con el borde exterior de la zona de dominio público, sin excepciones",
+      "La línea límite de edificación es de 70 metros en todos los tramos, urbanos y no urbanos",
+      "La línea límite de edificación no resulta de aplicación en ningún caso a los túneles ni a las líneas soterradas"
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 15.2 sitúa la línea límite de edificación a 50 metros de la arista exterior más próxima de la plataforma, reduciéndose a 20 metros en las líneas que discurran por zonas urbanas."
+  },
+  {
+    "id": 5516,
+    "bloque": "Ley 38/2015 (Sector Ferroviario)",
+    "pregunta": "Conforme al artículo 19.2 de la Ley 38/2015, la administración de las infraestructuras ferroviarias:",
+    "opciones": [
+      "La administración de las infraestructuras ferroviarias tiene naturaleza de actividad puramente mercantil sin ninguna vinculación al interés general",
+      "La administración de infraestructuras corresponde siempre y en todo caso a empresas privadas seleccionadas por concurso",
+      "El mantenimiento de las infraestructuras ferroviarias queda excluido del contenido de la administración de infraestructuras",
+      "La administración de las infraestructuras ferroviarias es un servicio de interés general y esencial para la comunidad que se prestará en la forma prevista en la ley"
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 19.2 califica expresamente la administración de las infraestructuras ferroviarias como un servicio de interés general y esencial para la comunidad."
+  },
+  {
+    "id": 5517,
+    "bloque": "Ley 38/2015 (Sector Ferroviario)",
+    "pregunta": "Según el artículo 21.1 de la Ley 38/2015, sobre la independencia e imparcialidad del administrador de infraestructuras ferroviarias:",
+    "opciones": [
+      "El administrador de infraestructuras puede formar parte del mismo órgano de administración que una empresa ferroviaria sin restricción alguna",
+      "El administrador de infraestructuras deberá ser una entidad jurídica distinta de cualquier empresa ferroviaria, siendo incompatible ser miembro de sus respectivos órganos de administración",
+      "La independencia del administrador de infraestructuras solo se exige respecto de empresas ferroviarias extranjeras",
+      "Las empresas ferroviarias pueden conceder préstamos directos a los administradores de infraestructuras sin limitación"
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 21.1 exige que el administrador de infraestructuras sea una entidad jurídica distinta de cualquier empresa ferroviaria, declarando incompatible ser simultáneamente miembro del órgano de administración de ambas entidades."
+  },
+  {
+    "id": 5518,
+    "bloque": "Ley 38/2015 (Sector Ferroviario)",
+    "pregunta": "El artículo 22.1 de la Ley 38/2015 atribuye la administración y construcción de las infraestructuras de la Red Ferroviaria de Interés General a:",
+    "opciones": [
+      "La administración y construcción de las infraestructuras ferroviarias corresponde, en el ámbito estatal, a una o varias entidades públicas empresariales adscritas al Ministerio competente en materia de transportes",
+      "La administración de infraestructuras ferroviarias corresponde en exclusiva a sociedades anónimas de capital íntegramente privado",
+      "Los administradores generales de infraestructuras ferroviarias carecen de personalidad jurídica propia",
+      "La construcción de infraestructuras ferroviarias de la Red Ferroviaria de Interés General está reservada a las comunidades autónomas"
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 22.1 atribuye la administración y construcción de las infraestructuras, dentro del ámbito estatal, a una o varias entidades públicas empresariales adscritas o vinculadas al Ministerio competente, dotadas de personalidad jurídica propia."
+  },
+  {
+    "id": 5519,
+    "bloque": "Ley 38/2015 (Sector Ferroviario)",
+    "pregunta": "Según el artículo 32 de la Ley 38/2015, la declaración sobre la red:",
+    "opciones": [
+      "La declaración sobre la red es un documento de carácter reservado que no puede ser consultado por las empresas ferroviarias",
+      "La declaración sobre la red la elabora y aprueba en exclusiva la Comisión Nacional de los Mercados y la Competencia",
+      "La declaración sobre la red expone las características de la infraestructura y las condiciones de acceso a la misma, y se publicará como mínimo cuatro meses antes de que finalice el plazo de solicitud de capacidad",
+      "La declaración sobre la red solo debe publicarse en castellano, sin posibilidad de traducción a otras lenguas"
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 32 dispone que la declaración sobre la red expondrá las características de la infraestructura y las condiciones de acceso, y establece en su apartado 3 que se publicará como mínimo cuatro meses antes de que finalice el plazo de solicitud de capacidad."
+  },
+  {
+    "id": 5520,
+    "bloque": "Ley 38/2015 (Sector Ferroviario)",
+    "pregunta": "Conforme al artículo 38.5 de la Ley 38/2015, los acuerdos marco para la reserva de capacidad de infraestructura:",
+    "opciones": [
+      "Los acuerdos marco tienen una duración fija e improrrogable de un año",
+      "Los acuerdos marco atribuyen al candidato la propiedad de la capacidad de infraestructura adjudicada, pudiendo cederla libremente a terceros",
+      "Los acuerdos marco determinan siempre los surcos ferroviarios en detalle, impidiendo cualquier modificación posterior",
+      "Los acuerdos marco tendrán una vigencia máxima de cinco años, renovable por períodos iguales, pudiendo alcanzar hasta quince años para infraestructuras especializadas que requieran grandes inversiones"
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 38.5 fija con carácter general una vigencia máxima de cinco años renovable, permitiendo acuerdos de hasta quince años cuando estén justificados por inversiones especializadas de gran magnitud, e incluso más en casos excepcionales."
+  }
+]

@@ -1,0 +1,1107 @@
+[
+  {
+    "id": 1001,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cómo se define LogiRAIL en su Memoria corporativa?",
+    "opciones": [
+      "Una empresa privada de transporte de viajeros con sede central operativa en la ciudad de Barcelona.",
+      "Empresa Mercantil Pública, operador global de servicios logísticos, tecnológicos y handling en España.",
+      "Una filial de Adif encargada de la gestión de estaciones y el mantenimiento de infraestructuras críticas.",
+      "Sociedad anónima de capital mixto orientada a la explotación de grandes corredores logísticos."
+    ],
+    "correcta": 1,
+    "explicacion": "LogiRAIL se configura como una Empresa Mercantil Pública definida como operador global de servicios logísticos y de operaciones, además de servicios tecnológicos y handling ferroviario líder en España."
+  },
+  {
+    "id": 1002,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Quién es el único accionista de LogiRAIL?",
+    "opciones": [
+      "El Estado español a través de la Secretaría de Estado de Transportes y Movilidad.",
+      "Adif, el ente público Administrador de Infraestructuras Ferroviarias a nivel nacional.",
+      "El Grupo Renfe, de quien absorbe toda su experiencia y conocimiento en el ámbito ferroviario.",
+      "Un consorcio público-privado formado por diversas empresas de transporte europeo."
+    ],
+    "correcta": 2,
+    "explicacion": "El único accionista de LogiRAIL es el Grupo RENFE, de quien absorbe la experiencia en el ámbito ferroviario."
+  },
+  {
+    "id": 1003,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cuáles son las tres grandes áreas de servicios que ofrece LogiRAIL actualmente?",
+    "opciones": [
+      "Transporte nacional de viajeros, gestión de venta de billetes y mantenimiento de vías.",
+      "Operaciones y logística, Handling en estaciones y Servicios de desarrollo tecnológico.",
+      "Limpieza integral de trenes, seguridad privada y gestión administrativa de terminales.",
+      "Explotación de Alta Velocidad, servicios de Cercanías y operación de Media Distancia."
+    ],
+    "correcta": 1,
+    "explicacion": "LogiRAIL ofrece servicios en tres áreas: Operaciones y logística (servicio integral para la movilidad ferroviaria), Handling (servicios auxiliares en estaciones) y Servicios tecnológicos (desarrollo de tecnología de valor para clientes)."
+  },
+  {
+    "id": 1004,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿En cuántas Gerencias Territoriales se divide el área de Logística & Operaciones de LogiRAIL?",
+    "opciones": [
+      "Se estructura operativamente en dos grandes gerencias: la Gerencia Norte y la Gerencia Sur.",
+      "Se organiza territorialmente en tres gerencias principales: Norte, Centro y Sur peninsular.",
+      "Se divide funcionalmente en cuatro gerencias territoriales: Norte, Noreste, Sur y Centro.",
+      "Se encuentra fragmentada en cinco gerencias, asignando una por cada región geográfica."
+    ],
+    "correcta": 2,
+    "explicacion": "El área de Logística & Operaciones de LogiRAIL se estructura en cuatro gerencias territoriales: Norte, Noreste, Sur y Centro."
+  },
+  {
+    "id": 1005,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Qué territorio abarca la Gerencia Norte de LogiRAIL?",
+    "opciones": [
+      "Las comunidades de Navarra, La Rioja, Aragón y toda la franja del corredor Mediterráneo.",
+      "Todo el corredor Cantábrico, desde Galicia hasta el País Vasco, incluyendo León y Burgos.",
+      "El área metropolitana de Madrid, la red de Castilla-La Mancha y el sur de Castilla y León.",
+      "La totalidad del territorio de Andalucía, la Región de Murcia y la comunidad de Extremadura."
+    ],
+    "correcta": 1,
+    "explicacion": "La Gerencia Norte abarca todo el corredor Cantábrico, desde Galicia hasta el País Vasco, incluyendo las provincias de León y Burgos."
+  },
+  {
+    "id": 1006,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Qué comunidades autónomas comprende la Gerencia Noreste de LogiRAIL?",
+    "opciones": [
+      "Comprende los territorios de Galicia, el Principado de Asturias, Cantabria y el País Vasco.",
+      "Abarca Navarra, La Rioja, Aragón y el corredor Mediterráneo (Cataluña, Valencia y Murcia).",
+      "Engloba la Comunidad de Madrid, gran parte de Castilla-La Mancha y el norte de Castilla y León.",
+      "Se extiende por las provincias de Andalucía, la comunidad de Extremadura y la ciudad de Ceuta."
+    ],
+    "correcta": 1,
+    "explicacion": "La Gerencia Noreste desarrolla su actividad en Navarra, La Rioja, Aragón y todo el corredor Mediterráneo, incluyendo Cataluña, Comunidad Valenciana y la Región de Murcia."
+  },
+  {
+    "id": 1007,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cuál es el principal reto que afronta el área de Logística & Operaciones de LogiRAIL según su Memoria?",
+    "opciones": [
+      "La digitalización total de los procesos de venta de billetes y automatización de accesos.",
+      "La gran dispersión geográfica y funcional de sus actividades por toda la red ferroviaria.",
+      "La entrada de nueva competencia con otras empresas europeas de transporte de viajeros.",
+      "La reducción drástica de plantilla debido a la implantación de sistemas automáticos."
+    ],
+    "correcta": 1,
+    "explicacion": "Según la Memoria, uno de los principales retos que afronta esta área es la gran dispersión geográfica y funcional de sus actividades, razón por la que está dividida territorialmente en cuatro gerencias."
+  },
+  {
+    "id": 1008,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cuál es la principal actividad de la Gerencia Norte de LogiRAIL?",
+    "opciones": [
+      "La gestión operativa y el control de accesos en las terminales comerciales de Alta Velocidad.",
+      "La prestación de servicios auxiliares y logísticos a los trenes de Renfe Mercancías.",
+      "El mantenimiento preventivo y correctivo de la infraestructura ferroviaria del corredor norte.",
+      "La venta presencial de billetes y atención al cliente en las estaciones de cercanías."
+    ],
+    "correcta": 1,
+    "explicacion": "La principal actividad de la Gerencia Norte es la prestación de servicios auxiliares a los trenes de Renfe Mercancías, actividad que desempeñan aproximadamente 80 trabajadores."
+  },
+  {
+    "id": 1009,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cuáles son los clientes mayoritarios de la Gerencia Norte de LogiRAIL?",
+    "opciones": [
+      "Las empresas privadas dedicadas a la logística intermodal y al transporte por carretera.",
+      "Las sociedades estatales de Renfe Viajeros, Renfe Mercancías y Renfe Mantenimiento.",
+      "El Ministerio de Transportes y los ayuntamientos de las capitales del norte peninsular.",
+      "Las distintas empresas gestoras de los recintos portuarios de Bilbao, Santander y Gijón."
+    ],
+    "correcta": 1,
+    "explicacion": "Los clientes mayoritarios de la Gerencia Norte son las sociedades de Renfe Viajeros, Renfe Mercancías y Renfe Ingeniería y Mantenimiento."
+  },
+  {
+    "id": 1010,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Qué peculiaridad ferroviaria destaca la Memoria en el norte de España?",
+    "opciones": [
+      "La existencia de una única línea de tren de alta velocidad operativa en todo el territorio.",
+      "La presencia operativa de dos redes de diferente ancho: el convencional y el Ancho Métrico.",
+      "La mayor densidad de pequeñas estaciones intermodales por kilómetro cuadrado del país.",
+      "La ausencia casi total de tráfico de mercancías debido a la enorme complejidad orográfica."
+    ],
+    "correcta": 1,
+    "explicacion": "Una peculiaridad del norte es la existencia de dos redes ferroviarias de diferente ancho: el ancho convencional y la red de Ancho Métrico, siendo ambas redes explotadas tanto por el transporte de viajeros como de mercancías."
+  },
+  {
+    "id": 1011,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cuál es la distancia que hay entre los extremos del territorio de la Gerencia Norte, según la Memoria?",
+    "opciones": [
+      "Desde el nodo central en Madrid hasta la terminal marítima de Bilbao, hay 400 kilómetros.",
+      "Desde la frontera francesa en Hendaya hasta la estación de Vigo, hay 780 kilómetros.",
+      "Desde la terminal de A Coruña hasta San Sebastián, hay aproximadamente 650 kilómetros.",
+      "Desde el punto intermedio en Burgos hasta la base naval de Ferrol, hay 500 kilómetros."
+    ],
+    "correcta": 1,
+    "explicacion": "El gran hándicap de la Gerencia Norte es la dispersión geográfica. Por ejemplo, desde Hendaya a Vigo hay 780 kilómetros."
+  },
+  {
+    "id": 1012,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿En qué comunidad autónoma reside el principal núcleo de trabajadores de la Gerencia Norte?",
+    "opciones": [
+      "En el País Vasco, zona estratégica donde se concentran los puertos marítimos del cantábrico.",
+      "En la comunidad de Galicia, por ser el extremo logístico más occidental de toda el área.",
+      "En el Principado de Asturias, territorio al que pertenecen unos 2 de cada 5 trabajadores.",
+      "En la comunidad de Cantabria, elegida operativamente por ser el centro de la gerencia."
+    ],
+    "correcta": 2,
+    "explicacion": "El principal núcleo de trabajadores es el Principado de Asturias, al cual pertenecen 2 de cada 5 trabajadores de la gerencia."
+  },
+  {
+    "id": 1013,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Qué proyecto es el de mayor envergadura en la Gerencia Sur de LogiRAIL?",
+    "opciones": [
+      "La gestión integral operativa de las Bases de Mantenimiento de Alta Velocidad de Sevilla.",
+      "La gestión y explotación del Trambahía, el nuevo sistema de Tren-Tranvía de la Bahía de Cádiz.",
+      "El plan de soporte y apoyo a los trenes de Cercanías desplegados en el núcleo de Málaga.",
+      "El servicio intermodal de carga y mercancías implementado en el Puerto de Algeciras."
+    ],
+    "correcta": 1,
+    "explicacion": "La actividad de la Gerencia Sur está distribuida en diferentes proyectos, siendo el del Trambahía (Tren-Tranvía de la Bahía de Cádiz) el proyecto de mayor envergadura."
+  },
+  {
+    "id": 1014,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Con qué Tren Turístico de Lujo colabora activamente la Gerencia Sur de LogiRAIL?",
+    "opciones": [
+      "Con el Transcantábrico Clásico, gestionando las actividades a bordo en la zona norte.",
+      "Con el Tren Al Ándalus, aportando personal a bordo y colaborando en las actividades de ocio.",
+      "Con el Expreso de La Robla, encargándose de la logística de las paradas programadas.",
+      "Con el Tren de Felipe II, proporcionando personal de atención al cliente y revisión."
+    ],
+    "correcta": 1,
+    "explicacion": "La Gerencia Sur contribuye activamente en el Tren Al Ándalus, colaborando en actividades de ocio de los viajeros, aportando personal a bordo de atención al viajero y realizando labores de mantenimiento."
+  },
+  {
+    "id": 1015,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Dónde está situada la oficina principal de la Gerencia Sur de LogiRAIL?",
+    "opciones": [
+      "En Málaga, por constituir actualmente el mayor núcleo de usuarios de Cercanías andaluz.",
+      "En Granada, ciudad seleccionada por ser el nudo de conexiones del este de Andalucía.",
+      "En Sevilla, donde se centralizan las labores de Producción, RRHH, Financieras y de PRL.",
+      "En Cádiz, por ser la provincia donde se concentra su proyecto principal, el Trambahía."
+    ],
+    "correcta": 2,
+    "explicacion": "En Sevilla está situada la oficina de la Gerencia Sur, donde se realizan labores de gestión de Producción, de Recursos Humanos, Financieras y de Prevención de Riesgos Laborales."
+  },
+  {
+    "id": 1016,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Qué actividades realiza LogiRAIL en las Bases de Mantenimiento de la Gerencia Sur?",
+    "opciones": [
+      "Se encarga exclusivamente de la venta de billetes, atención al cliente y control de accesos.",
+      "Asume la gestión del tráfico interno, ocupación de vías, conducción y maniobras de remolcado.",
+      "Realiza el mantenimiento eléctrico y mecánico preventivo de los trenes de Alta Velocidad.",
+      "Ejerce la supervisión de seguridad, control de accesos y vigilancia perimetral de la base."
+    ],
+    "correcta": 1,
+    "explicacion": "En las Bases de Mantenimiento, LogiRAIL realiza funciones como la gestión del tráfico interno de la base y de la ocupación de vías, conducción de vehículos y maniobras de remolcado de material en reparación o en pruebas."
+  },
+  {
+    "id": 1017,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cuál es la principal actividad de la Gerencia Centro de LogiRAIL?",
+    "opciones": [
+      "La gestión operativa de todos los servicios de Alta Velocidad con salida desde la capital.",
+      "El grueso de su actividad operativa se desarrolla en el interior de las Bases de Mantenimiento.",
+      "La planificación y gestión directa de los servicios de Cercanías de todo el núcleo de Madrid.",
+      "La explotación comercial y logística de las zonas de tiendas en Madrid-Puerta de Atocha."
+    ],
+    "correcta": 1,
+    "explicacion": "La actividad principal de la Gerencia Centro se desarrolla en el seno de las Bases de Mantenimiento, donde LogiRAIL realiza funciones como gestión del tráfico interno, conducción de vehículos autopropulsados y maniobras de remolcado."
+  },
+  {
+    "id": 1018,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cuáles son los centros de trabajo más relevantes de la Gerencia Centro?",
+    "opciones": [
+      "Las grandes estaciones comerciales de Atocha, Chamartín y el intercambiador de Nuevos Ministerios.",
+      "Las Bases de Mantenimiento de Madrid y Valladolid, y las terminales de mercancías de Villaverde.",
+      "Los talleres de reparación de trenes de Alta Velocidad ubicados estratégicamente en Segovia y Toledo.",
+      "Los depósitos logísticos de tracción y locomotoras situados en Alcázar de San Juan y Aranjuez."
+    ],
+    "correcta": 1,
+    "explicacion": "Los centros de trabajo más relevantes de la Gerencia Centro son las Bases de Mantenimiento de Madrid (Fuencarral, Cerro Negro, Santa Catalina, Humanes) y Valladolid, y las terminales de mercancías de Villaverde Bajo, Salamanca y Venta de Baños."
+  },
+  {
+    "id": 1019,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Qué proporción de trabajadores de la Gerencia Centro reside en Madrid?",
+    "opciones": [
+      "Aproximadamente 1 de cada 2 trabajadores tiene fijada su residencia en la ciudad de Madrid.",
+      "Unos 3 de cada 4 operarios adscritos a esta gerencia viven habitualmente en la Comunidad.",
+      "Debido a la escasa dispersión geográfica, 4 de cada 5 trabajadores reside actualmente en Madrid.",
+      "La totalidad de la plantilla (el 100% de los trabajadores) reside en el área metropolitana de Madrid."
+    ],
+    "correcta": 2,
+    "explicacion": "A diferencia de otras gerencias, la Gerencia Centro cuenta con escasa dispersión geográfica, puesto que 4 de cada 5 trabajadores reside en Madrid."
+  },
+  {
+    "id": 1020,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cómo describe la Memoria la posición de Madrid en el sistema ferroviario de mercancías?",
+    "opciones": [
+      "Madrid figura como el principal origen y destino de las circulaciones de mercancías de España.",
+      "Debido a la descentralización, Madrid es solo un punto de paso y transferencia intermodal.",
+      "La capital concentra el mayor volumen de tráfico de mercancías pesadas de la red estatal.",
+      "Madrid actúa operativamente como el gran hub internacional de mercancías de la Península."
+    ],
+    "correcta": 1,
+    "explicacion": "En el ámbito de las mercancías, Madrid es solo un punto de paso y de transferencia intermodal, debido a la descentralización de la industria nacional y al tráfico portuario."
+  },
+  {
+    "id": 1021,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Qué tipo de servicios presta LogiRAIL en el área de Logística & Operaciones?",
+    "opciones": [
+      "Se limita exclusivamente a la venta de billetes, atención al cliente y resolución de incidencias.",
+      "Maniobras en terminales, conducción de locomotoras, gestión de tráfico en Bases y de almacenes.",
+      "Asume el mantenimiento preventivo de la infraestructura de vías y los sistemas de señalización.",
+      "Gestiona de manera integral los servicios comerciales de viajeros en los corredores de AVE."
+    ],
+    "correcta": 1,
+    "explicacion": "El área de Logística & Operaciones presta servicios como: maniobras en terminales de mercancías, conducción de locomotoras y vehículos autopropulsados, mantenimiento de vagones, gestión del tráfico en Bases de Mantenimiento, gestión de almacenes, labores administrativas y elaboración de documentación comercial y de seguridad."
+  },
+  {
+    "id": 1022,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cuál es la ventaja que aporta la división territorial en cuatro gerencias según la Memoria de LogiRAIL?",
+    "opciones": [
+      "Permite reducir de forma considerable los costes operativos mediante políticas de economías de escala.",
+      "Facilita la entrada de nuevos inversores privados en cada una de las regiones ferroviarias delimitadas.",
+      "Permite acercar la gestión a los clientes, resolver incidencias y mejorar la eficiencia de los RRHH.",
+      "Garantiza legalmente que cada gerencia pueda fijar sus propias tarifas comerciales independientes."
+    ],
+    "correcta": 2,
+    "explicacion": "La división territorial permite acercar los órganos de gestión a los clientes para atender más efectivamente nuevas necesidades de servicio y resolver incidencias, y también permite una mayor cercanía con los equipos humanos, haciendo más eficiente la gestión de RRHH."
+  },
+  {
+    "id": 1023,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿En qué puertos de la Gerencia Noreste opera LogiRAIL?",
+    "opciones": [
+      "Opera logísticamente en los recintos portuarios de Algeciras, Cádiz, Huelva y Cartagena.",
+      "Desarrolla sus funciones operativas en los puertos de Barcelona, Tarragona, Valencia y Sagunto.",
+      "Mantiene presencia en las terminales marítimas de Bilbao, Santander, Gijón y A Coruña.",
+      "Presta servicios logísticos en los puertos gallegos de Ferrol, Vigo, Marín y Villagarcía."
+    ],
+    "correcta": 1,
+    "explicacion": "La Gerencia Noreste opera en los puertos de Barcelona, Tarragona, Valencia, Sagunto y Cartagena, además de en la frontera para el flujo de mercancías y pasajeros hacia/desde Europa."
+  },
+  {
+    "id": 1024,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cuál es el rol de LogiRAIL respecto a Renfe Mercancías según la Memoria de la Gerencia Sur?",
+    "opciones": [
+      "LogiRAIL actúa como la entidad propietaria de todas las locomotoras asignadas a Mercancías.",
+      "Es el proveedor oficial de 'Servicios Logísticos en Tierra' para las Áreas de Renfe Mercancías.",
+      "LogiRAIL se encarga de auditar externamente las operaciones comerciales de Renfe Mercancías.",
+      "Gestiona en exclusiva la comercialización internacional de los trenes de Renfe Mercancías."
+    ],
+    "correcta": 1,
+    "explicacion": "LogiRAIL es el proveedor de 'Servicios Logísticos en Tierra' para las Áreas de Negocio de Renfe Mercancías, realizando actividades de formación de trenes, maniobras y conducción de locomotoras."
+  },
+  {
+    "id": 1025,
+    "bloque": "LogiRAIL - Memoria",
+    "pregunta": "¿Cuáles son los centros de trabajo en Cataluña mencionados en la Memoria de la Gerencia Noreste?",
+    "opciones": [
+      "Su actividad se restringe exclusivamente a las capitales: Barcelona, Girona, Lleida y Tarragona.",
+      "Puerto de Barcelona, Sants, Sant Andreu Comtal, Tarragona, Castellbisbal, Portbou y Vilanova.",
+      "Dada la concentración de tráfico, opera únicamente en el Puerto de Barcelona y en Sants.",
+      "Presta sus servicios en el área metropolitana incluyendo Barcelona, Badalona, Sabadell y Terrassa."
+    ],
+    "correcta": 1,
+    "explicacion": "Los principales centros de trabajo en Cataluña son: Puerto de Barcelona, Estación de Sants, Sant Andreu Comtal, Tarragona, Castellbisbal, Portbou, Lleida y Vilanova y la Geltrú."
+  },
+  {
+    "id": 1026,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿Cuál es el objeto principal de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres?",
+    "opciones": [
+      "Regular de forma exclusiva las condiciones laborales de las mujeres en las empresas del sector público.",
+      "Hacer efectivo el principio de igualdad de trato y de oportunidades y eliminar la discriminación de la mujer.",
+      "Establecer cuotas obligatorias y paritarias de mujeres en todos los puestos directivos de grandes empresas.",
+      "Crear un organismo estatal de control de igualdad con plenas competencias sancionadoras sobre empresas."
+    ],
+    "correcta": 1,
+    "explicacion": "La LO 3/2007 tiene por objeto hacer efectivo el derecho de igualdad de trato y de oportunidades entre mujeres y hombres, en particular mediante la eliminación de la discriminación de la mujer, sea cual fuere la circunstancia o condición en que se encuentre."
+  },
+  {
+    "id": 1027,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿Qué se entiende por discriminación directa por razón de sexo según la LO 3/2007?",
+    "opciones": [
+      "Cualquier trato diferenciado que favorezca a las mujeres en el acceso al empleo para compensar el pasado.",
+      "La situación en que una persona sea tratada de manera menos favorable en razón de su sexo que otra.",
+      "Las medidas transitorias de acción positiva para corregir situaciones patentes de desigualdad estructural.",
+      "El acoso sexual producido en el entorno laboral de forma reiterada por superiores o compañeros."
+    ],
+    "correcta": 1,
+    "explicacion": "Según la LO 3/2007, la discriminación directa por razón de sexo es la situación en que una persona sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable."
+  },
+  {
+    "id": 1028,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿Qué son los 'planes de igualdad' según la LO 3/2007?",
+    "opciones": [
+      "Documentos normativos voluntarios que pueden registrar las empresas con más de quinientos trabajadores.",
+      "Conjunto de medidas para alcanzar la igualdad de trato y oportunidades y eliminar la discriminación laboral.",
+      "Informes estadísticos anuales que las empresas deben presentar para justificar su brecha salarial real.",
+      "Acuerdos vinculantes firmados por los sindicatos para fijar cuotas inamovibles de contratación femenina."
+    ],
+    "correcta": 1,
+    "explicacion": "Los planes de igualdad son conjuntos ordenados de medidas adoptadas después de realizar un diagnóstico de situación, tendentes a alcanzar en la empresa la igualdad de trato y de oportunidades entre mujeres y hombres y a eliminar la discriminación por razón de sexo."
+  },
+  {
+    "id": 1029,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿Qué se entiende por acoso sexual según la LO 3/2007?",
+    "opciones": [
+      "Cualquier comportamiento verbal o físico de naturaleza sexual que atente contra la dignidad de la persona.",
+      "Todo comportamiento no deseado relacionado indirectamente con el sexo para crear un entorno intimidatorio.",
+      "Únicamente las conductas continuadas de contacto físico no deseado que ocurran dentro del horario laboral.",
+      "Los comentarios machistas realizados en el ámbito privado, aunque sucedan fuera del centro de trabajo."
+    ],
+    "correcta": 0,
+    "explicacion": "Según la LO 3/2007, constituye acoso sexual cualquier comportamiento verbal o físico, de naturaleza sexual, que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona, en particular cuando se crea un entorno intimidatorio, degradante u ofensivo."
+  },
+  {
+    "id": 1030,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿Qué obligaciones en materia de igualdad tienen las empresas según el Título IV de la LO 3/2007?",
+    "opciones": [
+      "La única obligación es calcular y publicar anualmente su registro de brecha salarial en el boletín oficial.",
+      "Respetar la igualdad de trato y oportunidades y adoptar medidas dirigidas a evitar la discriminación laboral.",
+      "Garantizar mediante recursos humanos la contratación obligatoria de al menos un 30% de mujeres en nómina.",
+      "Crear un departamento corporativo exclusivo de igualdad que cuente con profesionales a tiempo completo."
+    ],
+    "correcta": 1,
+    "explicacion": "Según el Título IV de la LO 3/2007, las empresas están obligadas a respetar la igualdad de trato y de oportunidades en el ámbito laboral y, con esta finalidad, deberán adoptar medidas dirigidas a evitar cualquier tipo de discriminación laboral entre mujeres y hombres."
+  },
+  {
+    "id": 1031,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "¿Cuál es el objeto de la Ley 31/1995 de Prevención de Riesgos Laborales?",
+    "opciones": [
+      "Regular de forma exclusiva los baremos de indemnizaciones económicas por accidente de trabajo y enfermedad.",
+      "Promover la seguridad y la salud de los trabajadores mediante medidas y actividades de prevención de riesgos.",
+      "Establecer la tabla de sanciones aplicables a las empresas que incumplan la normativa de seguridad industrial.",
+      "Crear el sistema unificado de Inspección de Trabajo dotado de total independencia administrativa y penal."
+    ],
+    "correcta": 1,
+    "explicacion": "La Ley 31/1995 tiene por objeto promover la seguridad y la salud de los trabajadores mediante la aplicación de medidas y el desarrollo de las actividades necesarias para la prevención de riesgos derivados del trabajo."
+  },
+  {
+    "id": 1032,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "¿Cuál es el deber básico del empresario en materia de prevención de riesgos laborales según la Ley 31/1995?",
+    "opciones": [
+      "Contratar una póliza de seguro de responsabilidad civil que cubra suficientemente todos los accidentes laborales.",
+      "Garantizar íntegramente la seguridad y la salud de los trabajadores a su servicio en relación con el trabajo.",
+      "Informar puntualmente a la Inspección de Trabajo de la totalidad de los riesgos existentes en sus instalaciones.",
+      "Proporcionar equipos de protección individual a todos los trabajadores, sin excepción ni evaluación previa."
+    ],
+    "correcta": 1,
+    "explicacion": "Según la Ley 31/1995, el empresario deberá garantizar la seguridad y la salud de los trabajadores a su servicio en todos los aspectos relacionados con el trabajo."
+  },
+  {
+    "id": 1033,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "¿Cuáles son los derechos de los trabajadores en materia de prevención de riesgos según el Capítulo III de la Ley 31/1995?",
+    "opciones": [
+      "Tienen exclusivamente el derecho a recibir formación teórica inicial al momento de firmar su contrato.",
+      "Derecho a protección eficaz, información, consulta, formación, paralización ante riesgo grave y vigilancia de salud.",
+      "Tienen únicamente el derecho a ser informados de los riesgos de su puesto y recibir el manual de la empresa.",
+      "Poseen el derecho absoluto a negarse a trabajar en cualquier circunstancia que consideren insegura."
+    ],
+    "correcta": 1,
+    "explicacion": "Según el Capítulo III de la Ley 31/1995, los trabajadores tienen derecho a una protección eficaz en materia de seguridad y salud, lo que incluye: información, consulta y participación, formación, paralización de actividad ante riesgo grave e inminente, y vigilancia de su estado de salud."
+  },
+  {
+    "id": 1034,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "¿Qué obligación tienen los trabajadores en materia de prevención de riesgos según la Ley 31/1995?",
+    "opciones": [
+      "Abonar mediante retención en nómina una parte del coste de los equipos de protección individual especiales.",
+      "Velar por su propia seguridad y salud y usar correctamente las máquinas, herramientas y equipos de protección.",
+      "Elaborar redactar y firmar anualmente el plan de prevención de riesgos específicos de su departamento.",
+      "Sustituir al empresario en la responsabilidad de la gestión preventiva cuando este se ausente del centro."
+    ],
+    "correcta": 1,
+    "explicacion": "Los trabajadores tienen la obligación de velar, según sus posibilidades, por su propia seguridad y salud y por la de aquellas personas a las que pueda afectar su actividad profesional, usando correctamente máquinas, aparatos, herramientas y equipos de protección."
+  },
+  {
+    "id": 1035,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "¿Qué son los Delegados de Prevención según el Capítulo V de la Ley 31/1995?",
+    "opciones": [
+      "Inspectores de trabajo designados por la Administración Pública para supervisar periódicamente la empresa.",
+      "Técnicos especialistas en prevención de riesgos contratados directamente por el empresario para auditar.",
+      "Representantes de los trabajadores con funciones específicas en materia de prevención de riesgos en el trabajo.",
+      "Altos cargos del comité de dirección encargados de aprobar el presupuesto destinado a la seguridad y salud."
+    ],
+    "correcta": 2,
+    "explicacion": "Los Delegados de Prevención son los representantes de los trabajadores con funciones específicas en materia de prevención de riesgos en el trabajo, designados por y entre los representantes del personal."
+  },
+  {
+    "id": 1036,
+    "bloque": "LogiRAIL - Handling Ferroviario",
+    "pregunta": "¿Qué significa el término 'handling' en el contexto ferroviario?",
+    "opciones": [
+      "Sistema informático de gestión unificada y emisión de billetes empleado en las principales estaciones AVE.",
+      "Actividades y operaciones en estaciones que permiten completar la prestación del servicio de cara al viajero.",
+      "Protocolo estricto de seguridad aplicado a la inspección mecánica del material rodante antes de su salida.",
+      "Servicio exclusivo y personalizado de atención VIP que se presta únicamente dentro de las Salas Club."
+    ],
+    "correcta": 1,
+    "explicacion": "El término 'handling' viene del inglés y significa 'manejo'. Se refiere al conjunto de actividades y operaciones que se desarrollan en las estaciones de transportes y que permiten que las compañías de transportes puedan llevar a cabo tareas indispensables para completar la prestación del servicio de cara al cliente viajero."
+  },
+  {
+    "id": 1037,
+    "bloque": "LogiRAIL - Handling Ferroviario",
+    "pregunta": "¿Cuántas estaciones comerciales de AVE/LD atiende LogiRAIL y qué porcentaje de viajeros de Renfe representan?",
+    "opciones": [
+      "Presta sus servicios en 42 estaciones clave, atendiendo de forma directa a un 80% de los viajeros de larga distancia.",
+      "Presta servicio en 58 estaciones comerciales atendiendo aproximadamente al 96% de los viajeros de Renfe.",
+      "Abarca la totalidad de la red prestando servicio en 70 estaciones y alcanzando al 100% de los viajeros.",
+      "Da soporte logístico en 58 estaciones seleccionadas, lo que permite atender al 85% de los viajeros totales."
+    ],
+    "correcta": 1,
+    "explicacion": "Según la Memoria de LogiRAIL, en los servicios comerciales de AVE/LD, LogiRAIL presta servicio en 58 estaciones comerciales atendiendo al 96% de los viajeros de Renfe."
+  },
+  {
+    "id": 1038,
+    "bloque": "LogiRAIL - Handling Ferroviario",
+    "pregunta": "¿En cuántas estaciones de cercanías y a cuántos viajeros atiende LogiRAIL en los servicios públicos (SAC)?",
+    "opciones": [
+      "Asiste en 200 estaciones de la red, logrando atender a un volumen estimado de 150 millones de viajeros/año.",
+      "Presta servicios en 314 estaciones de cercanías, gestionando y atendiendo a unos 220 millones de viajeros/año.",
+      "Cubre la información en 400 estaciones metropolitanas, atendiendo cifras cercanas a los 300 millones/año.",
+      "Proporciona soporte de control en 250 estaciones periféricas y atiende a unos 180 millones de viajeros/año."
+    ],
+    "correcta": 1,
+    "explicacion": "En los servicios públicos (SAC) LogiRAIL presta servicios en 60% de las estaciones de cercanías, en 314 estaciones y atendiendo a 220 millones de viajeros/año."
+  },
+  {
+    "id": 1039,
+    "bloque": "LogiRAIL - Handling Ferroviario",
+    "pregunta": "¿Cuáles son los cuatro niveles de clasificación de estaciones que establece Renfe Viajeros?",
+    "opciones": [
+      "Se clasifican en niveles 1, 2, 3 y 4, ordenadas estrictamente según el volumen de viajeros que transitan.",
+      "Establece cuatro grandes niveles designados como A, B, C y D, atendiendo a diversos factores y equipos.",
+      "Se dividen en categorías funcionales Alfa, Beta, Gamma y Delta según los servicios comerciales ofrecidos.",
+      "Están catalogadas en Tipos 1, 2, 3 y 4, definidos exclusivamente en función de la rentabilidad económica."
+    ],
+    "correcta": 1,
+    "explicacion": "A fin de homogeneizar sus servicios, Renfe Viajeros establece cuatro grandes niveles: A, B, C y D, cumpliendo en la mayoría de los casos con unos equipamientos determinados y con unos objetivos concretos."
+  },
+  {
+    "id": 1040,
+    "bloque": "LogiRAIL - Handling Ferroviario",
+    "pregunta": "¿Qué servicios se realizan EXCLUSIVAMENTE en las Estaciones de nivel A (Grandes Terminales)?",
+    "opciones": [
+      "Información general, venta de billetes en taquillas, gestión de reclamaciones y orientación sobre horarios.",
+      "Gestión de Check-in, atención rápida, acceso a Salas Club y venta automática a través de máquinas.",
+      "Información, Sala Club, Asistencia Internacional, Última Hora, Check-in, Conectividad y Atención SET.",
+      "Única y exclusivamente la venta de billetes AVE, reclamaciones complejas y asistencia prioritaria al viajero."
+    ],
+    "correcta": 2,
+    "explicacion": "En las Estaciones A (Grandes Terminales) se realizan todos los servicios: Información/Atención/Orientación y Recepción, Sala Club/Área Renfe, Oficina de Asistencia Internacional, Puntos de Última Hora, Check-in, Atención a la Conectividad, Servicio presencial de Atención a Máquinas Autoventa, Atención a Incidencias y Logística asociada SET."
+  },
+  {
+    "id": 1041,
+    "bloque": "LogiRAIL - Handling Ferroviario",
+    "pregunta": "¿Cuántos minutos antes de su apertura debe presentarse el personal en el Check-in?",
+    "opciones": [
+      "Debe estar preparado con al menos 10 minutos de antelación al inicio del embarque para verificar equipos.",
+      "El personal se debe presentar como mínimo 5 minutos antes de su apertura oficial con todos los elementos.",
+      "Están obligados a situarse en sus puestos con 15 minutos de margen antes de validar los primeros billetes.",
+      "El procedimiento exige que se presenten 30 minutos antes para coordinarse debidamente con la seguridad."
+    ],
+    "correcta": 1,
+    "explicacion": "Según la Memoria, el personal asignado se debe presentar en el Check-in como mínimo 5 minutos antes de su apertura, y disponer de todos los elementos necesarios."
+  },
+  {
+    "id": 1042,
+    "bloque": "LogiRAIL - Handling Ferroviario",
+    "pregunta": "¿Cuánto tiempo antes de la salida del tren se abre el Check-in para los servicios AVE en composición sencilla?",
+    "opciones": [
+      "Se abre al público general exactamente 45 minutos antes de la salida estipulada del convoy en pantallas.",
+      "Se inicia el proceso de embarque 20 minutos antes de la salida para agilizar los tiempos de tránsito.",
+      "Como norma general, desde 30 minutos antes de la salida en composición sencilla hasta 2 minutos antes.",
+      "Se habilita el punto de acceso 60 minutos antes de la partida para asegurar la revisión del pasaje."
+    ],
+    "correcta": 2,
+    "explicacion": "El Check-in para los servicios de AVE se mantiene abierto, como norma general, desde 30 minutos antes de la salida del tren en composición sencilla (y 40 minutos en composición doble), hasta 2 minutos antes de dicha salida."
+  },
+  {
+    "id": 1043,
+    "bloque": "LogiRAIL - Handling Ferroviario",
+    "pregunta": "¿Cuánto tiempo antes de la salida se abre el Check-in para AVLO en composición doble?",
+    "opciones": [
+      "Se procederá a la apertura de controles de embarque exactamente 30 minutos antes de la partida.",
+      "El inicio del acceso a los andenes comenzará 40 minutos antes para evitar aglomeraciones innecesarias.",
+      "Para AVLO se abrirá 45 minutos antes de la salida en composición doble, hasta los 2 minutos previos.",
+      "El proceso de fiscalización de títulos se iniciará 60 minutos antes de la salida comercial estipulada."
+    ],
+    "correcta": 2,
+    "explicacion": "Para AVLO se abrirá 30 minutos antes de la salida del tren en composición sencilla y 45 minutos en composición doble, hasta 2 minutos antes de la salida."
+  },
+  {
+    "id": 1044,
+    "bloque": "LogiRAIL - Handling Ferroviario",
+    "pregunta": "¿Cuál es el plazo máximo para atender a un cliente en el Punto de Última Hora?",
+    "opciones": [
+      "Debe ser atendido al instante de su llegada, sin posibilidad de someterlo a tiempos de espera.",
+      "Debe ser atendido por el personal antes de los 5 minutos desde su presentación inicial en el punto.",
+      "El protocolo de calidad establece que la resolución de dudas debe iniciarse antes de los 10 minutos.",
+      "Se fija un margen operativo de atención que debe completarse antes de los 15 minutos sin excepciones."
+    ],
+    "correcta": 1,
+    "explicacion": "Los clientes deben ser atendidos por el personal SET antes de los 5 minutos desde su presentación en el punto, salvo en caso de incidencias y alteraciones del tráfico ferroviario."
+  },
+  {
+    "id": 1045,
+    "bloque": "LogiRAIL - Handling Ferroviario",
+    "pregunta": "¿Cuáles son las Salas Club Principales de Renfe según la Memoria de LogiRAIL?",
+    "opciones": [
+      "Madrid Puerta de Atocha, Barcelona Sants, Sevilla Santa Justa, Zaragoza Delicias y Valencia Joaquín Sorolla.",
+      "Madrid Chamartín, Barcelona Sants, Sevilla Santa Justa y la céntrica estación de Valencia Nord.",
+      "Madrid Puerta de Atocha, Málaga María Zambrano, Alicante Término, Camp de Tarragona y Girona.",
+      "Madrid Atocha, Barcelona Sants, Bilbao Abando, Valladolid Campo Grande y la terminal de Córdoba."
+    ],
+    "correcta": 0,
+    "explicacion": "Las Salas Club Principales son: Madrid Puerta de Atocha Almudena Grande, Barcelona Sants, Sevilla Santa Justa, Zaragoza Delicias y Valencia Joaquín Sorolla."
+  },
+  {
+    "id": 1046,
+    "bloque": "LogiRAIL - Handling Ferroviario",
+    "pregunta": "¿Qué figura específica se coloca en las Grandes Terminales para evitar aglomeraciones en puntos concretos?",
+    "opciones": [
+      "Un Supervisor de flujos encargado de monitorizar con cámaras los grandes corredores de la estación.",
+      "Un Técnico de Asistencia destinado en exclusiva a la resolución presencial e inmediata de problemas.",
+      "Un 'Greeter' u orientador situado dinámicamente en los puntos donde sea más útil para el viajero.",
+      "Un Agente de seguridad privada uniformado que ejerce sus labores preventivas en la entrada principal."
+    ],
+    "correcta": 2,
+    "explicacion": "En las Grandes Terminales y principales terminales hay una figura concreta ('Greeter', orientador o la denominación que se determine) en los puntos donde sea más útil y necesaria, al objeto de evitar aglomeraciones o colas innecesarias, por ejemplo en la entrada al Centro de Servicios, en Taquillas, etc."
+  },
+  {
+    "id": 1047,
+    "bloque": "LogiRAIL - Handling Ferroviario",
+    "pregunta": "¿Qué dos misiones fundamentales tiene el Check-in según la Memoria de LogiRAIL?",
+    "opciones": [
+      "La venta de billetes de última hora y el estricto control de seguridad en el acceso final al andén.",
+      "La recepción de clientes y la fiscalización (comprobación de la validez) de los títulos de transporte.",
+      "Dar información al viajero sobre retrasos y gestionar la recuperación de objetos perdidos a bordo.",
+      "Controlar el aforo máximo de los trenes y dirigir la distribución de los viajeros por los coches."
+    ],
+    "correcta": 1,
+    "explicacion": "Hay dos misiones en el Check-in: la de recepción de clientes y la de fiscalización (comprobación de la validez a efectos de evitar fraude) de los títulos de transporte."
+  },
+  {
+    "id": 1048,
+    "bloque": "LogiRAIL - Handling Ferroviario",
+    "pregunta": "¿Qué servicio o prestaciones ofrece la Sala Club Renfe a sus clientes?",
+    "opciones": [
+      "Ofrece un completo servicio de cafetería de pago y acceso a una cómoda sala de espera con WiFi.",
+      "Prensa digital, biblioteca, TV, WiFi, aseos, bufé, cargadores y trámites de títulos de transporte.",
+      "Brinda únicamente la posibilidad de consultar las pantallas de circulaciones y comprar billetes.",
+      "Pone a disposición del viajero un servicio seguro de consigna de equipaje, uso de duchas y reuniones."
+    ],
+    "correcta": 1,
+    "explicacion": "Las Salas Club ofrecen: prensa digital, revistas, biblioteca, televisión, monitores de información de circulaciones, WiFi, aseos, servicio bufé de cafetería, cargadores de dispositivos, servicios de acompañamiento hasta la plaza en el tren y determinados trámites relacionados con los títulos de transporte."
+  },
+  {
+    "id": 1049,
+    "bloque": "LogiRAIL - Handling Ferroviario",
+    "pregunta": "¿Qué clientes tienen derecho gratuito de acceso a las Salas Club Renfe?",
+    "opciones": [
+      "Tienen derecho de acceso todos los viajeros que cuenten con cualquier billete de primera clase impreso.",
+      "Clientes Premium, de trenes turísticos de lujo o de niveles superiores de fidelización (Más Renfe).",
+      "Cualquier viajero que tenga contratados destinos de larga distancia superiores a 300 kilómetros.",
+      "Exclusivamente aquellos clientes que sean poseedores de un abono mensual o anual de Media Distancia."
+    ],
+    "correcta": 1,
+    "explicacion": "En general tienen derecho gratuito al uso de la sala los clientes de opción Premium o trenes turísticos de lujo y clientes de niveles superiores de fidelización; para su acceso es necesario acreditarse como cliente y presentar la tarjeta de fidelización Más Renfe."
+  },
+  {
+    "id": 1050,
+    "bloque": "LogiRAIL - Handling Ferroviario",
+    "pregunta": "¿Cuáles son las áreas de actividad en las que opera actualmente LogiRAIL según su Memoria corporativa?",
+    "opciones": [
+      "Gestión directa del transporte nacional de viajeros, mantenimiento de vías y supervisión de señales.",
+      "Operaciones y logística, área de Handling en estaciones y área de Servicios y desarrollos tecnológicos.",
+      "Comercialización de billetes, atención telefónica y limpieza en ruta de trenes de altas prestaciones.",
+      "Dirección de recursos humanos, impartición de formación y desarrollo tecnológico para Renfe Viajeros."
+    ],
+    "correcta": 1,
+    "explicacion": "Según la Memoria, LogiRAIL actualmente ofrece servicios en: Operaciones y logística (servicio integral para la movilidad ferroviaria), Handling (servicios auxiliares de atención, información y venta en estaciones) y Servicios tecnológicos (desarrollo de servicios de tecnología)."
+  },
+  {
+    "id": 1051,
+    "bloque": "LogiRAIL - Handling Ferroviario",
+    "pregunta": "¿Cuándo comenzó Renfe Viajeros a encargar a LogiRAIL la internalización de los servicios de Handling?",
+    "opciones": [
+      "El proceso se inició a principios de 2018, logrando completarse la internalización en el año 2019.",
+      "Desde el año 2021 Renfe Viajeros encarga empezar la internalización, completándose el proceso en 2022.",
+      "Las directrices iniciales se marcaron en 2015, aunque el despliegue no se dio por completado hasta 2018.",
+      "La dirección acordó iniciar los traspasos en 2023, estimando que el proceso quedará completado en 2024."
+    ],
+    "correcta": 1,
+    "explicacion": "Desde el año 2021 Renfe Viajeros toma la decisión de encargar a LogiRAIL, como medio propio, de empezar una primera internalización de los servicios de Handling, y en 2022 se completa el proceso."
+  },
+  {
+    "id": 1052,
+    "bloque": "LogiRAIL - Handling Ferroviario",
+    "pregunta": "¿En qué consiste el Servicio de Atención a la Conectividad que presta LogiRAIL?",
+    "opciones": [
+      "Instalación, mantenimiento y soporte técnico de las redes WiFi públicas en las estaciones principales.",
+      "Atender y orientar a clientes que realizan enlaces, transmitiéndoles confianza en su tránsito.",
+      "Coordinación operativa de conexiones intermodales entre los servicios de tren, autobús y metro.",
+      "Brindar soporte informático a usuarios de las aplicaciones móviles y portales web de venta de Renfe."
+    ],
+    "correcta": 1,
+    "explicacion": "La actividad de Atención a la Conectividad se enfoca a atender a los clientes que deben realizar combinaciones de viaje o enlaces, transmitiéndoles confianza y la certeza de que no habrá percances en su tránsito. El personal SET orienta a los clientes de billete integrado agilizando su enlace."
+  },
+  {
+    "id": 1053,
+    "bloque": "LogiRAIL - Handling Ferroviario",
+    "pregunta": "¿Qué servicio de LogiRAIL se ocupa de atender estaciones en zonas geográficas de baja densidad de población?",
+    "opciones": [
+      "Servicio de Atención Remota operado a través de interfonos de video y megafonía en zonas despobladas.",
+      "Servicio de Seguimiento de Máquinas Autoventa en estaciones sin Venta Presencial (España Vaciada).",
+      "Servicio de Atención Telefónica Centralizada, que resuelve las gestiones de pequeños municipios.",
+      "Servicio Extraordinario de Atención a Cercanías de Baja Demanda durante el horario de invierno."
+    ],
+    "correcta": 1,
+    "explicacion": "El Servicio de Atención y Seguimiento de Máquinas Autoventa, estaciones sin Venta Presencial (España Vaciada) se realiza en aquellas estaciones que no se incluyen en el núcleo de Cercanías, geográficamente situadas en las zonas conocidas como España Vaciada."
+  },
+  {
+    "id": 1054,
+    "bloque": "LogiRAIL - Handling Ferroviario",
+    "pregunta": "¿Qué son los PAT en el contexto de los servicios de Handling ferroviario de LogiRAIL?",
+    "opciones": [
+      "Puestos de Atención Temporal instalados para gestionar picos de demanda en grandes eventos deportivos.",
+      "Planes Alternativos de Transporte, habilitados por obras de reforma o restructuración de las vías.",
+      "Procedimientos de Asistencia al Tráfico, aplicables exclusivamente en situaciones de emergencia.",
+      "Plataformas de Atención Telemática diseñadas para dar soporte informativo a viajeros en movilidad."
+    ],
+    "correcta": 1,
+    "explicacion": "Debido a las obras de reforma y restructuraciones de las vías ferroviarias, y para obviar afectaciones en la circulación, se realizan PAT (Planes Alternativos de Transporte), por los cuales se precisa un servicio de atención e información a los clientes utilizadores de estos servicios."
+  },
+  {
+    "id": 1055,
+    "bloque": "LogiRAIL - Handling Ferroviario",
+    "pregunta": "¿Cuál es el principal objetivo de la visión SET (Servicios en Tierra) según la Memoria de LogiRAIL?",
+    "opciones": [
+      "Maximizar la venta de billetes y reducir a cero los tiempos de espera en las taquillas comerciales.",
+      "Ofrecer a los clientes la mejor experiencia en su tránsito, evolucionando hacia una visión experiencial.",
+      "Garantizar bajo cualquier circunstancia el cumplimiento de los horarios con tolerancia cero a retrasos.",
+      "Reducir sistemáticamente los costes operativos de Renfe Viajeros digitalizando la atención al cliente."
+    ],
+    "correcta": 1,
+    "explicacion": "El objetivo fundamental de los SET es ofrecer a los clientes la mejor experiencia en su tránsito por las estaciones. Esta visión es mucho más importante que la visión de 'tareas concretas', por tanto se debe evolucionar de una visión operativa (transacciones concretas medidas por volumen) a una visión experiencial (contribución a la mejora de la experiencia de los clientes)."
+  },
+  {
+    "id": 1056,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "Según el artículo 2 de la Ley 31/1995, ¿cuál es el objeto de la Ley de Prevención de Riesgos Laborales?",
+    "opciones": [
+      "Regular exclusivamente los convenios colectivos relacionados con la seguridad en el sector industrial.",
+      "Promover la seguridad y la salud mediante la aplicación de medidas de prevención de riesgos laborales.",
+      "Establecer un régimen sancionador para todas las grandes empresas que incumplan normas técnicas.",
+      "Dotar de presupuesto al Comité Nacional de Seguridad y Salud como organismo supervisor supremo."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 2.1 establece que la Ley tiene por objeto promover la seguridad y la salud de los trabajadores mediante la aplicación de medidas y el desarrollo de las actividades necesarias para la prevención de riesgos derivados del trabajo."
+  },
+  {
+    "id": 1057,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "¿Cómo define el artículo 4 de la Ley 31/1995 el concepto de 'riesgo laboral'?",
+    "opciones": [
+      "La probabilidad matemática de que un equipo de trabajo sufra un daño irreparable durante su uso.",
+      "La posibilidad de que un trabajador sufra un determinado daño derivado directamente de su trabajo.",
+      "El conjunto de patologías profesionales reconocidas por los tribunales médicos de la Seguridad Social.",
+      "Las condiciones ambientales adversas de temperatura o ruido que exceden los límites en su puesto."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 4.2º define 'riesgo laboral' como la posibilidad de que un trabajador sufra un determinado daño derivado del trabajo. Para calificarlo desde el punto de vista de su gravedad, se valorarán conjuntamente la probabilidad de que se produzca el daño y la severidad del mismo."
+  },
+  {
+    "id": 1058,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "Según el artículo 4, ¿cuándo se considera que existe un 'riesgo laboral grave e inminente'?",
+    "opciones": [
+      "En el momento preciso en que el trabajador ha sufrido al menos una lesión leve en el último año natural.",
+      "Cuando resulte probable racionalmente que se materialice pronto y suponga un daño grave de salud.",
+      "Únicamente cuando el riesgo ha sido documentado en la evaluación anual de riesgos de la empresa.",
+      "Cuando los delegados de prevención detectan la deficiencia y presentan denuncia en Inspección."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 4.4º define 'riesgo laboral grave e inminente' como aquel que resulte probable racionalmente que se materialice en un futuro inmediato y pueda suponer un daño grave para la salud de los trabajadores."
+  },
+  {
+    "id": 1059,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "¿Qué establece el artículo 14 sobre quién debe asumir el coste de las medidas de seguridad y salud en el trabajo?",
+    "opciones": [
+      "Los costes derivados de la prevención se repartirán a partes iguales entre empresa y trabajadores.",
+      "El coste económico de dichas medidas no deberá recaer en modo alguno sobre los trabajadores.",
+      "Los trabajadores deben financiar la adquisición de sus propios equipos de protección individual (EPI).",
+      "El coste total se financiará con cargo a las partidas públicas de prevención de las Comunidades."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 14.5 establece expresamente que el coste de las medidas relativas a la seguridad y la salud en el trabajo no deberá recaer en modo alguno sobre los trabajadores."
+  },
+  {
+    "id": 1060,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "Según el artículo 15, ¿cuál de los siguientes es un principio de la acción preventiva?",
+    "opciones": [
+      "Anteponer siempre la utilización de medidas de protección individual sobre la protección colectiva.",
+      "Adaptar el trabajo a la persona, especialmente en concepción de puestos, equipos y métodos.",
+      "Sustituir cualquier material peligroso por elementos modernos aunque impliquen un riesgo similar.",
+      "Delegar contractualmente en los trabajadores la máxima responsabilidad ejecutiva sobre prevención."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 15.1.d) establece como principio de la acción preventiva: adaptar el trabajo a la persona, en particular en lo que respecta a la concepción de los puestos de trabajo, así como a la elección de los equipos y los métodos de trabajo y de producción, con miras a atenuar el trabajo monótono y repetitivo y a reducir los efectos del mismo en la salud."
+  },
+  {
+    "id": 1061,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "Según el artículo 17, ¿cuándo deben utilizarse los equipos de protección individual (EPI)?",
+    "opciones": [
+      "Su uso es obligatorio siempre, independientemente de las medidas de protección colectiva aplicadas.",
+      "Solo resultan exigibles cuando lo establezca expresamente el convenio colectivo del trabajador.",
+      "Cuando los riesgos no se puedan evitar o limitar suficientemente por medios de protección colectiva.",
+      "Única y exclusivamente durante la ejecución de trabajos físicos de especial peligrosidad y altura."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 17.2 establece que los equipos de protección individual deberán utilizarse cuando los riesgos no se puedan evitar o no puedan limitarse suficientemente por medios técnicos de protección colectiva o mediante medidas, métodos o procedimientos de organización del trabajo."
+  },
+  {
+    "id": 1062,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "Según el artículo 19, ¿quién debe asumir el coste de la formación en prevención de riesgos y cuándo debe impartirse preferiblemente?",
+    "opciones": [
+      "El trabajador asume el coste de su formación, y esta puede realizarse durante su tiempo de descanso.",
+      "La empresa asume el coste; se impartirá preferiblemente dentro de la jornada de trabajo.",
+      "La Mutua cubre el coste, pero la normativa exige que se imparta fuera de la jornada laboral.",
+      "El Estado financia la formación a través del SEPE, programándose en los fines de semana libres."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 19.2 establece que la formación se impartirá, siempre que sea posible, dentro de la jornada de trabajo o, en su defecto, en otras horas pero con descuento en aquélla del tiempo invertido. Su coste no recaerá en ningún caso sobre los trabajadores."
+  },
+  {
+    "id": 1063,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "¿Qué derecho reconoce el artículo 21 al trabajador ante un riesgo grave e inminente?",
+    "opciones": [
+      "El derecho a solicitar una nueva evaluación técnica de riesgos con efecto suspensivo inmediato.",
+      "El derecho a interrumpir su actividad y abandonar el lugar de trabajo cuando corra peligro su vida.",
+      "El derecho a reclamar una compensación económica de carácter extraordinario por la exposición.",
+      "El derecho de denunciar la situación de riesgo ante el Comité en un plazo máximo de 48 horas."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 21.2 establece que el trabajador tendrá derecho a interrumpir su actividad y abandonar el lugar de trabajo, en caso necesario, cuando considere que dicha actividad entraña un riesgo grave e inminente para su vida o su salud."
+  },
+  {
+    "id": 1064,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "Según el artículo 22, ¿qué carácter tiene la vigilancia de la salud de los trabajadores?",
+    "opciones": [
+      "Tiene un carácter estrictamente obligatorio y vinculante para todos los trabajadores en plantilla.",
+      "Carácter voluntario, salvo supuestos imprescindibles para evaluar efectos sobre la salud laboral.",
+      "Es obligatoria y excluyente únicamente para operarios mayores de 45 años o con discapacidad.",
+      "Posee un carácter voluntario en todo momento, sin que la ley establezca excepciones posibles."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 22.1 establece que la vigilancia de la salud solo podrá llevarse a cabo cuando el trabajador preste su consentimiento. De este carácter voluntario solo se exceptuarán los supuestos en los que sea imprescindible para evaluar los efectos de las condiciones de trabajo sobre la salud o para verificar si el estado de salud puede constituir un peligro."
+  },
+  {
+    "id": 1065,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "¿Qué establece el artículo 24 sobre la coordinación de actividades empresariales cuando en un mismo centro de trabajo desarrollan actividades trabajadores de dos o más empresas?",
+    "opciones": [
+      "Cada empresa actuará de forma independiente, sin obligación de coordinar los protocolos preventivos.",
+      "Las empresas deberán cooperar activamente, estableciendo los medios de coordinación necesarios.",
+      "Será exclusivamente el empresario titular del centro quien deba asumir las responsabilidades.",
+      "La pequeña empresa subcontratista quedará eximida de inmediato de cualquier responsabilidad."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 24.1 establece que cuando en un mismo centro de trabajo desarrollen actividades trabajadores de dos o más empresas, éstas deberán cooperar en la aplicación de la normativa sobre prevención de riesgos laborales, estableciendo los medios de coordinación necesarios en cuanto a la protección y prevención de riesgos laborales."
+  },
+  {
+    "id": 1066,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "Según el artículo 29, ¿cuál es una obligación específica de los trabajadores en materia de prevención de riesgos?",
+    "opciones": [
+      "Redactar y firmar el documento anual de evaluación y prevención de riesgos de su puesto de trabajo.",
+      "Informar de inmediato a su superior jerárquico acerca de cualquier situación que entrañe un riesgo.",
+      "Contratar obligatoriamente a su cargo una póliza de seguro de accidentes personales individual.",
+      "Negarse sistemáticamente a realizar cualquier tarea que consideren subjetivamente incómoda."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 29.2.4º establece que los trabajadores deberán informar de inmediato a su superior jerárquico directo, y a los trabajadores designados o al servicio de prevención, acerca de cualquier situación que, a su juicio, entrañe, por motivos razonables, un riesgo para la seguridad y la salud de los trabajadores."
+  },
+  {
+    "id": 1067,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "¿Con cuántos trabajadores mínimo se constituye obligatoriamente un Comité de Seguridad y Salud (art. 38)?",
+    "opciones": [
+      "Se constituirá de manera obligatoria en centros de trabajo que alcancen los 25 trabajadores activos.",
+      "Se constituirá en todas las empresas o centros de trabajo que cuenten con 50 o más trabajadores.",
+      "Será de creación preceptiva únicamente en corporaciones con 100 o más trabajadores contratados.",
+      "La legislación impone su constitución desde el momento en que la empresa supere los 10 operarios."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 38.2 establece que se constituirá un Comité de Seguridad y Salud en todas las empresas o centros de trabajo que cuenten con 50 o más trabajadores."
+  },
+  {
+    "id": 1068,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "¿Cuántos Delegados de Prevención corresponden a una empresa de entre 501 y 1.000 trabajadores, según el artículo 35?",
+    "opciones": [
+      "La escala estipula que les corresponden 2 Delegados de Prevención electos por los operarios.",
+      "El reglamento vigente establece una asignación exacta de 3 Delegados de Prevención formales.",
+      "El artículo 35 establece que, en ese tramo numérico de plantilla, se asignarán 4 Delegados.",
+      "La normativa determina que se deberá designar un máximo conformado por 5 Delegados en total."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 35.2 establece la siguiente escala: De 501 a 1.000 trabajadores: 4 Delegados de Prevención."
+  },
+  {
+    "id": 1069,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "Según el artículo 36, ¿qué son competencias de los Delegados de Prevención?",
+    "opciones": [
+      "Aprobar y firmar en solitario el plan general de prevención de riesgos y su presupuesto anual.",
+      "Colaborar con la dirección, promover la cooperación de trabajadores y vigilar el cumplimiento.",
+      "Gozan de plena autoridad sancionadora para expedientar a los trabajadores que incumplan normas.",
+      "Contratar y cesar de manera unilateral a los servicios externos técnicos de prevención privados."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 36.1 establece que son competencias de los Delegados de Prevención: colaborar con la dirección en la mejora de la acción preventiva, promover y fomentar la cooperación de los trabajadores, ser consultados por el empresario con carácter previo, y ejercer una labor de vigilancia y control sobre el cumplimiento de la normativa de prevención."
+  },
+  {
+    "id": 1070,
+    "bloque": "Ley de Prevención de Riesgos Laborales (Ley 31/1995)",
+    "pregunta": "¿Con qué periodicidad se reúne el Comité de Seguridad y Salud según el artículo 38?",
+    "opciones": [
+      "El Comité deberá celebrar sesiones de carácter ordinario de forma estrictamente mensual.",
+      "Se reunirá ordinariamente de manera trimestral, y siempre que lo solicite alguna representación.",
+      "Las reuniones tienen por ley carácter semestral obligatorio para la aprobación de las cuentas.",
+      "Se reunirá de manera exclusiva una sola vez al año, coincidiendo con la firma de la memoria oficial."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 38.3 establece que el Comité de Seguridad y Salud se reunirá trimestralmente y siempre que lo solicite alguna de las representaciones en el mismo. El Comité adoptará sus propias normas de funcionamiento."
+  },
+  {
+    "id": 1071,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿Cuál es el objeto de la LO 3/2007 según su artículo 1?",
+    "opciones": [
+      "Regular de forma exclusiva los periodos relativos a permisos de maternidad en el sector público.",
+      "Hacer efectivo el derecho de igualdad de trato y eliminar la discriminación de la mujer en la vida.",
+      "Establecer cuotas vinculantes para asegurar la paridad en consejos de empresas cotizadas.",
+      "Crear el Instituto Nacional de la Mujer como un organismo autónomo de la administración."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 1.1 establece que la Ley tiene por objeto hacer efectivo el derecho de igualdad de trato y de oportunidades entre mujeres y hombres, en particular mediante la eliminación de la discriminación de la mujer, sea cual fuere su circunstancia o condición, en cualesquiera de los ámbitos de la vida."
+  },
+  {
+    "id": 1072,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿Cómo define el artículo 6.1 la discriminación directa por razón de sexo?",
+    "opciones": [
+      "Práctica diferenciada ejercida exclusivamente en materia de remuneraciones y salarios.",
+      "Situación en que una persona sea tratada de manera menos favorable en atención a su sexo.",
+      "Política empresarial que deliberadamente no incluya medidas de conciliación familiar.",
+      "Establecimiento de requisitos de edad biológica drásticamente diferente por cada sexo."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 6.1 define la discriminación directa por razón de sexo como la situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable."
+  },
+  {
+    "id": 1073,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿Qué es la discriminación indirecta por razón de sexo según el artículo 6.2?",
+    "opciones": [
+      "El acoso moral sufrido de forma encubierta por parte de una víctima debido a su género biológico.",
+      "Disposición o criterio aparentemente neutro que pone a personas de un sexo en desventaja particular.",
+      "La negativa sistemática del empresario a conceder permisos de maternidad en alta productividad.",
+      "La diferencia de trato organizativo basándose en el estado civil contraído por el empleado."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 6.2 define la discriminación indirecta por razón de sexo como la situación en que una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular con respecto a personas del otro, salvo que pueda justificarse objetivamente en atención a una finalidad legítima y que los medios para alcanzarla sean necesarios y adecuados."
+  },
+  {
+    "id": 1074,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "Según el artículo 7, ¿qué constituye acoso sexual a efectos de la LO 3/2007?",
+    "opciones": [
+      "Cualquier comentario general sobre estética realizado de forma habitual en el puesto de trabajo.",
+      "Comportamiento verbal o físico de naturaleza sexual que atente contra la dignidad de la persona.",
+      "La discriminación económica y salarial impuesta por razón de pertenecer a uno u otro sexo.",
+      "Un trato desigual y discriminatorio constatado en los procedimientos internos de promoción."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 7.1 establece que, a efectos de esta Ley, constituye acoso sexual cualquier comportamiento, verbal o físico, de naturaleza sexual que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona, en particular cuando se crea un entorno intimidatorio, degradante u ofensivo."
+  },
+  {
+    "id": 1075,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "Según el artículo 8 de la LO 3/2007, ¿qué tipo de trato desfavorable relacionado con el embarazo o la maternidad constituye discriminación directa?",
+    "opciones": [
+      "Única y exclusivamente el despido formalizado durante el periodo de lactancia post parto.",
+      "Todo trato desfavorable a las mujeres relacionado explícitamente con el embarazo o la maternidad.",
+      "La denegación o rechazo administrativo a la solicitud para el disfrute del permiso retribuido.",
+      "El cambio geográfico indeseado del centro de trabajo impuesto en medio del periodo de gestación."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 8 establece sin excepciones que constituye discriminación directa por razón de sexo todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad."
+  },
+  {
+    "id": 1076,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿Qué establece el artículo 9 de la LO 3/2007 sobre la indemnidad frente a represalias?",
+    "opciones": [
+      "El empleado que interponga una denuncia por discriminación no podrá sufrir traslado durante 2 años.",
+      "Se considera discriminación cualquier trato adverso por la presentación de quejas o denuncias.",
+      "Establece el deber de publicar ininterrumpidamente las denuncias en el tablón de anuncios empresarial.",
+      "Estatuye un procedimiento donde el empleado recibirá reparación por vía de compensación prefijada."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 9 establece que también se considerará discriminación por razón de sexo cualquier trato adverso o efecto negativo que se produzca en una persona como consecuencia de la presentación por su parte de queja, reclamación, denuncia, demanda o recurso, de cualquier tipo, destinados a impedir su discriminación y a exigir el cumplimiento efectivo del principio de igualdad."
+  },
+  {
+    "id": 1077,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿A partir de cuántos trabajadores están las empresas obligadas a elaborar y aplicar un plan de igualdad (art. 45)?",
+    "opciones": [
+      "La obligación jurídica se activa a partir de las plantillas con 100 o más trabajadores.",
+      "En las empresas que cuenten operativamente en plantilla con 50 o más trabajadores.",
+      "Resulta imperativo en corporaciones mercantiles que acrediten tener 250 o más trabajadores.",
+      "Se impone este requisito desde el umbral legal de 25 o más trabajadores activos en el centro."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 45.2 establece que en el caso de las empresas de cincuenta o más trabajadores, las medidas de igualdad deberán dirigirse a la elaboración y aplicación de un plan de igualdad."
+  },
+  {
+    "id": 1078,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿Qué debe contener necesariamente el diagnóstico previo a la elaboración de un plan de igualdad según el artículo 46?",
+    "opciones": [
+      "Datos salariales de la firma desglosados atendiendo a la condición del sexo y al nivel de jerarquía.",
+      "Selección, contratación, promoción, formación, retribuciones, prevención de acoso y conciliación.",
+      "El censo estadístico de la composición de profesionales según el género en cada departamento.",
+      "Un informe histórico sobre la evolución en la concesión de licencias por permisos de maternidad."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 46.2 establece que el diagnóstico contendrá al menos: proceso de selección y contratación, clasificación profesional, formación, promoción profesional, condiciones de trabajo (incluida la auditoría salarial), ejercicio corresponsable de derechos de conciliación, infrarrepresentación femenina, retribuciones y prevención del acoso sexual y por razón de sexo."
+  },
+  {
+    "id": 1079,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿Qué obliga el artículo 47 de la LO 3/2007 en relación con la transparencia en la implantación del plan de igualdad?",
+    "opciones": [
+      "Publicar de manera accesible el informe del plan de igualdad en el portal web corporativo principal.",
+      "Garantizar el acceso de la representación legal de los trabajadores a la información de los Planes.",
+      "El plan de igualdad debe estar previamente avalado por un agente de la Inspección de Trabajo.",
+      "Someter los compromisos de igualdad a un escrutinio anual o auditoría independiente obligatoria."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 47 establece que se garantiza el acceso de la representación legal de los trabajadores y trabajadoras o, en su defecto, de los propios trabajadores y trabajadoras, a la información sobre el contenido de los Planes de igualdad y la consecución de sus objetivos."
+  },
+  {
+    "id": 1080,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿Qué principio debe observar el Gobierno al nombrar titulares de órganos directivos de la Administración General del Estado (art. 52)?",
+    "opciones": [
+      "Otorgar la máxima prioridad a los candidatos que acrediten mayor antigüedad ininterrumpida.",
+      "Atender decididamente al principio de presencia equilibrada de mujeres y hombres en los cargos.",
+      "Asegurar que nunca menos del 60% de las posiciones vacantes sean cubiertas por mujeres.",
+      "Seleccionar y nombrar a los titulares exclusivamente a través de un estricto concurso de méritos."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 52 establece que el Gobierno atenderá al principio de presencia equilibrada de mujeres y hombres en el nombramiento de las personas titulares de los órganos directivos de la Administración General del Estado y de los organismos públicos vinculados o dependientes de ella."
+  },
+  {
+    "id": 1081,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "Según el artículo 51 de la LO 3/2007, ¿qué deben hacer las Administraciones públicas en materia de igualdad en el empleo público?",
+    "opciones": [
+      "Garantizar que el 50% de las vacantes sean ocupadas por trabajadoras candidatas mujeres.",
+      "Remover obstáculos discriminatorios, facilitar la conciliación, formar en igualdad y proteger ante el acoso.",
+      "Aprobar una regla oficial para aplicar cuotas vinculantes e incondicionales de contratación femenina.",
+      "Publicar anualmente una memoria minuciosa y pormenorizada sobre su brecha salarial interdepartamental."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 51 establece que las Administraciones públicas deberán: remover obstáculos discriminatorios, facilitar la conciliación, fomentar la formación en igualdad, promover la presencia equilibrada en órganos de selección y valoración, establecer medidas efectivas de protección frente al acoso sexual y al acoso por razón de sexo, y establecer medidas para eliminar cualquier discriminación retributiva."
+  },
+  {
+    "id": 1082,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿Qué establece el artículo 61 sobre la formación para la igualdad en la Administración General del Estado?",
+    "opciones": [
+      "Toda instrucción sobre materias en políticas de igualdad queda relegada a ser de carácter voluntario.",
+      "Todas las pruebas de acceso contemplarán el principio de igualdad y se impartirán cursos a todo el personal.",
+      "Exige formación en igualdad exclusivamente para los altos cargos directivos y de carácter gerencial.",
+      "Dictamina la formación obligatoria únicamente para los miembros evaluadores de los tribunales de selección."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 61 establece: 1) Todas las pruebas de acceso al empleo público contemplarán el estudio y la aplicación del principio de igualdad; 2) La AGE y organismos vinculados impartirán cursos de formación sobre igualdad de trato y oportunidades y sobre prevención de la violencia de género, dirigidos a todo su personal."
+  },
+  {
+    "id": 1083,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿Qué establece el artículo 13 de la LO 3/2007 sobre la distribución de la carga de la prueba en procedimientos de discriminación por razón de sexo?",
+    "opciones": [
+      "La supuesta víctima se halla en el deber de demostrar documentalmente su discriminación objetiva.",
+      "Corresponderá en exclusiva a la persona demandada probar la ausencia de discriminación en las medidas adoptadas.",
+      "La carga probatoria se distribuirá de forma equitativa al cincuenta por ciento entre demandante y demandado.",
+      "La Administración Pública asume automáticamente el peso de la prueba en los casos judicializados de género."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 13.1 establece que en aquellos procedimientos en los que las alegaciones de la parte actora se fundamenten en actuaciones discriminatorias por razón de sexo, corresponderá a la persona demandada probar la ausencia de discriminación en las medidas adoptadas y su proporcionalidad."
+  },
+  {
+    "id": 1084,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿Qué dice el artículo 44 sobre los derechos de conciliación de la vida personal, familiar y laboral?",
+    "opciones": [
+      "Se reconocen de forma exclusiva a las madres mientras dure el período de lactancia natural postparto.",
+      "Se reconocerán en forma que fomenten la asunción equilibrada de responsabilidades, evitando discriminación.",
+      "Se aplican de forma imperativa únicamente al sector público y empresas de más de 250 trabajadores.",
+      "Son derechos fijos que bajo ninguna circunstancia podrán llegar a modificarse mediante negociación colectiva."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 44.1 establece que los derechos de conciliación de la vida personal, familiar y laboral se reconocerán a los trabajadores y las trabajadoras en forma que fomenten la asunción equilibrada de las responsabilidades familiares, evitando toda discriminación basada en su ejercicio."
+  },
+  {
+    "id": 1085,
+    "bloque": "Ley de Igualdad (LO 3/2007)",
+    "pregunta": "¿Qué reserva el artículo 60 en las convocatorias de cursos de formación de la AGE para facilitar la promoción profesional de las empleadas públicas?",
+    "opciones": [
+      "Un 25% del total de las plazas reservadas en exclusiva para mujeres en cualquier curso técnico interno.",
+      "Al menos un 40% de las plazas en los cursos para cargos directivos se reservará para aquellas que cumplan requisitos.",
+      "El 50% exacto de todas las plazas formativas de la AGE se destinará a empleadas públicas de forma paritaria.",
+      "No se establece ninguna cuota cerrada, solo se obliga a mantener políticas de publicidad activa hacia mujeres."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 60.2 establece que con el fin de facilitar la promoción profesional de las empleadas públicas y su acceso a puestos directivos en la AGE y organismos vinculados, en las convocatorias de los correspondientes cursos de formación se reservará al menos un 40% de las plazas para su adjudicación a aquéllas que reúnan los requisitos establecidos."
+  }
+]

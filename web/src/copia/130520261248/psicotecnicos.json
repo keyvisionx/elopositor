@@ -1,0 +1,1367 @@
+[
+  {
+    "id": 2001,
+    "bloque": "Psicotécnicos - Series Numéricas",
+    "pregunta": "¿Qué número continúa la serie? 2, 4, 8, 16, 32, ___",
+    "opciones": [
+      "48",
+      "60",
+      "64",
+      "72"
+    ],
+    "correcta": 2,
+    "explicacion": "Cada término se multiplica por 2: 2×2=4, 4×2=8, 8×2=16, 16×2=32, 32×2=64."
+  },
+  {
+    "id": 2002,
+    "bloque": "Psicotécnicos - Series Numéricas",
+    "pregunta": "¿Qué número continúa la serie? 3, 6, 9, 12, 15, ___",
+    "opciones": [
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "correcta": 1,
+    "explicacion": "La serie aumenta de 3 en 3 (múltiplos de 3): 15+3=18."
+  },
+  {
+    "id": 2003,
+    "bloque": "Psicotécnicos - Series Numéricas",
+    "pregunta": "¿Qué número continúa la serie? 100, 90, 81, 73, 66, ___",
+    "opciones": [
+      "59",
+      "60",
+      "61",
+      "62"
+    ],
+    "correcta": 1,
+    "explicacion": "Las diferencias decrecen: -10, -9, -8, -7, -6. Por tanto 66-6=60."
+  },
+  {
+    "id": 2004,
+    "bloque": "Psicotécnicos - Series Numéricas",
+    "pregunta": "¿Qué número continúa la serie? 1, 1, 2, 3, 5, 8, ___",
+    "opciones": [
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "correcta": 2,
+    "explicacion": "Serie de Fibonacci: cada término es la suma de los dos anteriores. 5+8=13."
+  },
+  {
+    "id": 2005,
+    "bloque": "Psicotécnicos - Series Numéricas",
+    "pregunta": "¿Qué número continúa la serie? 5, 10, 20, 40, 80, ___",
+    "opciones": [
+      "100",
+      "120",
+      "140",
+      "160"
+    ],
+    "correcta": 3,
+    "explicacion": "Cada término se multiplica por 2: 80×2=160."
+  },
+  {
+    "id": 2006,
+    "bloque": "Psicotécnicos - Series Numéricas",
+    "pregunta": "¿Qué número continúa la serie? 50, 45, 40, 35, 30, ___",
+    "opciones": [
+      "20",
+      "22",
+      "24",
+      "25"
+    ],
+    "correcta": 3,
+    "explicacion": "La serie decrece de 5 en 5: 30-5=25."
+  },
+  {
+    "id": 2007,
+    "bloque": "Psicotécnicos - Series Numéricas",
+    "pregunta": "¿Qué número continúa la serie? 2, 3, 5, 8, 12, 17, ___",
+    "opciones": [
+      "21",
+      "22",
+      "23",
+      "24"
+    ],
+    "correcta": 2,
+    "explicacion": "Las diferencias aumentan de 1 en 1: +1, +2, +3, +4, +5, +6. Por tanto 17+6=23."
+  },
+  {
+    "id": 2008,
+    "bloque": "Psicotécnicos - Series Numéricas",
+    "pregunta": "¿Qué número continúa la serie? 1, 4, 9, 16, 25, ___",
+    "opciones": [
+      "30",
+      "34",
+      "36",
+      "40"
+    ],
+    "correcta": 2,
+    "explicacion": "Son los cuadrados perfectos: 1², 2², 3², 4², 5², 6²=36."
+  },
+  {
+    "id": 2009,
+    "bloque": "Psicotécnicos - Series Numéricas",
+    "pregunta": "¿Qué número continúa la serie? 7, 14, 21, 28, 35, ___",
+    "opciones": [
+      "40",
+      "42",
+      "44",
+      "49"
+    ],
+    "correcta": 1,
+    "explicacion": "Múltiplos de 7: 35+7=42."
+  },
+  {
+    "id": 2010,
+    "bloque": "Psicotécnicos - Series Numéricas",
+    "pregunta": "¿Qué número continúa la serie? 3, 9, 27, 81, ___",
+    "opciones": [
+      "162",
+      "243",
+      "324",
+      "405"
+    ],
+    "correcta": 1,
+    "explicacion": "Cada término se multiplica por 3: 81×3=243."
+  },
+  {
+    "id": 2011,
+    "bloque": "Psicotécnicos - Series Numéricas",
+    "pregunta": "¿Qué número continúa la serie? 1, 2, 4, 7, 11, 16, ___",
+    "opciones": [
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "correcta": 2,
+    "explicacion": "Las diferencias aumentan de 1 en 1: +1,+2,+3,+4,+5,+6. Por tanto 16+6=22."
+  },
+  {
+    "id": 2012,
+    "bloque": "Psicotécnicos - Series Numéricas",
+    "pregunta": "¿Qué número continúa la serie? 64, 32, 16, 8, 4, ___",
+    "opciones": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correcta": 1,
+    "explicacion": "Cada término se divide entre 2: 4÷2=2."
+  },
+  {
+    "id": 2013,
+    "bloque": "Psicotécnicos - Series Numéricas",
+    "pregunta": "¿Qué número continúa la serie? 10, 13, 16, 19, 22, ___",
+    "opciones": [
+      "23",
+      "24",
+      "25",
+      "26"
+    ],
+    "correcta": 2,
+    "explicacion": "La serie aumenta de 3 en 3: 22+3=25."
+  },
+  {
+    "id": 2014,
+    "bloque": "Psicotécnicos - Series Numéricas",
+    "pregunta": "¿Qué número continúa la serie? 120, 60, 30, 15, ___",
+    "opciones": [
+      "5",
+      "7",
+      "7,5",
+      "10"
+    ],
+    "correcta": 2,
+    "explicacion": "Cada término se divide entre 2: 15÷2=7,5."
+  },
+  {
+    "id": 2015,
+    "bloque": "Psicotécnicos - Series Numéricas",
+    "pregunta": "¿Qué número continúa la serie? 2, 6, 18, 54, 162, ___",
+    "opciones": [
+      "324",
+      "486",
+      "540",
+      "648"
+    ],
+    "correcta": 1,
+    "explicacion": "Cada término se multiplica por 3: 162×3=486."
+  },
+  {
+    "id": 2016,
+    "bloque": "Psicotécnicos - Series Numéricas",
+    "pregunta": "¿Qué número continúa la serie? 1, 3, 7, 15, 31, ___",
+    "opciones": [
+      "47",
+      "55",
+      "63",
+      "71"
+    ],
+    "correcta": 2,
+    "explicacion": "Cada término = 2×anterior+1: 2×31+1=63. O bien las diferencias doblan: +2,+4,+8,+16,+32."
+  },
+  {
+    "id": 2017,
+    "bloque": "Psicotécnicos - Series Numéricas",
+    "pregunta": "¿Qué número continúa la serie? 4, 8, 6, 12, 10, 20, 18, ___",
+    "opciones": [
+      "24",
+      "30",
+      "36",
+      "42"
+    ],
+    "correcta": 2,
+    "explicacion": "Doble grupos alternos: ×2, -2, ×2, -2... 18×2=36."
+  },
+  {
+    "id": 2018,
+    "bloque": "Psicotécnicos - Series Numéricas",
+    "pregunta": "¿Qué número continúa la serie? 0, 1, 3, 6, 10, 15, ___",
+    "opciones": [
+      "18",
+      "20",
+      "21",
+      "25"
+    ],
+    "correcta": 2,
+    "explicacion": "Números triangulares (se suman +1,+2,+3,+4,+5,+6): 15+6=21."
+  },
+  {
+    "id": 2019,
+    "bloque": "Psicotécnicos - Series Numéricas",
+    "pregunta": "¿Qué número continúa la serie? 11, 22, 33, 44, 55, ___",
+    "opciones": [
+      "60",
+      "62",
+      "64",
+      "66"
+    ],
+    "correcta": 3,
+    "explicacion": "Múltiplos de 11: 55+11=66."
+  },
+  {
+    "id": 2020,
+    "bloque": "Psicotécnicos - Series Numéricas",
+    "pregunta": "¿Qué número continúa la serie? 5, 6, 8, 11, 15, 20, ___",
+    "opciones": [
+      "24",
+      "25",
+      "26",
+      "27"
+    ],
+    "correcta": 2,
+    "explicacion": "Las diferencias aumentan de 1 en 1: +1,+2,+3,+4,+5,+6. Por tanto 20+6=26."
+  },
+  {
+    "id": 2021,
+    "bloque": "Psicotécnicos - Series de Letras",
+    "pregunta": "¿Qué letra continúa la serie? A, C, E, G, ___",
+    "opciones": [
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "correcta": 1,
+    "explicacion": "Se saltan las letras de dos en dos (vocales→consonantes alternas): A(1), C(3), E(5), G(7), I(9)."
+  },
+  {
+    "id": 2022,
+    "bloque": "Psicotécnicos - Series de Letras",
+    "pregunta": "¿Qué letra continúa la serie? Z, X, V, T, R, ___",
+    "opciones": [
+      "O",
+      "P",
+      "Q",
+      "S"
+    ],
+    "correcta": 1,
+    "explicacion": "Se retrocede de dos en dos: Z→X→V→T→R→P."
+  },
+  {
+    "id": 2023,
+    "bloque": "Psicotécnicos - Series de Letras",
+    "pregunta": "¿Qué letra continúa la serie? A, B, D, G, K, ___",
+    "opciones": [
+      "N",
+      "O",
+      "P",
+      "Q"
+    ],
+    "correcta": 2,
+    "explicacion": "Las diferencias entre posiciones aumentan: +1,+2,+3,+4,+5. K es la posición 11, +5=16=P."
+  },
+  {
+    "id": 2024,
+    "bloque": "Psicotécnicos - Series de Letras",
+    "pregunta": "¿Qué letra continúa la serie? M, L, K, J, I, ___",
+    "opciones": [
+      "F",
+      "G",
+      "H",
+      "J"
+    ],
+    "correcta": 2,
+    "explicacion": "Serie descendente de una en una: M→L→K→J→I→H."
+  },
+  {
+    "id": 2025,
+    "bloque": "Psicotécnicos - Series de Letras",
+    "pregunta": "¿Qué letra continúa la serie? A, E, I, O, ___",
+    "opciones": [
+      "Q",
+      "R",
+      "S",
+      "U"
+    ],
+    "correcta": 3,
+    "explicacion": "Son las vocales en orden: A, E, I, O, U."
+  },
+  {
+    "id": 2026,
+    "bloque": "Psicotécnicos - Series de Letras",
+    "pregunta": "¿Qué letra continúa la serie? B, D, F, H, J, ___",
+    "opciones": [
+      "K",
+      "L",
+      "M",
+      "N"
+    ],
+    "correcta": 1,
+    "explicacion": "Letras pares del abecedario (posición 2,4,6,8,10,12): J es la 10ª, la siguiente par es L(12ª)."
+  },
+  {
+    "id": 2027,
+    "bloque": "Psicotécnicos - Series de Letras",
+    "pregunta": "¿Qué letra continúa la serie? A, Z, B, Y, C, X, ___",
+    "opciones": [
+      "D",
+      "E",
+      "F",
+      "W"
+    ],
+    "correcta": 0,
+    "explicacion": "Alternan letras desde el inicio y el final del abecedario: A,Z,B,Y,C,X,D..."
+  },
+  {
+    "id": 2028,
+    "bloque": "Psicotécnicos - Series de Letras",
+    "pregunta": "¿Qué letras continúan la serie? AB, CD, EF, GH, ___",
+    "opciones": [
+      "IJ",
+      "JK",
+      "KL",
+      "IK"
+    ],
+    "correcta": 0,
+    "explicacion": "Pares de letras consecutivas del abecedario: AB, CD, EF, GH, IJ."
+  },
+  {
+    "id": 2029,
+    "bloque": "Psicotécnicos - Series de Letras",
+    "pregunta": "¿Qué letra continúa la serie? C, F, I, L, O, ___",
+    "opciones": [
+      "Q",
+      "R",
+      "S",
+      "T"
+    ],
+    "correcta": 1,
+    "explicacion": "Se avanza de tres en tres: C(3),F(6),I(9),L(12),O(15),R(18)."
+  },
+  {
+    "id": 2030,
+    "bloque": "Psicotécnicos - Series de Letras",
+    "pregunta": "¿Qué letra continúa la serie? A, B, D, C, E, F, H, G, ___",
+    "opciones": [
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "correcta": 1,
+    "explicacion": "Patrón en grupos de 4: avance-avance-avance-retroceso. ABDC, EFHG, IJKL... la siguiente es I."
+  },
+  {
+    "id": 2031,
+    "bloque": "Psicotécnicos - Series de Letras",
+    "pregunta": "¿Qué letra continúa la serie? Z, Y, X, W, V, ___",
+    "opciones": [
+      "S",
+      "T",
+      "U",
+      "V"
+    ],
+    "correcta": 2,
+    "explicacion": "Abecedario al revés, de una en una: Z,Y,X,W,V,U."
+  },
+  {
+    "id": 2032,
+    "bloque": "Psicotécnicos - Series de Letras",
+    "pregunta": "¿Qué letra continúa la serie? D, G, J, M, ___",
+    "opciones": [
+      "O",
+      "P",
+      "Q",
+      "R"
+    ],
+    "correcta": 1,
+    "explicacion": "Se avanza de tres en tres: D(4),G(7),J(10),M(13),P(16)."
+  },
+  {
+    "id": 2033,
+    "bloque": "Psicotécnicos - Series de Letras",
+    "pregunta": "¿Qué letra continúa la serie? A, C, F, J, O, ___",
+    "opciones": [
+      "T",
+      "U",
+      "V",
+      "W"
+    ],
+    "correcta": 2,
+    "explicacion": "Las diferencias aumentan: +2,+3,+4,+5,+6. O es posición 15, 15+6=21=U."
+  },
+  {
+    "id": 2034,
+    "bloque": "Psicotécnicos - Series de Letras",
+    "pregunta": "¿Qué letra continúa la serie? B, C, E, G, K, ___",
+    "opciones": [
+      "L",
+      "M",
+      "N",
+      "P"
+    ],
+    "correcta": 1,
+    "explicacion": "Son letras en posiciones de números primos: 2,3,5,7,11,13=M."
+  },
+  {
+    "id": 2035,
+    "bloque": "Psicotécnicos - Series de Letras",
+    "pregunta": "¿Qué letra continúa la serie? A, A, B, C, C, D, E, E, ___",
+    "opciones": [
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "correcta": 0,
+    "explicacion": "Patrón: cada letra doble alterna con sencilla. A,A,B,C,C,D,E,E,F."
+  },
+  {
+    "id": 2036,
+    "bloque": "Psicotécnicos - Cálculo Numérico",
+    "pregunta": "Un tren recorre 240 km en 2 horas. ¿Cuántos km recorrerá en 5 horas a la misma velocidad?",
+    "opciones": [
+      "480 km",
+      "560 km",
+      "600 km",
+      "640 km"
+    ],
+    "correcta": 2,
+    "explicacion": "Velocidad = 240/2 = 120 km/h. En 5 horas: 120 × 5 = 600 km."
+  },
+  {
+    "id": 2037,
+    "bloque": "Psicotécnicos - Cálculo Numérico",
+    "pregunta": "Si un billete de tren cuesta 45€ y se aplica un descuento del 20%, ¿cuánto pagarás?",
+    "opciones": [
+      "34€",
+      "36€",
+      "38€",
+      "40€"
+    ],
+    "correcta": 1,
+    "explicacion": "Descuento = 45 × 0,20 = 9€. Precio final = 45 - 9 = 36€."
+  },
+  {
+    "id": 2038,
+    "bloque": "Psicotécnicos - Cálculo Numérico",
+    "pregunta": "¿Cuánto es 15% de 320?",
+    "opciones": [
+      "42",
+      "46",
+      "48",
+      "52"
+    ],
+    "correcta": 2,
+    "explicacion": "320 × 0,15 = 48."
+  },
+  {
+    "id": 2039,
+    "bloque": "Psicotécnicos - Cálculo Numérico",
+    "pregunta": "En una estación pasan 1.800 viajeros al día. ¿Cuántos pasan en una semana?",
+    "opciones": [
+      "10.800",
+      "11.600",
+      "12.600",
+      "13.200"
+    ],
+    "correcta": 2,
+    "explicacion": "1.800 × 7 = 12.600 viajeros."
+  },
+  {
+    "id": 2040,
+    "bloque": "Psicotécnicos - Cálculo Numérico",
+    "pregunta": "Si 3 empleados tardan 12 días en realizar una tarea, ¿cuántos días tardarán 4 empleados?",
+    "opciones": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correcta": 2,
+    "explicacion": "Trabajo total = 3 × 12 = 36 días-persona. Con 4 empleados: 36 ÷ 4 = 9 días."
+  },
+  {
+    "id": 2041,
+    "bloque": "Psicotécnicos - Cálculo Numérico",
+    "pregunta": "¿Cuál es el resultado de: 456 + 387 - 213?",
+    "opciones": [
+      "620",
+      "628",
+      "630",
+      "632"
+    ],
+    "correcta": 2,
+    "explicacion": "456 + 387 = 843. 843 - 213 = 630."
+  },
+  {
+    "id": 2042,
+    "bloque": "Psicotécnicos - Cálculo Numérico",
+    "pregunta": "Un empleado cobra 1.400€ al mes. ¿Cuánto cobra al año?",
+    "opciones": [
+      "15.600€",
+      "16.200€",
+      "16.800€",
+      "17.400€"
+    ],
+    "correcta": 2,
+    "explicacion": "1.400 × 12 = 16.800€."
+  },
+  {
+    "id": 2043,
+    "bloque": "Psicotécnicos - Cálculo Numérico",
+    "pregunta": "¿Cuánto es 2/5 de 350?",
+    "opciones": [
+      "120",
+      "130",
+      "140",
+      "150"
+    ],
+    "correcta": 2,
+    "explicacion": "350 × 2/5 = 700/5 = 140."
+  },
+  {
+    "id": 2044,
+    "bloque": "Psicotécnicos - Cálculo Numérico",
+    "pregunta": "Si un tren sale a las 08:45 y llega a las 11:20, ¿cuánto dura el trayecto?",
+    "opciones": [
+      "2 h 15 min",
+      "2 h 25 min",
+      "2 h 35 min",
+      "2 h 45 min"
+    ],
+    "correcta": 2,
+    "explicacion": "De 08:45 a 11:20: 11:20 - 08:45 = 2 horas y 35 minutos."
+  },
+  {
+    "id": 2045,
+    "bloque": "Psicotécnicos - Cálculo Numérico",
+    "pregunta": "¿Cuál es el resultado de: 18 × 25?",
+    "opciones": [
+      "380",
+      "420",
+      "440",
+      "450"
+    ],
+    "correcta": 3,
+    "explicacion": "18 × 25 = 18 × 100/4 = 1800/4 = 450."
+  },
+  {
+    "id": 2046,
+    "bloque": "Psicotécnicos - Cálculo Numérico",
+    "pregunta": "De 600 pasajeros, el 35% viaja en primera clase. ¿Cuántos viajan en primera?",
+    "opciones": [
+      "190",
+      "200",
+      "210",
+      "220"
+    ],
+    "correcta": 2,
+    "explicacion": "600 × 0,35 = 210 pasajeros."
+  },
+  {
+    "id": 2047,
+    "bloque": "Psicotécnicos - Cálculo Numérico",
+    "pregunta": "Si 5 billetes cuestan 87,50€, ¿cuánto cuesta 1 billete?",
+    "opciones": [
+      "15,50€",
+      "16€",
+      "17€",
+      "17,50€"
+    ],
+    "correcta": 3,
+    "explicacion": "87,50 ÷ 5 = 17,50€."
+  },
+  {
+    "id": 2048,
+    "bloque": "Psicotécnicos - Cálculo Numérico",
+    "pregunta": "¿Cuánto es el 125% de 80?",
+    "opciones": [
+      "90",
+      "95",
+      "100",
+      "110"
+    ],
+    "correcta": 2,
+    "explicacion": "80 × 1,25 = 100."
+  },
+  {
+    "id": 2049,
+    "bloque": "Psicotécnicos - Cálculo Numérico",
+    "pregunta": "Un revisor valida 144 billetes en 8 minutos. ¿Cuántos billetes valida por minuto?",
+    "opciones": [
+      "14",
+      "16",
+      "18",
+      "20"
+    ],
+    "correcta": 2,
+    "explicacion": "144 ÷ 8 = 18 billetes por minuto."
+  },
+  {
+    "id": 2050,
+    "bloque": "Psicotécnicos - Cálculo Numérico",
+    "pregunta": "¿Cuánto es: 3/4 + 1/8?",
+    "opciones": [
+      "6/8",
+      "7/8",
+      "8/8",
+      "9/8"
+    ],
+    "correcta": 1,
+    "explicacion": "3/4 = 6/8. 6/8 + 1/8 = 7/8."
+  },
+  {
+    "id": 2051,
+    "bloque": "Psicotécnicos - Cálculo Numérico",
+    "pregunta": "Si el precio de un producto sube un 10% y luego baja un 10%, ¿cuál es la variación respecto al precio original?",
+    "opciones": [
+      "Baja un 1%",
+      "Queda igual",
+      "Sube un 1%",
+      "Baja un 2%"
+    ],
+    "correcta": 0,
+    "explicacion": "100 × 1,10 = 110. 110 × 0,90 = 99. El precio final es 99, un 1% menos que el original."
+  },
+  {
+    "id": 2052,
+    "bloque": "Psicotécnicos - Cálculo Numérico",
+    "pregunta": "¿Cuántos minutos hay en 2 horas y 45 minutos?",
+    "opciones": [
+      "145",
+      "155",
+      "160",
+      "165"
+    ],
+    "correcta": 3,
+    "explicacion": "2 × 60 + 45 = 120 + 45 = 165 minutos."
+  },
+  {
+    "id": 2053,
+    "bloque": "Psicotécnicos - Cálculo Numérico",
+    "pregunta": "Si A es mayor que B y B es mayor que C, ¿cuál de estas afirmaciones es SIEMPRE verdadera?",
+    "opciones": [
+      "C es mayor que A",
+      "A es mayor que C",
+      "B es igual a C",
+      "No se puede saber"
+    ],
+    "correcta": 1,
+    "explicacion": "Por transitividad: si A>B y B>C, entonces A>C es siempre verdadero."
+  },
+  {
+    "id": 2054,
+    "bloque": "Psicotécnicos - Cálculo Numérico",
+    "pregunta": "¿Cuál es el resultado de: 84 ÷ 0,4?",
+    "opciones": [
+      "21",
+      "42",
+      "168",
+      "210"
+    ],
+    "correcta": 3,
+    "explicacion": "84 ÷ 0,4 = 84 × (10/4) = 840/4 = 210."
+  },
+  {
+    "id": 2055,
+    "bloque": "Psicotécnicos - Cálculo Numérico",
+    "pregunta": "Una sala tiene 240 asientos. Si están ocupados 3/8 de los asientos, ¿cuántos están libres?",
+    "opciones": [
+      "90",
+      "120",
+      "150",
+      "160"
+    ],
+    "correcta": 2,
+    "explicacion": "Ocupados: 240 × 3/8 = 90. Libres: 240 - 90 = 150."
+  },
+  {
+    "id": 2056,
+    "bloque": "Psicotécnicos - Razonamiento y Analogías",
+    "pregunta": "CONDUCTOR es a TREN lo que PILOTO es a ___",
+    "opciones": [
+      "Carretera",
+      "Avión",
+      "Barco",
+      "Terminal"
+    ],
+    "correcta": 1,
+    "explicacion": "El conductor dirige el tren y el piloto dirige el avión. Relación de agente-instrumento."
+  },
+  {
+    "id": 2057,
+    "bloque": "Psicotécnicos - Razonamiento y Analogías",
+    "pregunta": "LIBRO es a BIBLIOTECA lo que TREN es a ___",
+    "opciones": [
+      "Andén",
+      "Estación",
+      "Locomotora",
+      "Vía"
+    ],
+    "correcta": 1,
+    "explicacion": "El libro se almacena en la biblioteca; el tren se aloja o parte desde la estación."
+  },
+  {
+    "id": 2058,
+    "bloque": "Psicotécnicos - Razonamiento y Analogías",
+    "pregunta": "FRÍO es a CALOR lo que SALIDA es a ___",
+    "opciones": [
+      "Llegada",
+      "Entrada",
+      "Destino",
+      "Paso"
+    ],
+    "correcta": 0,
+    "explicacion": "Son antónimos: frío/calor, salida/llegada... aunque Entrada es más opuesto directo a Salida."
+  },
+  {
+    "id": 2059,
+    "bloque": "Psicotécnicos - Razonamiento y Analogías",
+    "pregunta": "MÉDICO es a HOSPITAL lo que MAESTRO es a ___",
+    "opciones": [
+      "Alumno",
+      "Colegio",
+      "Libro",
+      "Pizarra"
+    ],
+    "correcta": 1,
+    "explicacion": "El médico trabaja en el hospital; el maestro trabaja en el colegio."
+  },
+  {
+    "id": 2060,
+    "bloque": "Psicotécnicos - Razonamiento y Analogías",
+    "pregunta": "MAÑANA es a DÍA lo que PRIMAVERA es a ___",
+    "opciones": [
+      "Abril",
+      "Estación",
+      "Flor",
+      "Año"
+    ],
+    "correcta": 3,
+    "explicacion": "La mañana es una parte del día; la primavera es una parte del año."
+  },
+  {
+    "id": 2061,
+    "bloque": "Psicotécnicos - Razonamiento y Analogías",
+    "pregunta": "Un reloj marca las 3:00. ¿Qué ángulo forman las agujas?",
+    "opciones": [
+      "60°",
+      "90°",
+      "120°",
+      "180°"
+    ],
+    "correcta": 1,
+    "explicacion": "A las 3:00, el minutero señala las 12 y el horario las 3, formando un ángulo recto de 90°."
+  },
+  {
+    "id": 2062,
+    "bloque": "Psicotécnicos - Razonamiento y Analogías",
+    "pregunta": "ZAPATO es a PIE lo que GUANTE es a ___",
+    "opciones": [
+      "Brazo",
+      "Codo",
+      "Dedo",
+      "Mano"
+    ],
+    "correcta": 3,
+    "explicacion": "El zapato cubre el pie; el guante cubre la mano."
+  },
+  {
+    "id": 2063,
+    "bloque": "Psicotécnicos - Razonamiento y Analogías",
+    "pregunta": "Si todos los gatos son animales y algunos animales son peligrosos, ¿cuál de estas afirmaciones es necesariamente verdadera?",
+    "opciones": [
+      "Todos los gatos son peligrosos sin excepción.",
+      "Necesariamente algunos gatos son peligrosos.",
+      "Se puede afirmar con certeza que ningún gato es peligroso.",
+      "No es posible afirmarlo con certeza a partir de lo dado."
+    ],
+    "correcta": 3,
+    "explicacion": "Solo sabemos que algunos animales son peligrosos, pero no podemos afirmar que esos animales sean gatos. No se puede concluir nada seguro sobre los gatos."
+  },
+  {
+    "id": 2064,
+    "bloque": "Psicotécnicos - Razonamiento y Analogías",
+    "pregunta": "AGUA es a SED lo que COMIDA es a ___",
+    "opciones": [
+      "Boca",
+      "Estómago",
+      "Hambre",
+      "Nutrición"
+    ],
+    "correcta": 2,
+    "explicacion": "El agua satisface la sed; la comida satisface el hambre."
+  },
+  {
+    "id": 2065,
+    "bloque": "Psicotécnicos - Razonamiento y Analogías",
+    "pregunta": "¿Cuál es la palabra que no encaja en el grupo? Rosa, Tulipán, Jazmín, Roble, Margarita",
+    "opciones": [
+      "Jazmín",
+      "Margarita",
+      "Roble",
+      "Tulipán"
+    ],
+    "correcta": 2,
+    "explicacion": "Roble es un árbol; el resto son flores."
+  },
+  {
+    "id": 2066,
+    "bloque": "Psicotécnicos - Razonamiento y Analogías",
+    "pregunta": "SIEMPRE es a NUNCA lo que TODO es a ___",
+    "opciones": [
+      "Algo",
+      "Mucho",
+      "Nada",
+      "Poco"
+    ],
+    "correcta": 2,
+    "explicacion": "Siempre y nunca son opuestos absolutos de tiempo; todo y nada son opuestos absolutos de cantidad."
+  },
+  {
+    "id": 2067,
+    "bloque": "Psicotécnicos - Razonamiento y Analogías",
+    "pregunta": "¿Cuál es la palabra que no encaja? Madrid, Barcelona, Sevilla, España, Valencia",
+    "opciones": [
+      "Barcelona",
+      "España",
+      "Sevilla",
+      "Valencia"
+    ],
+    "correcta": 1,
+    "explicacion": "España es un país; el resto son ciudades españolas."
+  },
+  {
+    "id": 2068,
+    "bloque": "Psicotécnicos - Razonamiento y Analogías",
+    "pregunta": "PINTOR es a PINCEL lo que ESCRITOR es a ___",
+    "opciones": [
+      "Cuaderno",
+      "Libro",
+      "Lápiz",
+      "Papel"
+    ],
+    "correcta": 2,
+    "explicacion": "El pintor usa el pincel como herramienta principal; el escritor usa el lápiz (o bolígrafo) como herramienta de escritura."
+  },
+  {
+    "id": 2069,
+    "bloque": "Psicotécnicos - Razonamiento y Analogías",
+    "pregunta": "Si Ana es más alta que Bea, y Bea es más alta que Carla, ¿quién es la más baja?",
+    "opciones": [
+      "Ana",
+      "Bea",
+      "Carla",
+      "No se puede saber"
+    ],
+    "correcta": 2,
+    "explicacion": "Ana > Bea > Carla, por lo tanto Carla es la más baja."
+  },
+  {
+    "id": 2070,
+    "bloque": "Psicotécnicos - Razonamiento y Analogías",
+    "pregunta": "CIUDAD es a MAPA lo que CUERPO HUMANO es a ___",
+    "opciones": [
+      "Doctor",
+      "Esqueleto",
+      "Hueso",
+      "Radiografía"
+    ],
+    "correcta": 3,
+    "explicacion": "El mapa representa la ciudad; la radiografía representa (muestra) el interior del cuerpo humano."
+  },
+  {
+    "id": 2071,
+    "bloque": "Psicotécnicos - Sinónimos y Antónimos",
+    "pregunta": "¿Cuál es el SINÓNIMO de ÁGIL?",
+    "opciones": [
+      "Lento",
+      "Torpe",
+      "Veloz",
+      "Pesado"
+    ],
+    "correcta": 2,
+    "explicacion": "Ágil y veloz significan rápido, ligero de movimientos."
+  },
+  {
+    "id": 2072,
+    "bloque": "Psicotécnicos - Sinónimos y Antónimos",
+    "pregunta": "¿Cuál es el ANTÓNIMO de GENEROSO?",
+    "opciones": [
+      "Avaro",
+      "Bondadoso",
+      "Dadivoso",
+      "Espléndido"
+    ],
+    "correcta": 0,
+    "explicacion": "El antónimo (opuesto) de generoso es avaro, que significa tacaño."
+  },
+  {
+    "id": 2073,
+    "bloque": "Psicotécnicos - Sinónimos y Antónimos",
+    "pregunta": "¿Cuál es el SINÓNIMO de AUDAZ?",
+    "opciones": [
+      "Cobarde",
+      "Prudente",
+      "Temerario",
+      "Tímido"
+    ],
+    "correcta": 2,
+    "explicacion": "Audaz y temerario comparten el significado de atrevido, que actúa sin miedo."
+  },
+  {
+    "id": 2074,
+    "bloque": "Psicotécnicos - Sinónimos y Antónimos",
+    "pregunta": "¿Cuál es el ANTÓNIMO de OPTIMISTA?",
+    "opciones": [
+      "Alegre",
+      "Esperanzado",
+      "Pesimista",
+      "Positivo"
+    ],
+    "correcta": 2,
+    "explicacion": "El opuesto de optimista es pesimista, quien espera lo peor."
+  },
+  {
+    "id": 2075,
+    "bloque": "Psicotécnicos - Sinónimos y Antónimos",
+    "pregunta": "¿Cuál es el SINÓNIMO de DIÁFANO?",
+    "opciones": [
+      "Confuso",
+      "Oscuro",
+      "Transparente",
+      "Turbio"
+    ],
+    "correcta": 2,
+    "explicacion": "Diáfano y transparente significan claro, que deja pasar la luz o que es evidente."
+  },
+  {
+    "id": 2076,
+    "bloque": "Psicotécnicos - Sinónimos y Antónimos",
+    "pregunta": "¿Cuál es el ANTÓNIMO de EFÍMERO?",
+    "opciones": [
+      "Breve",
+      "Duradero",
+      "Fugaz",
+      "Pasajero"
+    ],
+    "correcta": 1,
+    "explicacion": "Efímero significa de corta duración; su antónimo es duradero, que permanece mucho tiempo."
+  },
+  {
+    "id": 2077,
+    "bloque": "Psicotécnicos - Sinónimos y Antónimos",
+    "pregunta": "¿Cuál es el SINÓNIMO de UBÉRRIMO?",
+    "opciones": [
+      "Árido",
+      "Estéril",
+      "Fértil",
+      "Seco"
+    ],
+    "correcta": 2,
+    "explicacion": "Ubérrimo significa muy fértil o muy abundante; fértil es su sinónimo más directo."
+  },
+  {
+    "id": 2078,
+    "bloque": "Psicotécnicos - Sinónimos y Antónimos",
+    "pregunta": "¿Cuál es el ANTÓNIMO de VERÍDICO?",
+    "opciones": [
+      "Cierto",
+      "Exacto",
+      "Falso",
+      "Real"
+    ],
+    "correcta": 2,
+    "explicacion": "Verídico significa verdadero; su antónimo es falso."
+  },
+  {
+    "id": 2079,
+    "bloque": "Psicotécnicos - Sinónimos y Antónimos",
+    "pregunta": "¿Cuál es el SINÓNIMO de ARDUO?",
+    "opciones": [
+      "Difícil",
+      "Fácil",
+      "Rápido",
+      "Sencillo"
+    ],
+    "correcta": 0,
+    "explicacion": "Arduo y difícil significan que requiere mucho esfuerzo o trabajo."
+  },
+  {
+    "id": 2080,
+    "bloque": "Psicotécnicos - Sinónimos y Antónimos",
+    "pregunta": "¿Cuál es el ANTÓNIMO de TACAÑO?",
+    "opciones": [
+      "Avaro",
+      "Codicioso",
+      "Generoso",
+      "Mezquino"
+    ],
+    "correcta": 2,
+    "explicacion": "El antónimo de tacaño (que no gasta ni da) es generoso (que da con facilidad)."
+  },
+  {
+    "id": 2081,
+    "bloque": "Psicotécnicos - Sinónimos y Antónimos",
+    "pregunta": "¿Cuál es el SINÓNIMO de ACÉRRIMO?",
+    "opciones": [
+      "Suave",
+      "Moderado",
+      "Fervoroso",
+      "Indiferente"
+    ],
+    "correcta": 2,
+    "explicacion": "Acérrimo y fervoroso comparten el significado de extremadamente fiel o apasionado."
+  },
+  {
+    "id": 2082,
+    "bloque": "Psicotécnicos - Sinónimos y Antónimos",
+    "pregunta": "¿Cuál es el ANTÓNIMO de NOCIVO?",
+    "opciones": [
+      "Beneficioso",
+      "Dañino",
+      "Perjudicial",
+      "Tóxico"
+    ],
+    "correcta": 0,
+    "explicacion": "Nocivo significa dañino; su antónimo es beneficioso, que hace bien."
+  },
+  {
+    "id": 2083,
+    "bloque": "Psicotécnicos - Sinónimos y Antónimos",
+    "pregunta": "¿Cuál es el SINÓNIMO de PARSIMONIA?",
+    "opciones": [
+      "Apresuramiento",
+      "Calma",
+      "Ímpetu",
+      "Precipitación"
+    ],
+    "correcta": 1,
+    "explicacion": "Parsimonia significa lentitud, calma o moderación al actuar."
+  },
+  {
+    "id": 2084,
+    "bloque": "Psicotécnicos - Sinónimos y Antónimos",
+    "pregunta": "¿Cuál es el ANTÓNIMO de CAÓTICO?",
+    "opciones": [
+      "Confuso",
+      "Desordenado",
+      "Ordenado",
+      "Revuelto"
+    ],
+    "correcta": 2,
+    "explicacion": "Caótico significa desordenado y sin sentido; su antónimo es ordenado."
+  },
+  {
+    "id": 2085,
+    "bloque": "Psicotécnicos - Sinónimos y Antónimos",
+    "pregunta": "¿Cuál es el SINÓNIMO de PERSPICAZ?",
+    "opciones": [
+      "Agudo",
+      "Ingenuo",
+      "Lento",
+      "Torpe"
+    ],
+    "correcta": 0,
+    "explicacion": "Perspicaz y agudo comparten el significado de inteligente y de mente penetrante."
+  },
+  {
+    "id": 2086,
+    "bloque": "Psicotécnicos - Ortografía",
+    "pregunta": "¿Cuál de estas palabras está escrita CORRECTAMENTE?",
+    "opciones": [
+      "Havía",
+      "Había",
+      "Abia",
+      "Havia"
+    ],
+    "correcta": 1,
+    "explicacion": "La forma correcta es 'había', del verbo haber, que siempre se escribe con h."
+  },
+  {
+    "id": 2087,
+    "bloque": "Psicotécnicos - Ortografía",
+    "pregunta": "¿Cuál de estas palabras está escrita INCORRECTAMENTE?",
+    "opciones": [
+      "Absurdo",
+      "Absoluto",
+      "Abstener",
+      "Avsentar"
+    ],
+    "correcta": 3,
+    "explicacion": "La palabra correcta es 'ausentar', no 'avsentar'. Se escribe con 'au' y sin v."
+  },
+  {
+    "id": 2088,
+    "bloque": "Psicotécnicos - Ortografía",
+    "pregunta": "¿Cuál de estas palabras lleva tilde?",
+    "opciones": [
+      "Examen",
+      "Imagen",
+      "Joven",
+      "Sillón"
+    ],
+    "correcta": 3,
+    "explicacion": "'Sillón' es una palabra aguda terminada en -n, por lo que lleva tilde. Las demás son llanas que no la necesitan."
+  },
+  {
+    "id": 2089,
+    "bloque": "Psicotécnicos - Ortografía",
+    "pregunta": "¿Qué oración está escrita CORRECTAMENTE?",
+    "opciones": [
+      "El tren a llegado con retraso",
+      "El tren ha llegado con retraso",
+      "El tren ah llegado con retraso",
+      "El tren e llegado con retraso"
+    ],
+    "correcta": 1,
+    "explicacion": "Se escribe 'ha llegado' con la forma del verbo haber (ha), no con la preposición 'a' ni 'ah'."
+  },
+  {
+    "id": 2090,
+    "bloque": "Psicotécnicos - Ortografía",
+    "pregunta": "¿Cuál de estas palabras está escrita CORRECTAMENTE?",
+    "opciones": [
+      "Exhuberante",
+      "Exuberante",
+      "Exhuverante",
+      "Exuverante"
+    ],
+    "correcta": 1,
+    "explicacion": "La forma correcta es 'exuberante', sin h intercalada y con b, no con v."
+  },
+  {
+    "id": 2091,
+    "bloque": "Psicotécnicos - Ortografía",
+    "pregunta": "¿Cuál de estas oraciones usa CORRECTAMENTE 'haber' o 'a ver'?",
+    "opciones": [
+      "Voy a ver si hay billetes",
+      "Voy haber si hay billetes",
+      "Voy haver si hay billetes",
+      "Voy a haber si hay billetes"
+    ],
+    "correcta": 0,
+    "explicacion": "'A ver' (preposición + infinitivo del verbo ver) es correcto en este contexto. 'Haber' es el verbo auxiliar."
+  },
+  {
+    "id": 2092,
+    "bloque": "Psicotécnicos - Ortografía",
+    "pregunta": "¿Cuál de estas palabras lleva tilde?",
+    "opciones": [
+      "Arbol",
+      "Lápiz",
+      "Caracter",
+      "Regimen"
+    ],
+    "correcta": 1,
+    "explicacion": "'Lápiz' es palabra llana terminada en consonante distinta de n/s, por lo que sí lleva tilde. 'Árbol', 'carácter' y 'régimen' también la llevan, pero la opción A, C y D están escritas sin ella."
+  },
+  {
+    "id": 2093,
+    "bloque": "Psicotécnicos - Ortografía",
+    "pregunta": "¿Cuál de estas palabras está escrita CORRECTAMENTE?",
+    "opciones": [
+      "Bienvenida",
+      "Bienbenida",
+      "Bienbenída",
+      "Vienvenida"
+    ],
+    "correcta": 0,
+    "explicacion": "La palabra correcta es 'bienvenida', compuesta de 'bien' + 'venida', con b y v en sus lugares respectivos."
+  },
+  {
+    "id": 2094,
+    "bloque": "Psicotécnicos - Ortografía",
+    "pregunta": "¿Cuál de estas palabras es un ERROR ortográfico?",
+    "opciones": [
+      "Hola",
+      "Cohete",
+      "Vaho",
+      "Ola"
+    ],
+    "correcta": 3,
+    "explicacion": "Todas están correctas. 'Ola' (del mar) y 'hola' (saludo) son palabras distintas, ambas válidas. Pero si la pregunta es identificar cuál podría confundirse por ser homófona, 'Ola' no tiene error — todas son correctas. [Nota: esta pregunta evalúa discriminación entre homófonos]"
+  },
+  {
+    "id": 2095,
+    "bloque": "Psicotécnicos - Ortografía",
+    "pregunta": "¿Cuál de estas oraciones tiene una palabra mal escrita?",
+    "opciones": [
+      "La revisora comprovó los billetes.",
+      "El vagón llegó puntual a la hora.",
+      "El andén estaba abarrotado de gente.",
+      "El billete incluía el suplemento."
+    ],
+    "correcta": 0,
+    "explicacion": "'Comprovó' está mal escrito; la forma correcta es 'comprobó', del verbo comprobar."
+  },
+  {
+    "id": 2096,
+    "bloque": "Psicotécnicos - Comprensión Verbal",
+    "pregunta": "¿Cuál de estas palabras NO pertenece al grupo?",
+    "opciones": [
+      "Coche",
+      "Avión",
+      "Tren",
+      "Autopista"
+    ],
+    "correcta": 3,
+    "explicacion": "Coche, avión y tren son medios de transporte. Autopista es una vía de comunicación, no un medio de transporte."
+  },
+  {
+    "id": 2097,
+    "bloque": "Psicotécnicos - Comprensión Verbal",
+    "pregunta": "¿Cuál de estas palabras NO pertenece al grupo?",
+    "opciones": [
+      "Billete",
+      "Pasaporte",
+      "Tarjeta de embarque",
+      "Andén"
+    ],
+    "correcta": 3,
+    "explicacion": "Billete, pasaporte y tarjeta de embarque son documentos necesarios para viajar. El andén es una infraestructura física."
+  },
+  {
+    "id": 2098,
+    "bloque": "Psicotécnicos - Comprensión Verbal",
+    "pregunta": "¿Cuál de estas palabras NO pertenece al grupo?",
+    "opciones": [
+      "Enero",
+      "Lunes",
+      "Martes",
+      "Miércoles"
+    ],
+    "correcta": 0,
+    "explicacion": "Lunes, martes y miércoles son días de la semana. Enero es un mes del año."
+  },
+  {
+    "id": 2099,
+    "bloque": "Psicotécnicos - Comprensión Verbal",
+    "pregunta": "¿Cuál de estas palabras NO pertenece al grupo?",
+    "opciones": [
+      "Suma",
+      "Resta",
+      "División",
+      "Kilómetro"
+    ],
+    "correcta": 3,
+    "explicacion": "Suma, resta y división son operaciones matemáticas. Kilómetro es una unidad de medida."
+  },
+  {
+    "id": 2100,
+    "bloque": "Psicotécnicos - Comprensión Verbal",
+    "pregunta": "¿Cuál de estas palabras NO pertenece al grupo?",
+    "opciones": [
+      "Gerente",
+      "Director",
+      "Supervisor",
+      "Empleado"
+    ],
+    "correcta": 3,
+    "explicacion": "Gerente, director y supervisor son cargos de mando o jerarquía superior. Empleado es una denominación genérica de trabajador sin cargo directivo implícito."
+  },
+  {
+    "id": 2101,
+    "bloque": "Psicotécnicos - Comprensión Verbal",
+    "pregunta": "¿Cuál de estas palabras NO pertenece al grupo?",
+    "opciones": [
+      "Alegría",
+      "Tristeza",
+      "Mesa",
+      "Miedo"
+    ],
+    "correcta": 2,
+    "explicacion": "Alegría, tristeza y miedo son emociones o sentimientos. Mesa es un objeto material."
+  },
+  {
+    "id": 2102,
+    "bloque": "Psicotécnicos - Comprensión Verbal",
+    "pregunta": "¿Cuál de estas palabras NO pertenece al grupo?",
+    "opciones": [
+      "Madrid",
+      "París",
+      "Berlín",
+      "Europa"
+    ],
+    "correcta": 3,
+    "explicacion": "Madrid, París y Berlín son ciudades (capitales). Europa es un continente."
+  },
+  {
+    "id": 2103,
+    "bloque": "Psicotécnicos - Comprensión Verbal",
+    "pregunta": "¿Cuál de estas palabras NO pertenece al grupo?",
+    "opciones": [
+      "Hierro",
+      "Cobre",
+      "Plata",
+      "Madera"
+    ],
+    "correcta": 3,
+    "explicacion": "Hierro, cobre y plata son metales. Madera es un material orgánico."
+  },
+  {
+    "id": 2104,
+    "bloque": "Psicotécnicos - Comprensión Verbal",
+    "pregunta": "¿Cuál de estas palabras NO pertenece al grupo?",
+    "opciones": [
+      "Novela",
+      "Cuento",
+      "Poema",
+      "Biblioteca"
+    ],
+    "correcta": 3,
+    "explicacion": "Novela, cuento y poema son géneros literarios o tipos de texto. Biblioteca es un lugar donde se guardan libros."
+  },
+  {
+    "id": 2105,
+    "bloque": "Psicotécnicos - Comprensión Verbal",
+    "pregunta": "¿Cuál de estas palabras NO pertenece al grupo?",
+    "opciones": [
+      "Rojo",
+      "Azul",
+      "Frío",
+      "Verde"
+    ],
+    "correcta": 2,
+    "explicacion": "Rojo, azul y verde son colores. Frío es una sensación térmica."
+  }
+]

@@ -1,0 +1,65 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    // El campo isPremium no puede cambiarlo el cliente: solo el servidor
+    // (Cloud Functions / Admin SDK, que ignora estas reglas).
+    function premiumUnchanged() {
+      return request.resource.data.get('isPremium', false) == resource.data.get('isPremium', false);
+    }
+
+    // ── Perfil del usuario ───────────────────────────────────────────────
+    match /users/{uid} {
+      allow read: if isOwner(uid);
+
+      // Al registrarse (o al crear el doc con merge) nunca puede nacer premium.
+      allow create: if isOwner(uid)
+                    && request.resource.data.get('isPremium', false) == false;
+
+      allow update: if isOwner(uid) && premiumUnchanged();
+
+      // Eliminar cuenta desde la app.
+      allow delete: if isOwner(uid);
+
+      // Historial de tests
+      match /history/{docId} {
+        allow read, write: if isOwner(uid);
+      }
+
+      // Progreso (falladas, favoritas, dudas, XP, insignias)
+      match /progress/{docId} {
+        allow read, write: if isOwner(uid);
+      }
+    }
+
+    // ── Registro de errores de la app (solo escritura, campos acotados) ──
+    match /errorLogs/{logId} {
+      allow create: if request.resource.data.keys().hasOnly(
+                         ['context', 'message', 'code', 'timestamp', 'userEmail'])
+                    && request.resource.data.context is string
+                    && request.resource.data.context.size() < 300
+                    && request.resource.data.message is string
+                    && request.resource.data.message.size() < 1000;
+      allow read, update, delete: if false;
+    }
+
+    // ── Pedidos de pago pendientes: solo servidor ────────────────────────
+    match /pendingOrders/{orderId} {
+      allow read, write: if false;
+    }
+
+    // Todo lo demás, denegado.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

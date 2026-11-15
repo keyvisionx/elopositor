@@ -1,0 +1,3058 @@
+[
+  {
+    "id": 443,
+    "bloque": "Condiciones Generales",
+    "pregunta": "¿Cuál es la edad mínima a partir de la cual un menor puede viajar solo en los servicios de Renfe?",
+    "opciones": [
+      "A partir de los 4 años.",
+      "A partir de los 6 años.",
+      "A partir de los 12 años.",
+      "A partir de los 14 años."
+    ],
+    "correcta": 1,
+    "explicacion": "Según las Condiciones Generales, los menores pueden viajar solos a partir de los 6 años; entre los 6 y 13 años existe el servicio voluntario de viaje de menores sin acompañante."
+  },
+  {
+    "id": 444,
+    "bloque": "Condiciones Generales",
+    "pregunta": "¿Qué documento exige Renfe para acreditar la identidad del titular de un billete nominativo?",
+    "opciones": [
+      "Solo el DNI.",
+      "DNI, NIE, Pasaporte, Permiso de Conducir; para menores también el Libro de Familia.",
+      "Únicamente el pasaporte si es extranjero.",
+      "El propio billete impreso es suficiente."
+    ],
+    "correcta": 1,
+    "explicacion": "Renfe acepta documentos identificativos vigentes con fotografía: DNI, Permiso de Conducir, Tarjeta de Residencia o Pasaporte. Para menores de 4 y 14 años se acepta el Libro de Familia."
+  },
+  {
+    "id": 445,
+    "bloque": "Condiciones Generales",
+    "pregunta": "Según las Condiciones Generales, ¿en qué momento debe el viajero comprobar los datos de su título de transporte?",
+    "opciones": [
+      "En el momento de subir al tren.",
+      "Dentro de las 24 horas siguientes a la compra.",
+      "En el momento de obtener el billete; los errores deben corregirse de inmediato.",
+      "En el destino, al bajar del tren."
+    ],
+    "correcta": 2,
+    "explicacion": "El viajero está obligado a comprobar en el momento de obtener el billete que los datos se ajustan a su petición; los errores deben corregirse de forma inmediata."
+  },
+  {
+    "id": 446,
+    "bloque": "Condiciones Generales",
+    "pregunta": "¿Cuál es la reducción por pronto pago aplicable a la penalización por viajar sin título válido?",
+    "opciones": [
+      "10%.",
+      "25%.",
+      "50%.",
+      "75%."
+    ],
+    "correcta": 2,
+    "explicacion": "El cliente desprovisto de título válido deberá abonar el billete más una penalización de 300 €, con posibilidad de reducción del 50% por pronto pago."
+  },
+  {
+    "id": 447,
+    "bloque": "Condiciones Generales",
+    "pregunta": "Si un viajero quiere prolongar su recorrido más allá del destino indicado en el billete, ¿qué debe hacer?",
+    "opciones": [
+      "No es posible bajo ninguna circunstancia.",
+      "Solicitar la prolongación al personal de intervención en ruta antes de pasar el destino original y abonar el complemento.",
+      "Comprar un billete nuevo al bajarse en el destino final.",
+      "Esperar a llegar y pagar el doble del importe."
+    ],
+    "correcta": 1,
+    "explicacion": "El viajero debe solicitar la prolongación al personal de intervención en ruta antes de rebasar el destino original, conforme al Título IV Capítulo 7 de las Condiciones Generales."
+  },
+  {
+    "id": 448,
+    "bloque": "Condiciones Generales",
+    "pregunta": "Según las Condiciones Generales, ¿qué normativa europea regula los derechos y obligaciones de los viajeros de ferrocarril?",
+    "opciones": [
+      "Reglamento (UE) 1371/2007.",
+      "Reglamento (UE) 2021/782.",
+      "Directiva 2012/34/UE.",
+      "Reglamento (CE) 261/2004."
+    ],
+    "correcta": 1,
+    "explicacion": "El Reglamento (UE) 2021/782 del Parlamento Europeo y del Consejo, de 29 de abril de 2021, regula los derechos y obligaciones de los viajeros de ferrocarril."
+  },
+  {
+    "id": 449,
+    "bloque": "Condiciones Generales",
+    "pregunta": "¿En qué supuestos NO está obligada Renfe a indemnizar al viajero por retraso o cancelación?",
+    "opciones": [
+      "Cuando hay huelga del propio personal ferroviario.",
+      "Por circunstancias extraordinarias ajenas a la explotación, culpa del viajero o comportamiento de terceros.",
+      "Cuando hay averías técnicas del material rodante.",
+      "Cuando se acumulan retrasos por congestión de red."
+    ],
+    "correcta": 1,
+    "explicacion": "Según el art. 19.10 del Reglamento 2021/782, no procede indemnización por circunstancias extraordinarias ajenas a la explotación (fenómenos meteorológicos extremos, catástrofes), culpa del viajero o comportamiento de terceros."
+  },
+  {
+    "id": 450,
+    "bloque": "Condiciones Generales",
+    "pregunta": "¿Qué se considera un viajero 'desprovisto de título de transporte válido'?",
+    "opciones": [
+      "Solo quien no lleva billete.",
+      "Quien no lleva billete, lleva uno caducado, lleva un billete con descuento sin acreditar el motivo, o se niega a regularizarlo.",
+      "Únicamente quien viaja con billete falsificado.",
+      "Quien lleva el billete en el móvil sin imprimir."
+    ],
+    "correcta": 1,
+    "explicacion": "Es viajero desprovisto de título válido quien no porta billete, lleva uno caducado o no acreditado, o se niega a regularizar en ruta."
+  },
+  {
+    "id": 451,
+    "bloque": "Condiciones Generales",
+    "pregunta": "Según las Condiciones Generales, ¿cuál es la base legal del transporte ferroviario en España?",
+    "opciones": [
+      "Ley 24/1988 del Mercado de Valores.",
+      "Ley 38/2015 del Sector Ferroviario y RD 2387/2004 que aprueba el Reglamento del Sector Ferroviario.",
+      "Ley 16/1987 de Ordenación de los Transportes Terrestres.",
+      "Ley Orgánica 5/1985 del Régimen Electoral General."
+    ],
+    "correcta": 1,
+    "explicacion": "La base legal es la Ley 38/2015 del Sector Ferroviario, el RD 2387/2004 (Reglamento del Sector Ferroviario), la Ley 4/2006 del Sistema Ferroviario de Cataluña y el Reglamento (UE) 2021/782."
+  },
+  {
+    "id": 452,
+    "bloque": "Condiciones Generales",
+    "pregunta": "El contrato de transporte se materializa en:",
+    "opciones": [
+      "Un acuerdo verbal entre viajero y empleado.",
+      "El título de transporte (billete) válidamente emitido para el trayecto, tren y fecha.",
+      "El correo electrónico de confirmación.",
+      "La factura emitida por Renfe."
+    ],
+    "correcta": 1,
+    "explicacion": "El título de transporte, válidamente emitido, es el documento que recoge el contrato de transporte entre Renfe y el viajero."
+  },
+  {
+    "id": 453,
+    "bloque": "Condiciones Generales",
+    "pregunta": "¿Qué obligaciones tiene un viajero según el Título VIII de las Condiciones Generales?",
+    "opciones": [
+      "Solo abonar el billete.",
+      "Disponer de título válido, respetar las normas de seguridad e higiene, atender al personal y respetar al resto de viajeros.",
+      "Únicamente acudir puntualmente al tren.",
+      "Vestir adecuadamente según el tipo de servicio."
+    ],
+    "correcta": 1,
+    "explicacion": "Las obligaciones incluyen disponer de título válido, cumplir las normas de seguridad, higiene y convivencia, atender al personal de la empresa y respetar a los demás viajeros."
+  },
+  {
+    "id": 454,
+    "bloque": "Condiciones Generales",
+    "pregunta": "Según las Condiciones Generales, ¿qué se entiende por 'inadmisión de viajeros'?",
+    "opciones": [
+      "La cancelación de un billete antes de su emisión.",
+      "La negativa a permitir el embarque o continuar el viaje a quienes no cumplen las condiciones de transporte o ponen en riesgo a otros.",
+      "La devolución de un billete por error.",
+      "El cambio de un viajero por otro en el mismo billete."
+    ],
+    "correcta": 1,
+    "explicacion": "Renfe puede inadmitir a viajeros que no cumplan las condiciones de transporte, alteren el orden, supongan riesgo para la seguridad o no acrediten el derecho al descuento utilizado."
+  },
+  {
+    "id": 455,
+    "bloque": "Condiciones Generales",
+    "pregunta": "Si un viajero porta un objeto prohibido en el equipaje, ¿qué procede?",
+    "opciones": [
+      "Se le permite viajar sin más.",
+      "Se incauta el objeto y se entrega al viajero al final del trayecto.",
+      "Renfe podrá inadmitir al viajero o exigirle abandonar el tren sin derecho a reembolso.",
+      "Se le sanciona con 100 euros."
+    ],
+    "correcta": 2,
+    "explicacion": "El transporte de objetos prohibidos o peligrosos faculta a Renfe a inadmitir al viajero o exigirle abandonar el tren sin derecho a reembolso, conforme a las Condiciones Generales y la normativa de seguridad."
+  },
+  {
+    "id": 456,
+    "bloque": "Condiciones Generales",
+    "pregunta": "Las Condiciones Generales son de aplicación a:",
+    "opciones": [
+      "Solo trenes de Alta Velocidad.",
+      "Únicamente servicios comerciales.",
+      "Todos los servicios de Renfe Viajeros, incluyendo OSP, salvo cuando una Tarifa Especial disponga lo contrario.",
+      "Solo recorridos nacionales."
+    ],
+    "correcta": 2,
+    "explicacion": "Las Condiciones Generales son de aplicación general a todos los servicios de Renfe Viajeros, salvo cuando una Tarifa Especial disponga normas específicas."
+  },
+  {
+    "id": 457,
+    "bloque": "Condiciones Generales",
+    "pregunta": "¿Qué tratamiento se da a los datos personales del viajero según las Condiciones Generales?",
+    "opciones": [
+      "Pueden ser cedidos libremente con fines comerciales.",
+      "Se rigen por el Reglamento General de Protección de Datos (RGPD) y la LOPDGDD.",
+      "No se almacenan en ningún caso.",
+      "Solo se conservan 24 horas."
+    ],
+    "correcta": 1,
+    "explicacion": "El Título X regula la protección de datos conforme al RGPD (Reglamento UE 2016/679) y a la LOPDGDD (LO 3/2018)."
+  },
+  {
+    "id": 458,
+    "bloque": "AVLO",
+    "pregunta": "¿Cuál es el único nombre comercial bajo el que se ofrece la gama tarifaria en AVLO?",
+    "opciones": [
+      "Promo, Promo+, Flexible.",
+      "Básica.",
+      "Estándar y Confort.",
+      "Turista y Preferente."
+    ],
+    "correcta": 1,
+    "explicacion": "La gama tarifaria de AVLO está basada en una única tarifa denominada 'Básica'."
+  },
+  {
+    "id": 459,
+    "bloque": "AVLO",
+    "pregunta": "¿Con cuánta antelación finaliza el control de acceso al tren AVLO?",
+    "opciones": [
+      "10 minutos antes de la salida.",
+      "5 minutos antes de la salida.",
+      "2 minutos antes de la salida.",
+      "Justo a la hora de salida."
+    ],
+    "correcta": 2,
+    "explicacion": "El acceso al tren AVLO se inicia al menos 30 minutos antes y finaliza 2 minutos antes de la salida."
+  },
+  {
+    "id": 460,
+    "bloque": "AVLO",
+    "pregunta": "¿Cuál es el precio del complemento de Cambio o Anulación en AVLO?",
+    "opciones": [
+      "5 euros.",
+      "6 euros.",
+      "8 euros.",
+      "10 euros."
+    ],
+    "correcta": 2,
+    "explicacion": "El complemento de 'Cambio o Anulación' en AVLO tiene un precio de 8 euros cada vez que se adquiere."
+  },
+  {
+    "id": 461,
+    "bloque": "AVLO",
+    "pregunta": "En AVLO, ¿hasta cuándo se puede anular un billete sin gastos por 'error'?",
+    "opciones": [
+      "Durante las 24 horas siguientes a la compra.",
+      "Dentro de las 2 horas siguientes a la compra, con límite de 30 minutos antes de la salida.",
+      "Hasta 7 días antes del viaje.",
+      "Únicamente hasta el momento de la compra."
+    ],
+    "correcta": 1,
+    "explicacion": "AVLO permite la anulación por error sin gastos dentro de las 2 horas siguientes a la compra, con un límite de hasta 30 minutos antes de la salida del tren."
+  },
+  {
+    "id": 462,
+    "bloque": "AVLO",
+    "pregunta": "¿Qué descuento se aplica a Familia Numerosa de Categoría Especial en AVLO?",
+    "opciones": [
+      "20%.",
+      "30%.",
+      "40%.",
+      "50%."
+    ],
+    "correcta": 3,
+    "explicacion": "Familia Numerosa de Categoría Especial obtiene un 50% de descuento en AVLO; la Categoría General obtiene un 20%."
+  },
+  {
+    "id": 463,
+    "bloque": "AVLO",
+    "pregunta": "¿Cuáles son los gastos de gestión aplicables a la compra de un billete AVLO en www.renfe.com o App Renfe?",
+    "opciones": [
+      "0%.",
+      "3,5%.",
+      "5,5%.",
+      "Depende del producto."
+    ],
+    "correcta": 0,
+    "explicacion": "Las compras a través de renfe.com y App Renfe no tienen gastos de gestión (0%)."
+  },
+  {
+    "id": 464,
+    "bloque": "AVLO",
+    "pregunta": "En AVLO, los menores de 4 años:",
+    "opciones": [
+      "Pagan tarifa de adulto.",
+      "Pagan tarifa fija reducida.",
+      "Tienen billete gratuito, salvo que su número exceda de dos por adulto.",
+      "Pagan el 50% del precio adulto."
+    ],
+    "correcta": 2,
+    "explicacion": "Los menores de 4 años viajan con billete gratuito; cuando exceden de dos por adulto se les aplica la tarifa fija de niño."
+  },
+  {
+    "id": 465,
+    "bloque": "AVLO",
+    "pregunta": "¿Qué complementos se pueden añadir al precio del transporte en AVLO?",
+    "opciones": [
+      "Sólo el cambio de billete.",
+      "Anulación o Cambio, Selección de asiento, Equipaje adicional y Mascotas.",
+      "Cualquier servicio sin coste.",
+      "Únicamente equipaje adicional."
+    ],
+    "correcta": 1,
+    "explicacion": "Los complementos disponibles en AVLO son: Anulación o Cambio, Selección de asiento, Equipaje adicional y Mascotas."
+  },
+  {
+    "id": 466,
+    "bloque": "AVLO",
+    "pregunta": "¿En qué casos puede un viajero AVLO acceder a una Sala Club?",
+    "opciones": [
+      "Con cualquier billete AVLO.",
+      "Únicamente con Tarjetas Más Renfe Plata (4 accesos al año), Oro y Platino con el número impreso en el billete.",
+      "Solo siendo Familia Numerosa.",
+      "Pagando un suplemento de 10 €."
+    ],
+    "correcta": 1,
+    "explicacion": "El acceso a Salas Club desde un billete AVLO requiere ser titular de Más Renfe Plata (con un máximo de 4 accesos anuales), Oro o Platino, con el número de tarjeta impreso en el billete."
+  },
+  {
+    "id": 467,
+    "bloque": "AVLO",
+    "pregunta": "¿Hasta cuándo es posible la reserva y emisión de billetes AVLO en taquilla?",
+    "opciones": [
+      "Hasta 24 horas antes de la salida.",
+      "Hasta 5 minutos antes de la salida del tren.",
+      "Hasta 1 hora antes.",
+      "Hasta 30 minutos antes."
+    ],
+    "correcta": 1,
+    "explicacion": "La reserva y emisión de billetes AVLO se realiza hasta 5 minutos antes de la salida del tren de la estación donde el cliente vaya a acceder."
+  },
+  {
+    "id": 468,
+    "bloque": "AVLO",
+    "pregunta": "¿Es válido el billete AVLO en formato Passbook / Passwallet?",
+    "opciones": [
+      "No, solo en formato impreso.",
+      "Sí, junto con ATB, PDF físico o digital y papel térmico SerTren.",
+      "Solo si se acompaña del DNI.",
+      "Solo en algunos trayectos."
+    ],
+    "correcta": 1,
+    "explicacion": "Son válidos los billetes en formato ATB, PDF (físico o en móvil), Passbook/Passwallet y los emitidos en papel térmico por SerTren."
+  },
+  {
+    "id": 469,
+    "bloque": "AVLO",
+    "pregunta": "¿A qué le NO son aplicables, en general, el resto de Tarifas Especiales?",
+    "opciones": [
+      "A los billetes de Larga Distancia.",
+      "A AVE Internacional.",
+      "A AVLO, salvo que se indique expresamente lo contrario.",
+      "A Alvia."
+    ],
+    "correcta": 2,
+    "explicacion": "AVLO dispone de sus propias normas comerciales y no le es aplicable el resto de Tarifas Especiales vigentes, a menos que se indique expresamente."
+  },
+  {
+    "id": 470,
+    "bloque": "AVLO",
+    "pregunta": "¿Puede cambiarse el titular de un billete AVLO una vez adquirido?",
+    "opciones": [
+      "Sí, hasta 24 h antes.",
+      "Sí, pagando 5 €.",
+      "No, no se admite el cambio de titularidad.",
+      "Sí, solo entre familiares directos."
+    ],
+    "correcta": 2,
+    "explicacion": "Una vez adquirido el billete AVLO no se admite el cambio de titularidad."
+  },
+  {
+    "id": 471,
+    "bloque": "AVLO",
+    "pregunta": "El complemento 'Cambio o Anulación' permite anular o cambiar el billete hasta:",
+    "opciones": [
+      "10 minutos antes de la salida.",
+      "30 minutos antes de la hora de salida del tren.",
+      "1 hora antes.",
+      "2 horas antes."
+    ],
+    "correcta": 1,
+    "explicacion": "Con el complemento 'Cambio o Anulación' el cliente puede anular el billete con reembolso o cambiar tren y fecha hasta 30 minutos antes de la salida."
+  },
+  {
+    "id": 472,
+    "bloque": "AVLO",
+    "pregunta": "En un cambio AVLO a un billete de menor precio:",
+    "opciones": [
+      "Renfe devuelve la diferencia íntegra.",
+      "El valor facial del nuevo billete será el mismo que el original; no se devuelve diferencia.",
+      "Se devuelve el 50% de la diferencia.",
+      "Se cobra al cliente la diferencia."
+    ],
+    "correcta": 1,
+    "explicacion": "En un cambio a un billete de menor precio, el valor facial del billete resultante será el mismo que el original, no produciéndose devolución alguna."
+  },
+  {
+    "id": 473,
+    "bloque": "Combinado Cercanías",
+    "pregunta": "¿Qué permite el producto CombinadoCercanías?",
+    "opciones": [
+      "Comprar un billete con descuento para tres servicios distintos.",
+      "Utilizar gratuitamente Cercanías en origen y destino al adquirir un billete AVE, Alvia, Euromed o Intercity.",
+      "Combinar Cercanías con autobús urbano.",
+      "Viajar gratis en Cercanías durante 30 días."
+    ],
+    "correcta": 1,
+    "explicacion": "CombinadoCercanías permite, con la compra de un billete AVE, Alvia, Euromed o Intercity, la utilización gratuita de los servicios de Cercanías tanto en origen como en destino."
+  },
+  {
+    "id": 474,
+    "bloque": "Combinado Cercanías",
+    "pregunta": "¿Durante cuántas horas previas a la salida es válido el billete de Cercanías asociado al CombinadoCercanías?",
+    "opciones": [
+      "2 horas antes.",
+      "3 horas antes.",
+      "4 horas antes.",
+      "6 horas antes."
+    ],
+    "correcta": 2,
+    "explicacion": "Los servicios de Cercanías pueden utilizarse durante las 4 horas previas a la salida en origen y durante las 4 horas posteriores a la llegada en destino."
+  },
+  {
+    "id": 475,
+    "bloque": "Combinado Cercanías",
+    "pregunta": "¿Existe limitación de coronas para utilizar el CombinadoCercanías?",
+    "opciones": [
+      "Sí, máximo 3 coronas.",
+      "Sí, solo coronas centrales.",
+      "No, no hay limitación de coronas.",
+      "Sí, solo coronas con tornos."
+    ],
+    "correcta": 2,
+    "explicacion": "El CombinadoCercanías no tiene limitación de coronas y permite el desplazamiento entre estaciones de la misma ciudad."
+  },
+  {
+    "id": 476,
+    "bloque": "Combinado Cercanías",
+    "pregunta": "¿De cuántos dígitos consta la contraseña asociada al CombinadoCercanías?",
+    "opciones": [
+      "3 dígitos.",
+      "4 dígitos.",
+      "5 dígitos.",
+      "6 dígitos."
+    ],
+    "correcta": 2,
+    "explicacion": "En el billete AVE/Alvia/Euromed/Intercity figura un código impreso y una contraseña de 5 dígitos para obtener los billetes de Cercanías."
+  },
+  {
+    "id": 477,
+    "bloque": "Combinado Cercanías",
+    "pregunta": "Si el cliente cambia de fecha o número de viajeros de su billete AVE y ya ha obtenido un billete de Cercanías:",
+    "opciones": [
+      "No se le cobra nada adicional.",
+      "Se sumará a los gastos de cambio el precio de los billetes de cercanías ya emitidos.",
+      "Se le devuelve íntegramente.",
+      "Se cobra una penalización fija de 10 €."
+    ],
+    "correcta": 1,
+    "explicacion": "Si el cambio es para distinto día o número de viajeros y ya se hubieran obtenido billetes de cercanías, se sumará a los gastos de cambio el precio de los billetes ya emitidos."
+  },
+  {
+    "id": 478,
+    "bloque": "Combinado Cercanías",
+    "pregunta": "¿Existen indemnizaciones por incidencias en los servicios de cercanías asociados al CombinadoCercanías?",
+    "opciones": [
+      "Sí, las mismas que en cercanías estándar.",
+      "El billete de CombinadoCercanías no otorga derecho a indemnización sobre el billete AVE/LD por incidencias en Cercanías.",
+      "Sí, devolución del 25%.",
+      "Sí, devolución íntegra."
+    ],
+    "correcta": 1,
+    "explicacion": "El billete de CombinadoCercanías no otorga, en ningún caso, derecho a indemnización sobre el billete AVE/Alvia/Euromed/Intercity por incidencias en los servicios de cercanías."
+  },
+  {
+    "id": 479,
+    "bloque": "Combinado Cercanías",
+    "pregunta": "¿De qué dos formas puede el viajero acceder al servicio de Cercanías con CombinadoCercanías?",
+    "opciones": [
+      "Solo con billete impreso.",
+      "Mediante billete obtenido en autoventa/taquilla, o mediante lectura directa del código impreso en los tornos.",
+      "Solo en los tornos.",
+      "A través de una App específica."
+    ],
+    "correcta": 1,
+    "explicacion": "El acceso puede hacerse obteniendo el billete en máquinas autoventa/taquillas, o mediante la lectura directa del código impreso en los tornos donde estén habilitados."
+  },
+  {
+    "id": 480,
+    "bloque": "Combinado Cercanías",
+    "pregunta": "Si en una estación no hay autoventa ni taquilla, ¿cómo se regulariza el viaje?",
+    "opciones": [
+      "El viajero debe comprar el billete a precio normal.",
+      "Se permite el acceso y se regulariza en ruta con un Boletín sin coste para el cliente.",
+      "El cliente queda penalizado.",
+      "Debe esperar a la siguiente estación."
+    ],
+    "correcta": 1,
+    "explicacion": "En núcleos sin autoventa ni taquilla, el cliente puede acceder directamente y el personal en ruta emitirá el billete sin coste a través de SerTren o Boletín de Percepción."
+  },
+  {
+    "id": 481,
+    "bloque": "Combinado Cercanías",
+    "pregunta": "¿Qué Tarifa Especial regula el CombinadoCercanías?",
+    "opciones": [
+      "T.E. 1 II.1.",
+      "T.E. 2 I.8.",
+      "T.E. 4 III.5.",
+      "T.E. 7 I.1."
+    ],
+    "correcta": 1,
+    "explicacion": "El CombinadoCercanías está regulado por la Tarifa Especial Nº 2 I.8, vigente desde 15-03-2022."
+  },
+  {
+    "id": 482,
+    "bloque": "Combinado Cercanías",
+    "pregunta": "¿En qué servicios de Cercanías es válido el CombinadoCercanías?",
+    "opciones": [
+      "Solo en ancho ibérico.",
+      "En servicios de Cercanías de ancho ibérico, ancho métrico y Rodalies de Cataluña.",
+      "Solo en Madrid y Barcelona.",
+      "Solo en Rodalies."
+    ],
+    "correcta": 1,
+    "explicacion": "El CombinadoCercanías es válido en todos los Núcleos de Cercanías de ancho convencional, ancho métrico y Rodalies de Cataluña."
+  },
+  {
+    "id": 483,
+    "bloque": "Combinado Cercanías",
+    "pregunta": "Si un viajero accede a Cercanías sin la posibilidad de leer el código en los tornos y carece de billete por una avería, ¿qué debe presentar?",
+    "opciones": [
+      "Ningún documento.",
+      "Únicamente DNI.",
+      "El billete AVE, Alvia, Euromed o Intercity asociado.",
+      "Una factura de Cercanías."
+    ],
+    "correcta": 2,
+    "explicacion": "El viajero deberá mostrar el billete AVE/Alvia/Euromed/Intercity asociado en los controles de acceso o en ruta cuando sea requerido; de no hacerlo se le considera desprovisto de título válido."
+  },
+  {
+    "id": 484,
+    "bloque": "Combinado Cercanías",
+    "pregunta": "Si se anula el billete AVE y ya se había emitido el billete de cercanías:",
+    "opciones": [
+      "Se devuelve todo automáticamente.",
+      "Se sumará a los gastos de anulación el importe del billete o billetes de cercanías obtenidos.",
+      "El billete de cercanías sigue siendo válido.",
+      "Se penaliza con 5 € fijos."
+    ],
+    "correcta": 1,
+    "explicacion": "Al anular el billete AVE/Alvia/Euromed/Intercity, si ya se hubiera emitido billete de cercanías, se sumará a los gastos de anulación el importe del billete de cercanías obtenido."
+  },
+  {
+    "id": 485,
+    "bloque": "Combinado Cercanías",
+    "pregunta": "En núcleos habilitados con lectores de código de barras, ¿qué basta para acceder?",
+    "opciones": [
+      "Mostrar el DNI.",
+      "Validar el código del billete AVE/Alvia/Euromed/Intercity en el torno o en el dispositivo SERTREN.",
+      "Pagar un suplemento.",
+      "Solicitar la salida al jefe de estación."
+    ],
+    "correcta": 1,
+    "explicacion": "En núcleos con lectores, basta con validar el código impreso del billete AVE/Alvia/Euromed/Intercity en los tornos o en el dispositivo SERTREN del personal de intervención en ruta."
+  },
+  {
+    "id": 486,
+    "bloque": "Combinado Cercanías",
+    "pregunta": "Si se solicita un cambio del billete principal para el mismo día y mismo número de viajeros tras haber obtenido billete de cercanías:",
+    "opciones": [
+      "Se penaliza.",
+      "Se cobra un suplemento por el cercanías.",
+      "Se genera un nuevo localizador con los trayectos pendientes de emitir, sin coste adicional.",
+      "El cercanías deja de ser válido."
+    ],
+    "correcta": 2,
+    "explicacion": "Si el cambio es para el mismo día y número de viajeros del billete AVE/LD, se genera un nuevo localizador con los trayectos de cercanías pendientes de emitir."
+  },
+  {
+    "id": 487,
+    "bloque": "Combinado Cercanías",
+    "pregunta": "El viajero accede directamente a Cercanías cuando NO existen máquinas autoventa, y al final no puede emitir el billete. ¿Qué ocurre?",
+    "opciones": [
+      "Debe pagar una multa por viajar sin billete.",
+      "No se pondrán impedimentos para la salida del viajero cuando la estación tenga controles cerrados.",
+      "Debe esperar al día siguiente.",
+      "Pierde el derecho de reembolso."
+    ],
+    "correcta": 1,
+    "explicacion": "Si no se puede emitir el billete en ruta ni en destino, no se pondrán impedimentos para la salida del viajero cuando la estación esté cerrada por controles manuales o mecánicos."
+  },
+  {
+    "id": 488,
+    "bloque": "Combinado Cercanías",
+    "pregunta": "¿Qué información imprime Renfe en el billete principal para acceder al CombinadoCercanías?",
+    "opciones": [
+      "Únicamente la fecha.",
+      "Un código impreso y una contraseña de 5 dígitos.",
+      "Solo el localizador.",
+      "Solo el nombre del titular."
+    ],
+    "correcta": 1,
+    "explicacion": "En cada billete AVE/Alvia/Euromed/Intercity figura un código impreso y una contraseña de 5 dígitos que permiten obtener los billetes asociados de cercanías."
+  },
+  {
+    "id": 489,
+    "bloque": "Combinado Cercanías",
+    "pregunta": "El producto CombinadoCercanías incluye desplazamientos:",
+    "opciones": [
+      "Solo dentro de la misma estación.",
+      "Incluido el desplazamiento entre estaciones de la misma ciudad sin limitación de coronas.",
+      "Solo entre estaciones del mismo núcleo de Cercanías.",
+      "Solo desde Atocha o Sants."
+    ],
+    "correcta": 1,
+    "explicacion": "El uso del CombinadoCercanías incluye el posible desplazamiento entre estaciones de la misma ciudad, sin limitación de coronas."
+  },
+  {
+    "id": 490,
+    "bloque": "Combinado Cercanías",
+    "pregunta": "Para que la máquina autoventa de Cercanías emita el billete asociado, el cliente debe seleccionar:",
+    "opciones": [
+      "La tarifa General.",
+      "La tarifa 'CombinadoCercanías' e introducir/leer el código del billete principal.",
+      "La tarifa Joven.",
+      "La tarifa Múltiple."
+    ],
+    "correcta": 1,
+    "explicacion": "En la autoventa, el cliente selecciona destino y la tarifa 'CombinadoCercanías' y procede a leer el código del billete o introducir la contraseña."
+  },
+  {
+    "id": 491,
+    "bloque": "Fidelización +Renfe",
+    "pregunta": "¿Cuál es la edad mínima para solicitar la Tarjeta Más Renfe?",
+    "opciones": [
+      "12 años.",
+      "14 años.",
+      "16 años.",
+      "18 años."
+    ],
+    "correcta": 1,
+    "explicacion": "Pueden solicitar la Tarjeta Más Renfe las personas mayores de 14 años; los menores de edad deben acreditar consentimiento expreso de quien ostente la patria potestad."
+  },
+  {
+    "id": 492,
+    "bloque": "Fidelización +Renfe",
+    "pregunta": "¿Qué consumo en viajes bonificables eleva al titular al nivel Más Renfe Plata?",
+    "opciones": [
+      "Entre 500 y 1.000 € en 12 meses.",
+      "Entre 750 y 2.000 € en 12 meses.",
+      "Entre 1.000 y 3.000 € en 12 meses.",
+      "Más de 2.000 € en 12 meses."
+    ],
+    "correcta": 1,
+    "explicacion": "El titular con consumo entre 750 y 2.000 € en un periodo máximo de 12 meses consecutivos pasa a ser titular de la Tarjeta Más Renfe Plata."
+  },
+  {
+    "id": 493,
+    "bloque": "Fidelización +Renfe",
+    "pregunta": "¿A partir de qué consumo anual se obtiene la Tarjeta Más Renfe Oro?",
+    "opciones": [
+      "Más de 2.000 € y hasta 6.000 €.",
+      "Más de 3.000 €.",
+      "Más de 4.000 € y hasta 8.000 €.",
+      "Más de 6.000 €."
+    ],
+    "correcta": 0,
+    "explicacion": "Quien realice un consumo entre 2.000 € y 6.000 € en un periodo máximo de 12 meses consecutivos pasa al nivel Más Renfe Oro."
+  },
+  {
+    "id": 494,
+    "bloque": "Fidelización +Renfe",
+    "pregunta": "¿A partir de qué consumo anual se obtiene la Tarjeta Más Renfe Platino?",
+    "opciones": [
+      "Más de 4.000 €.",
+      "Más de 5.000 €.",
+      "Más de 6.000 €.",
+      "Más de 10.000 €."
+    ],
+    "correcta": 2,
+    "explicacion": "El consumo de más de 6.000 € en un periodo máximo de 12 meses consecutivos da derecho a la Tarjeta Más Renfe Platino."
+  },
+  {
+    "id": 495,
+    "bloque": "Fidelización +Renfe",
+    "pregunta": "Si un titular Más Renfe Plata supera los 2.000 € antes del año, ¿puede pasar inmediatamente a Oro?",
+    "opciones": [
+      "Sí, automáticamente.",
+      "Sí, abonando una cuota.",
+      "No, debe permanecer obligatoriamente un año en el nivel Plata.",
+      "Solo si lo solicita expresamente."
+    ],
+    "correcta": 2,
+    "explicacion": "El titular Más Renfe Plata debe permanecer obligatoriamente en ese nivel durante un año, aunque supere el consumo necesario para Oro antes de finalizarlo."
+  },
+  {
+    "id": 496,
+    "bloque": "Fidelización +Renfe",
+    "pregunta": "¿Cuál es el coste de la Tarjeta Más Renfe Clásica?",
+    "opciones": [
+      "10 €.",
+      "5 €.",
+      "Gratuita.",
+      "Depende del nivel."
+    ],
+    "correcta": 2,
+    "explicacion": "La Tarjeta Más Renfe es totalmente gratuita; sus derechos son personales e intransferibles."
+  },
+  {
+    "id": 497,
+    "bloque": "Fidelización +Renfe",
+    "pregunta": "Los Puntos Renfe generados por un billete AVE, ¿cuándo están disponibles para el titular?",
+    "opciones": [
+      "Inmediatamente.",
+      "24 horas después de la compra.",
+      "48 horas después de haber efectuado el viaje.",
+      "Una semana después."
+    ],
+    "correcta": 2,
+    "explicacion": "El titular puede disponer de los Puntos Renfe 48 horas después de haber efectuado el viaje."
+  },
+  {
+    "id": 498,
+    "bloque": "Fidelización +Renfe",
+    "pregunta": "¿Generan Puntos Renfe los complementos de los billetes AVE, AVLO, Alvia, Euromed e Intercity?",
+    "opciones": [
+      "Sí, siempre.",
+      "No, los complementos no generan Puntos Renfe.",
+      "Solo el complemento de mejora de clase.",
+      "Solo en AVLO."
+    ],
+    "correcta": 1,
+    "explicacion": "Los complementos para billetes AVE, AVLO, Alvia, Euromed e Intercity no generan Puntos Renfe."
+  },
+  {
+    "id": 499,
+    "bloque": "Fidelización +Renfe",
+    "pregunta": "¿Quién es propietario de la Tarjeta Más Renfe?",
+    "opciones": [
+      "El titular que la solicita.",
+      "Renfe; el titular es solo depositario.",
+      "El banco emisor.",
+      "Adif."
+    ],
+    "correcta": 1,
+    "explicacion": "La Tarjeta es propiedad de Renfe, siendo el Titular su depositario y responsable de su conservación y uso, debiendo devolverla cuando se le requiera."
+  },
+  {
+    "id": 500,
+    "bloque": "Fidelización +Renfe",
+    "pregunta": "¿Se puede acumular Puntos Renfe en la cuenta de un titular por los viajes que realizan otras personas?",
+    "opciones": [
+      "Sí, si son familia directa.",
+      "Sí, con autorización por escrito.",
+      "No, queda expresamente prohibido.",
+      "Solo en navidad."
+    ],
+    "correcta": 2,
+    "explicacion": "Se prohíbe expresamente que el titular de una Tarjeta acumule Puntos Renfe en su cuenta por viajes realizados por otros."
+  },
+  {
+    "id": 501,
+    "bloque": "Fidelización +Renfe",
+    "pregunta": "¿Los billetes adquiridos con Puntos Renfe generan, a su vez, nuevos Puntos?",
+    "opciones": [
+      "Sí, al 50%.",
+      "Sí, igual que un billete normal.",
+      "No, los billetes adquiridos con Puntos Renfe no dan derecho a obtención de Puntos.",
+      "Sí, pero al doble."
+    ],
+    "correcta": 2,
+    "explicacion": "Los billetes adquiridos con Puntos Renfe no dan derecho a la obtención de Puntos Renfe."
+  },
+  {
+    "id": 502,
+    "bloque": "Fidelización +Renfe",
+    "pregunta": "Si un titular Más Renfe Oro no mantiene el consumo necesario en un año:",
+    "opciones": [
+      "Conserva el nivel Oro de forma indefinida.",
+      "Pasa al nivel inferior que le corresponda según el consumo realizado.",
+      "Es expulsado del programa.",
+      "Recibe una sanción."
+    ],
+    "correcta": 1,
+    "explicacion": "Si el titular no realiza el consumo necesario para mantener su nivel, se le sitúa en el nivel inferior que corresponda y se aplica el criterio del nuevo nivel."
+  },
+  {
+    "id": 503,
+    "bloque": "Fidelización +Renfe",
+    "pregunta": "¿En qué formatos se entrega la Tarjeta Más Renfe?",
+    "opciones": [
+      "Solo en plástico físico.",
+      "PDF y PassBook (formatos digitales).",
+      "Una tarjeta con chip.",
+      "Solo por SMS."
+    ],
+    "correcta": 1,
+    "explicacion": "La Tarjeta Más Renfe se entrega en formato digital PDF/PassBook, disponible también en el área privada de www.renfe.com."
+  },
+  {
+    "id": 504,
+    "bloque": "Fidelización +Renfe",
+    "pregunta": "¿Qué deja de tener los beneficios del Programa de Fidelización tras la actualización de 12/02/2026?",
+    "opciones": [
+      "Los abonos AVE.",
+      "Los abonos de Media Distancia y Cercanías/Rodalies.",
+      "Los billetes de larga distancia.",
+      "Los abonos Avant."
+    ],
+    "correcta": 1,
+    "explicacion": "La actualización de la tarifa elimina los beneficios del Programa para los abonos de Media Distancia y Cercanías/Rodalies, e incorpora al programa los nuevos abonos Avant (Abono 10-30 y Pase Vía)."
+  },
+  {
+    "id": 505,
+    "bloque": "Fidelización +Renfe",
+    "pregunta": "¿Es la Tarjeta Más Renfe en sí misma un medio de pago?",
+    "opciones": [
+      "Sí, como tarjeta prepago.",
+      "Sí, mediante NFC.",
+      "No, no es un medio de pago.",
+      "Sí, en Cercanías."
+    ],
+    "correcta": 2,
+    "explicacion": "La Tarjeta Más Renfe no es por sí misma un medio de pago."
+  },
+  {
+    "id": 506,
+    "bloque": "Salas Club",
+    "pregunta": "¿En qué servicios es aplicable la normativa de Salas Club?",
+    "opciones": [
+      "Solo AVE.",
+      "AVE, Alvia, Euromed, Intercity, AVLO, Avant, Media Distancia Convencional y Trenes Turísticos de Lujo, según estaciones del anexo.",
+      "Solo Larga Distancia.",
+      "Solo trenes turísticos."
+    ],
+    "correcta": 1,
+    "explicacion": "El ámbito de aplicación cubre los servicios AVE, Alvia, Euromed, Intercity, AVLO, Avant, Media Distancia Convencional y Trenes Turísticos de Lujo, en las estaciones señaladas en el Anexo."
+  },
+  {
+    "id": 507,
+    "bloque": "Salas Club",
+    "pregunta": "¿Con cuánto tiempo de antelación a la salida del tren puede utilizarse la Sala Club?",
+    "opciones": [
+      "1 hora antes.",
+      "Desde 2 horas antes de la salida.",
+      "Desde 3 horas antes.",
+      "Desde el momento de adquirir el billete."
+    ],
+    "correcta": 1,
+    "explicacion": "La utilización de las Salas Club se limita al día del viaje y desde 2 horas antes de la salida del tren, respetando los tiempos de acceso."
+  },
+  {
+    "id": 508,
+    "bloque": "Salas Club",
+    "pregunta": "¿Pueden los clientes con billete de grupo del programa Más Renfe acceder a las Salas Club?",
+    "opciones": [
+      "Sí, sin restricciones.",
+      "No, no se permite el acceso a Salas Club con billete de grupo a los clientes de Más Renfe.",
+      "Sí, pagando un suplemento.",
+      "Solo grupos superiores a 10 personas."
+    ],
+    "correcta": 1,
+    "explicacion": "A partir de la entrada en vigor de la tarifa actual, no se permite el acceso a Salas Club con billete de grupo a los clientes del programa Más Renfe."
+  },
+  {
+    "id": 509,
+    "bloque": "Salas Club",
+    "pregunta": "¿Cuántos acompañantes pueden acceder a la Sala Club con un titular Más Renfe Oro o Platino?",
+    "opciones": [
+      "Ninguno.",
+      "Un acompañante con título de viaje válido para mismo tren y fecha.",
+      "Dos acompañantes.",
+      "Hasta cuatro acompañantes."
+    ],
+    "correcta": 1,
+    "explicacion": "Se permite el acceso de un acompañante a clientes con tarjeta Más Renfe Oro o Platino, siempre que ese acompañante tenga título de viaje válido para mismo tren y fecha."
+  },
+  {
+    "id": 510,
+    "bloque": "Salas Club",
+    "pregunta": "¿Pueden acceder menores de 18 años acompañando a un titular Oro o Platino?",
+    "opciones": [
+      "No, en ningún caso.",
+      "Sí, además del acompañante principal, mediante un botón 'añadir' del control de acceso.",
+      "Solo dos por adulto.",
+      "Solo si pagan billete."
+    ],
+    "correcta": 1,
+    "explicacion": "Se permite el acceso de menores de 18 años que viajen con un titular Más Renfe Oro o Platino en el mismo tren, mediante un botón 'añadir' diferenciado en el control de acceso."
+  },
+  {
+    "id": 511,
+    "bloque": "Salas Club",
+    "pregunta": "¿Se prestan servicios de consigna o custodia de equipajes en las Salas Club?",
+    "opciones": [
+      "Sí, gratuitamente.",
+      "Sí, pagando 2 €.",
+      "No, los equipajes quedan bajo custodia y responsabilidad del cliente.",
+      "Solo a clientes Platino."
+    ],
+    "correcta": 2,
+    "explicacion": "En las Salas Club no se presta servicio de consigna ni custodia; los equipajes y objetos personales quedan bajo la custodia y responsabilidad del cliente."
+  },
+  {
+    "id": 512,
+    "bloque": "Salas Club",
+    "pregunta": "¿Se admiten carros portaequipajes en el interior de las Salas Club?",
+    "opciones": [
+      "Sí.",
+      "Sí, plegándolos.",
+      "No, no se admiten.",
+      "Solo en estaciones grandes."
+    ],
+    "correcta": 2,
+    "explicacion": "Los carros portaequipajes no se admiten en el interior de las Salas Club."
+  },
+  {
+    "id": 513,
+    "bloque": "Salas Club",
+    "pregunta": "¿Pueden consumirse productos externos en la Sala Club?",
+    "opciones": [
+      "Sí, sin restricciones.",
+      "Sí, si se compran en estación.",
+      "No, sólo se permite el consumo de los productos ofrecidos en la propia Sala.",
+      "Solo bebidas no alcohólicas."
+    ],
+    "correcta": 2,
+    "explicacion": "En las Salas Club solo se permite el consumo de los productos ofrecidos en las mismas; revistas y productos de bufé son de uso exclusivo en el interior."
+  },
+  {
+    "id": 514,
+    "bloque": "Salas Club",
+    "pregunta": "¿Qué prestaciones puede ofrecer la Sala Club?",
+    "opciones": [
+      "Solo cafetería.",
+      "Recepción, Centro de Servicios al Cliente, TV, música ambiental, información, folletos turísticos y servicio bufé.",
+      "Solo zona de descanso.",
+      "Únicamente WiFi."
+    ],
+    "correcta": 1,
+    "explicacion": "Las Salas Club pueden ofrecer recepción, Centro de Servicios al Cliente, televisión, música ambiental, información de horarios, folletos y servicio bufé de cafetería, entre otras prestaciones."
+  },
+  {
+    "id": 515,
+    "bloque": "Salas Club",
+    "pregunta": "¿En qué casos se admiten acompañantes en la Sala Club?",
+    "opciones": [
+      "Siempre, con suplemento.",
+      "Menores que viajen como menores sin acompañante, PMR y un acompañante para titulares Oro/Platino.",
+      "Solo grupos de pago.",
+      "Nunca."
+    ],
+    "correcta": 1,
+    "explicacion": "Se admiten acompañantes en casos de menores sin acompañante, personas de movilidad reducida y un acompañante para clientes con Más Renfe Oro o Platino."
+  },
+  {
+    "id": 516,
+    "bloque": "Salas Club",
+    "pregunta": "¿Renfe puede suspender el acceso a una Sala Club por aforo completo?",
+    "opciones": [
+      "No, debe permitir siempre el acceso.",
+      "Sí, Renfe se reserva el derecho de suspensión por seguridad, obras, aforo, criterios empresariales o fuerza mayor, sin obligación de servicio alternativo.",
+      "Solo en obras.",
+      "Sí, con indemnización al cliente."
+    ],
+    "correcta": 1,
+    "explicacion": "Renfe se reserva el derecho de suspender el acceso por seguridad, obras, aforo completo, criterios empresariales u otras causas de fuerza mayor, sin indemnización ni servicio alternativo."
+  },
+  {
+    "id": 517,
+    "bloque": "Salas Club",
+    "pregunta": "¿Qué materiales se permiten consumir o llevar fuera de la Sala Club?",
+    "opciones": [
+      "Todo.",
+      "Revistas y bebidas.",
+      "Ninguno: las revistas, libros y productos del bufé son de uso exclusivo en el interior de la Sala Club.",
+      "Solo los snacks."
+    ],
+    "correcta": 2,
+    "explicacion": "Tanto las revistas y libros de lectura como los productos del bufé son para uso o consumo exclusivo en el interior de la Sala Club."
+  },
+  {
+    "id": 518,
+    "bloque": "Menores sin acompañante",
+    "pregunta": "¿Qué rango de edad permite el servicio de Viaje de Menores sin Acompañante?",
+    "opciones": [
+      "De 4 a 12 años.",
+      "De 6 a 13 años (ambos inclusive).",
+      "De 8 a 14 años.",
+      "De 5 a 11 años."
+    ],
+    "correcta": 1,
+    "explicacion": "El servicio permite que clientes de edad comprendida entre los 6 y los 13 años (ambos inclusive) realicen el viaje solos."
+  },
+  {
+    "id": 519,
+    "bloque": "Menores sin acompañante",
+    "pregunta": "¿En qué opciones de precio puede contratarse el servicio de Menores sin Acompañante?",
+    "opciones": [
+      "Solo Básico.",
+      "Elige.",
+      "ELIGE CONFORT o PRÉMIUM.",
+      "Cualquier opción."
+    ],
+    "correcta": 2,
+    "explicacion": "El servicio se presta previa compra de un billete de opción ELIGE CONFORT o PRÉMIUM."
+  },
+  {
+    "id": 520,
+    "bloque": "Menores sin acompañante",
+    "pregunta": "¿Con cuánta antelación finaliza el plazo para adquirir el billete con el servicio de Menores sin Acompañante?",
+    "opciones": [
+      "12 horas antes.",
+      "24 horas antes.",
+      "48 horas antes.",
+      "72 horas antes."
+    ],
+    "correcta": 2,
+    "explicacion": "El plazo para adquirir el billete finaliza 48 horas antes de la hora oficial de salida del tren."
+  },
+  {
+    "id": 521,
+    "bloque": "Menores sin acompañante",
+    "pregunta": "¿Cuántas plazas máximas por tren se admiten en el servicio de Menores sin Acompañante?",
+    "opciones": [
+      "2 plazas.",
+      "4 plazas.",
+      "6 plazas.",
+      "10 plazas."
+    ],
+    "correcta": 1,
+    "explicacion": "No se admiten más de 4 plazas por tren para el servicio de viaje de menores sin acompañante."
+  },
+  {
+    "id": 522,
+    "bloque": "Menores sin acompañante",
+    "pregunta": "¿Quién debe solicitar y adquirir el billete del menor sin acompañante?",
+    "opciones": [
+      "El propio menor.",
+      "Una persona adulta, mayor de 18 años, que ostente la patria potestad o tutela legal.",
+      "Cualquier mayor de edad.",
+      "Renfe automáticamente."
+    ],
+    "correcta": 1,
+    "explicacion": "El servicio debe ser solicitado y su billete adquirido por una persona adulta, mayor de 18 años, que ostente la patria potestad o tutela legal del menor."
+  },
+  {
+    "id": 523,
+    "bloque": "Menores sin acompañante",
+    "pregunta": "¿En qué canales se puede comprar el billete con servicio de Menores sin Acompañante?",
+    "opciones": [
+      "Solo web.",
+      "Taquillas de las estaciones, agencias de viajes presenciales y Venta Telefónica.",
+      "Únicamente en autoventa.",
+      "Cualquier canal."
+    ],
+    "correcta": 1,
+    "explicacion": "Los canales de venta son: taquillas, agencias de viajes presenciales y Venta Telefónica."
+  },
+  {
+    "id": 524,
+    "bloque": "Menores sin acompañante",
+    "pregunta": "¿A qué hora máxima debe llegar el tren a destino para admitirse el servicio?",
+    "opciones": [
+      "No posterior a las 20:00 h.",
+      "No posterior a las 21:00 h.",
+      "No posterior a las 22:00 h.",
+      "No posterior a las 23:00 h."
+    ],
+    "correcta": 2,
+    "explicacion": "El servicio se acepta en trenes cuya hora de llegada a destino del menor no sea posterior a las 22:00 horas."
+  },
+  {
+    "id": 525,
+    "bloque": "Menores sin acompañante",
+    "pregunta": "¿Es posible este servicio en Billete Integrado o con enlaces?",
+    "opciones": [
+      "Sí, siempre.",
+      "Sí, con un solo enlace.",
+      "No, no se admite para Billetes Integrados, combinados ni con enlace en otros trenes.",
+      "Sí, solo en AVE-AVE."
+    ],
+    "correcta": 2,
+    "explicacion": "No se admite para Billetes Integrados, combinados ni en otros trenes con enlace; el viaje debe realizarse en un mismo tren de origen a destino."
+  },
+  {
+    "id": 526,
+    "bloque": "Menores sin acompañante",
+    "pregunta": "¿Qué leyenda aparecerá en el billete del menor sin acompañante?",
+    "opciones": [
+      "No se imprime leyenda especial.",
+      "'Servicio especial Renfe'.",
+      "'Cumplimentar formulario 45 min. antes salida tren'.",
+      "'Solo válido para Cercanías'."
+    ],
+    "correcta": 2,
+    "explicacion": "En el billete figurará la leyenda 'Cumplimentar formulario 45 min. antes salida tren'."
+  },
+  {
+    "id": 527,
+    "bloque": "Menores sin acompañante",
+    "pregunta": "¿Qué códigos se usan en venta para el servicio de Menores sin Acompañante?",
+    "opciones": [
+      "N1211 / N2211.",
+      "N3211 (ELIGE CONFORT) y N4211 (PRÉMIUM).",
+      "N0211 / N0212.",
+      "MN1 / MN2."
+    ],
+    "correcta": 1,
+    "explicacion": "El sistema codifica N3211 para opción de precio ELIGE CONFORT y N4211 para PRÉMIUM."
+  },
+  {
+    "id": 528,
+    "bloque": "Menores sin acompañante",
+    "pregunta": "¿A quién NO se presta el servicio de Menores sin Acompañante?",
+    "opciones": [
+      "A menores con DNI.",
+      "A quienes necesiten asistencia para comunicarse, comer, beber o ir al aseo, o no comprendan las indicaciones del personal de a bordo.",
+      "A niños españoles.",
+      "A niños con familia numerosa."
+    ],
+    "correcta": 1,
+    "explicacion": "No se prestará a quienes necesiten asistencia especial para comunicarse, comer, beber o acudir al aseo, o no comprendan las indicaciones del personal de a bordo relativas a la seguridad."
+  },
+  {
+    "id": 529,
+    "bloque": "Menores sin acompañante",
+    "pregunta": "Si se efectúa un cambio de billete dentro de las últimas 48 horas antes de la salida:",
+    "opciones": [
+      "Se mantiene el servicio.",
+      "No es posible solicitar el servicio de Menores sin Acompañante para el nuevo viaje.",
+      "Se cobra un recargo.",
+      "Hay que volver a confirmar el menú."
+    ],
+    "correcta": 1,
+    "explicacion": "Si el cambio se realiza dentro de las 48 h previas, no es posible solicitar el servicio de menores sin acompañante para el nuevo viaje."
+  },
+  {
+    "id": 530,
+    "bloque": "Tarjeta +Renfe Joven",
+    "pregunta": "¿A qué edades pueden adquirir la Tarjeta Más Renfe Joven?",
+    "opciones": [
+      "De 12 a 25 años.",
+      "De 14 a 25 años.",
+      "De 16 a 26 años.",
+      "De 18 a 30 años."
+    ],
+    "correcta": 1,
+    "explicacion": "Pueden adquirirla quienes tengan entre 14 y 25 años en la fecha de compra o renovación, pudiendo disfrutar un año aunque cumplan 26 años durante la validez."
+  },
+  {
+    "id": 531,
+    "bloque": "Tarjeta +Renfe Joven",
+    "pregunta": "¿Cuál es el precio anual de la Tarjeta Más Renfe Joven?",
+    "opciones": [
+      "20 €.",
+      "30 €.",
+      "50 € (IVA incluido).",
+      "100 €."
+    ],
+    "correcta": 2,
+    "explicacion": "El precio anual de la Tarjeta Más Renfe Joven es de 50 € (IVA incluido)."
+  },
+  {
+    "id": 532,
+    "bloque": "Tarjeta +Renfe Joven",
+    "pregunta": "¿Qué descuento aplica la Tarjeta Más Renfe Joven en AVE, Alvia, Euromed e Intercity?",
+    "opciones": [
+      "15% sobre tarifa General.",
+      "25% sobre el precio dinámico.",
+      "30% sobre el precio dinámico para la opción elegida.",
+      "50% sobre tarifa General."
+    ],
+    "correcta": 2,
+    "explicacion": "Aplica un 30% de descuento sobre el precio dinámico vigente en el momento de la compra para la opción de precio elegida; no aplica sobre complementos."
+  },
+  {
+    "id": 533,
+    "bloque": "Tarjeta +Renfe Joven",
+    "pregunta": "¿Qué descuento aplica en Cercanías/Rodalies, Media Distancia Convencional (ancho ibérico) y Avant?",
+    "opciones": [
+      "15%.",
+      "20%.",
+      "25% sobre tarifa General o Base.",
+      "30%."
+    ],
+    "correcta": 2,
+    "explicacion": "En Cercanías/Rodalies, Media Distancia Convencional (ancho ibérico) y Avant aplica un 25% sobre la tarifa General o Base."
+  },
+  {
+    "id": 534,
+    "bloque": "Tarjeta +Renfe Joven",
+    "pregunta": "¿En qué servicios NO es aplicable la Tarjeta Más Renfe Joven?",
+    "opciones": [
+      "AVE Internacional.",
+      "Media Distancia Convencional (ancho métrico), Cercanías (ancho métrico), AVLO y trenes turísticos.",
+      "Avant.",
+      "Larga Distancia."
+    ],
+    "correcta": 1,
+    "explicacion": "No es aplicable en Media Distancia Convencional (ancho métrico), Cercanías (ancho métrico), AVLO y trenes turísticos."
+  },
+  {
+    "id": 535,
+    "bloque": "Tarjeta +Renfe Joven",
+    "pregunta": "¿Es acumulable el descuento Joven con otros descuentos?",
+    "opciones": [
+      "Sí, con cualquier otro.",
+      "No, salvo con el de Familia Numerosa y los que expresamente lo indiquen.",
+      "Sí, solo con descuentos comerciales.",
+      "No, en ningún caso."
+    ],
+    "correcta": 1,
+    "explicacion": "El descuento no es acumulable a otros, excepto el derivado de ser titular de Familia Numerosa y aquellos que específicamente lo indiquen."
+  },
+  {
+    "id": 536,
+    "bloque": "Tarjeta +Renfe Joven",
+    "pregunta": "¿Dónde se adquiere la Tarjeta Más Renfe Joven?",
+    "opciones": [
+      "En taquillas.",
+      "En www.renfe.com.",
+      "En agencias virtuales.",
+      "En la App Renfe únicamente."
+    ],
+    "correcta": 1,
+    "explicacion": "La Tarjeta Más Renfe Joven se adquiere en www.renfe.com mediante la operativa específica."
+  },
+  {
+    "id": 537,
+    "bloque": "Tarjeta +Renfe Joven",
+    "pregunta": "¿Durante cuánto tiempo desde su compra es posible anular sin gastos la Tarjeta sin viajes asociados?",
+    "opciones": [
+      "7 días.",
+      "10 días.",
+      "14 días.",
+      "30 días."
+    ],
+    "correcta": 2,
+    "explicacion": "Durante los 14 días siguientes a la compra, si no se han comprado billetes, la anulación puede realizarse a través de www.renfe.com sin gastos."
+  },
+  {
+    "id": 538,
+    "bloque": "Tarjeta +Renfe Joven",
+    "pregunta": "¿Cuáles son los gastos de cambio de billetes Avant/MD Convencional con Tarjeta Joven para el mismo día?",
+    "opciones": [
+      "10%.",
+      "15%.",
+      "Sin gastos.",
+      "20%."
+    ],
+    "correcta": 2,
+    "explicacion": "Para el mismo día, los cambios son sin gastos en Avant y Media Distancia Convencional (ancho ibérico)."
+  },
+  {
+    "id": 539,
+    "bloque": "Tarjeta +Renfe Joven",
+    "pregunta": "Si el cambio Avant/MD Convencional con Joven es para otro día, ¿cuáles son los gastos?",
+    "opciones": [
+      "10%.",
+      "20% del importe del billete cambiado.",
+      "30%.",
+      "5 €."
+    ],
+    "correcta": 1,
+    "explicacion": "Para otro día, los gastos de cambio son del 20% del importe del billete cambiado, con un mínimo de 1 € por billete en MD Convencional."
+  },
+  {
+    "id": 540,
+    "bloque": "Tarjeta +Renfe Joven",
+    "pregunta": "¿Cuál es la deducción por anulación de billetes Avant/MD Convencional con Tarjeta Joven?",
+    "opciones": [
+      "10%.",
+      "15%.",
+      "20%.",
+      "30% sobre el precio del billete a devolver."
+    ],
+    "correcta": 3,
+    "explicacion": "Las anulaciones de billetes Avant y MD Convencional con Tarjeta Joven tienen una deducción del 30% en concepto de gastos de anulación."
+  },
+  {
+    "id": 541,
+    "bloque": "Tarjeta +Renfe Joven",
+    "pregunta": "Si se anula una Tarjeta Joven y existen billetes asociados, ¿qué ocurre?",
+    "opciones": [
+      "La anulación es automática.",
+      "Al confirmar la anulación se muestra un mensaje con el proceso a realizar para la cancelación.",
+      "No se puede anular la Tarjeta.",
+      "Se elimina la Tarjeta sin más."
+    ],
+    "correcta": 1,
+    "explicacion": "Si hay billetes asociados (aunque estén anulados previamente), al confirmar la anulación de la Tarjeta saldrá un mensaje indicando el proceso a realizar."
+  },
+  {
+    "id": 542,
+    "bloque": "Tarjeta +Renfe Joven",
+    "pregunta": "Para emitir billetes con descuento Joven se necesita facilitar:",
+    "opciones": [
+      "El DNI.",
+      "El número de cliente que figura en la Tarjeta Más Renfe Joven.",
+      "Una contraseña web.",
+      "Solo el correo electrónico."
+    ],
+    "correcta": 1,
+    "explicacion": "Para adquirir el billete debe facilitarse el número de cliente que figura en la Tarjeta Más Renfe Joven."
+  },
+  {
+    "id": 543,
+    "bloque": "Tarjeta +Renfe Joven",
+    "pregunta": "¿Es válida la Tarjeta Más Renfe Joven en AVE Internacional España-Francia?",
+    "opciones": [
+      "No, no aplica.",
+      "Solo a Francia.",
+      "Sí, es aplicable en AVE Internacional España-Francia.",
+      "Solo en clase Estándar."
+    ],
+    "correcta": 2,
+    "explicacion": "La Tarjeta Más Renfe Joven es también aplicable en AVE Internacional España-Francia con un 30% de descuento sobre el precio dinámico."
+  },
+  {
+    "id": 544,
+    "bloque": "Tarjeta +Renfe Joven",
+    "pregunta": "¿Sobre qué se aplica el descuento del 30% de la Tarjeta Joven en AVE/Alvia/Euromed/Intercity?",
+    "opciones": [
+      "Sobre la tarifa General fija.",
+      "Sobre el precio dinámico vigente para la opción de precio elegida (no sobre complementos).",
+      "Sobre el precio mínimo histórico.",
+      "Sobre el primer precio publicado."
+    ],
+    "correcta": 1,
+    "explicacion": "Aplica sobre el precio dinámico vigente en el momento de la compra para la opción elegida; no es de aplicación sobre los complementos."
+  },
+  {
+    "id": 545,
+    "bloque": "Abono Único",
+    "pregunta": "¿Cuál es el precio del Abono único Normal en 2026?",
+    "opciones": [
+      "30 €.",
+      "50 €.",
+      "60 €.",
+      "90 €."
+    ],
+    "correcta": 2,
+    "explicacion": "Conforme a la T.E. nº 2 III.5, el precio del Abono único Normal es de 60 €."
+  },
+  {
+    "id": 546,
+    "bloque": "Abono Único",
+    "pregunta": "¿Cuál es el precio del Abono único Joven y Niño en 2026?",
+    "opciones": [
+      "10 €.",
+      "20 €.",
+      "30 €.",
+      "50 €."
+    ],
+    "correcta": 2,
+    "explicacion": "El precio del Abono único Joven y Niño es de 30 €."
+  },
+  {
+    "id": 547,
+    "bloque": "Abono Único",
+    "pregunta": "¿Cuál es el periodo de validez de un Abono Único una vez activado?",
+    "opciones": [
+      "7 días.",
+      "15 días.",
+      "30 días desde la fecha de inicio seleccionada.",
+      "60 días."
+    ],
+    "correcta": 2,
+    "explicacion": "El periodo de validez es de 30 días desde la fecha de inicio seleccionada por el viajero."
+  },
+  {
+    "id": 548,
+    "bloque": "Abono Único",
+    "pregunta": "¿Cuántos viajes diarios máximos pueden realizarse con el Abono Único en MD/Avant con reserva?",
+    "opciones": [
+      "Ilimitados.",
+      "2 viajes/día.",
+      "3 viajes/día.",
+      "Máximo 4 viajes por día."
+    ],
+    "correcta": 3,
+    "explicacion": "En los servicios de Media Distancia y AVANT que requieren reserva, se podrán realizar un máximo de 4 viajes por día."
+  },
+  {
+    "id": 549,
+    "bloque": "Abono Único",
+    "pregunta": "¿Cuál es la fecha límite de validez de un Abono Único iniciado en 2026?",
+    "opciones": [
+      "31 de marzo de 2026.",
+      "30 de junio de 2026.",
+      "30 de noviembre de 2026.",
+      "No posterior al 31 de diciembre de 2026."
+    ],
+    "correcta": 3,
+    "explicacion": "El viajero elige la fecha de inicio dentro de los 30 días siguientes a la compra; la fecha de validez no podrá ser posterior al 31 de diciembre de 2026."
+  },
+  {
+    "id": 550,
+    "bloque": "Abono Único",
+    "pregunta": "¿Con cuánta antelación se da de alta el usuario en la web del MITMOS para el Abono Joven/Niño?",
+    "opciones": [
+      "12 h antes.",
+      "Al menos 24 horas antes de la emisión.",
+      "48 h antes.",
+      "Una semana antes."
+    ],
+    "correcta": 1,
+    "explicacion": "Para el Abono Joven y Niño deberá darse de alta a través de la web del Ministerio con al menos 24 horas de antelación a la emisión del abono."
+  },
+  {
+    "id": 551,
+    "bloque": "Abono Único",
+    "pregunta": "¿En qué servicios es válido el Abono Único?",
+    "opciones": [
+      "Solo AVE.",
+      "Todos los servicios de Media Distancia (ancho ibérico y métrico), Regionales de Cataluña, ciertos Avant autorizados y todos los Núcleos de Cercanías.",
+      "Solo Avant.",
+      "Solo Cercanías."
+    ],
+    "correcta": 1,
+    "explicacion": "El Abono Único es válido en Media Distancia (ambos anchos), Regionales de Cataluña, los servicios Avant autorizados y todos los Núcleos de Cercanías."
+  },
+  {
+    "id": 552,
+    "bloque": "Abono Único",
+    "pregunta": "¿Es transferible el Abono Único?",
+    "opciones": [
+      "Sí, entre familiares.",
+      "Sí, en navidad.",
+      "No, es unipersonal, nominativo e intransferible.",
+      "Sí, pagando 5 €."
+    ],
+    "correcta": 2,
+    "explicacion": "El Abono Único es un abono de uso unipersonal, nominativo e intransferible."
+  },
+  {
+    "id": 553,
+    "bloque": "Abono Único",
+    "pregunta": "¿Cuál es el periodo de venta anticipada del Abono Único?",
+    "opciones": [
+      "7 días.",
+      "15 días.",
+      "30 días.",
+      "60 días."
+    ],
+    "correcta": 2,
+    "explicacion": "El periodo de venta anticipada del Abono Único es de 30 días."
+  },
+  {
+    "id": 554,
+    "bloque": "Abono Único",
+    "pregunta": "¿Cuántos Abonos Únicos puede tener una misma persona activos a la vez?",
+    "opciones": [
+      "Hasta 2.",
+      "Solo uno por persona y periodo de validez.",
+      "Hasta 3.",
+      "Sin límite."
+    ],
+    "correcta": 1,
+    "explicacion": "Para cada periodo de validez solo se podrá disponer de un Abono Único activo asociado a la misma persona."
+  },
+  {
+    "id": 555,
+    "bloque": "Abono Único",
+    "pregunta": "¿Qué soporte se entrega para los abonos emitidos en canales de Cercanías?",
+    "opciones": [
+      "Solo papel.",
+      "Únicamente PDF.",
+      "Formato TSC (tarjeta sin contacto).",
+      "App Renfe exclusivamente."
+    ],
+    "correcta": 2,
+    "explicacion": "Los abonos emitidos por canales de Cercanías se presentan en formato TSC. Si el viajero no dispone de TSC se le emite una nueva con un coste de 1 €."
+  },
+  {
+    "id": 556,
+    "bloque": "Abono Único",
+    "pregunta": "¿Qué descuento es compatible con el precio del Abono Único?",
+    "opciones": [
+      "Tarjeta Dorada.",
+      "Familia Numerosa, debiendo estar identificado el código y el título de transporte.",
+      "Tarjeta Joven.",
+      "Ninguno."
+    ],
+    "correcta": 1,
+    "explicacion": "Sobre el precio del Abono Único únicamente se podrá aplicar el descuento de familia numerosa, debiendo estar identificados como tales el código y el título de transporte."
+  },
+  {
+    "id": 557,
+    "bloque": "Abono Único",
+    "pregunta": "¿Cuánto cuesta una TSC nueva si el viajero no dispone de ella al emitir el Abono Único?",
+    "opciones": [
+      "Gratuita.",
+      "0,50 €.",
+      "1 €.",
+      "2 €."
+    ],
+    "correcta": 2,
+    "explicacion": "Si el viajero no dispone de TSC, se le emite una nueva que tiene un coste de 1 €."
+  },
+  {
+    "id": 558,
+    "bloque": "Abono Único",
+    "pregunta": "¿Para qué nacidos puede adquirirse el Abono único Joven y Niño?",
+    "opciones": [
+      "Entre el 01/01/1990 y el 31/12/2010.",
+      "Entre el 01/01/2000 y el 31/12/2026, españoles o extranjeros con residencia legal.",
+      "Entre el 01/01/2008 y el 31/12/2026.",
+      "Solo nacionales españoles."
+    ],
+    "correcta": 1,
+    "explicacion": "Únicamente podrá adquirirse para los nacidos entre el 01/01/2000 y el 31/12/2026, con nacionalidad española o extranjera con residencia legal en España."
+  },
+  {
+    "id": 559,
+    "bloque": "Abono Único",
+    "pregunta": "El Abono Único se identifica con:",
+    "opciones": [
+      "Solo un código QR.",
+      "Un localizador y un código de seguridad PIN asignados en venta.",
+      "Solo un número de pedido.",
+      "Únicamente el DNI."
+    ],
+    "correcta": 1,
+    "explicacion": "El Abono Único se identifica con un localizador y un código de seguridad (PIN) asignados en el proceso de venta."
+  },
+  {
+    "id": 560,
+    "bloque": "Condiciones Posventa",
+    "pregunta": "¿Qué retraso a la llegada a destino genera devolución del 50% en el criterio general?",
+    "opciones": [
+      "Igual o superior a 30 minutos.",
+      "Igual o superior a 45 minutos.",
+      "Igual o superior a 60 minutos.",
+      "Igual o superior a 90 minutos."
+    ],
+    "correcta": 2,
+    "explicacion": "Criterio general: retraso igual o superior a 60 minutos a la llegada implica devolución del 50%."
+  },
+  {
+    "id": 561,
+    "bloque": "Condiciones Posventa",
+    "pregunta": "¿Qué retraso a la llegada genera devolución del 100% en criterio general?",
+    "opciones": [
+      "Superior a 60 minutos.",
+      "Superior a 75 minutos.",
+      "Superior a 90 minutos.",
+      "Superior a 120 minutos."
+    ],
+    "correcta": 2,
+    "explicacion": "Retraso superior a 90 minutos a la llegada implica devolución del 100% según criterio general."
+  },
+  {
+    "id": 562,
+    "bloque": "Condiciones Posventa",
+    "pregunta": "¿A partir de qué retraso en origen puede rescindir el viajero el contrato de transporte recibiendo el importe íntegro?",
+    "opciones": [
+      "30 minutos.",
+      "45 minutos.",
+      "Igual o superior a 60 minutos.",
+      "90 minutos."
+    ],
+    "correcta": 2,
+    "explicacion": "Cuando el tren sale de origen con un retraso igual o superior a 60 minutos, el viajero puede optar por rescindir el contrato y recibir el importe íntegro."
+  },
+  {
+    "id": 563,
+    "bloque": "Condiciones Posventa",
+    "pregunta": "Durante el viaje, si se prevé un retraso superior a 60 minutos en la llegada al destino, ¿qué derechos tiene el viajero?",
+    "opciones": [
+      "Ninguno.",
+      "Reintegro de la parte no efectuada y, si el viaje pierde su razón de ser, también de la parte efectuada con regreso al origen.",
+      "Solo devolución del 25%.",
+      "Cambio gratuito a un servicio premium."
+    ],
+    "correcta": 1,
+    "explicacion": "Tiene derecho al reintegro del importe correspondiente a la parte no efectuada y, si el viaje pierde su razón de ser, también de la parte efectuada con servicio de regreso al punto de partida."
+  },
+  {
+    "id": 564,
+    "bloque": "Condiciones Posventa",
+    "pregunta": "¿Qué Reglamento europeo regula los derechos de los viajeros ferroviarios?",
+    "opciones": [
+      "Reglamento 1371/2007.",
+      "Reglamento (UE) 2021/782.",
+      "Reglamento 261/2004.",
+      "Directiva 2012/34/UE."
+    ],
+    "correcta": 1,
+    "explicacion": "El Reglamento (UE) 2021/782 del Parlamento Europeo y del Consejo, de 29 de abril de 2021, regula los derechos y obligaciones de los viajeros de ferrocarril."
+  },
+  {
+    "id": 565,
+    "bloque": "Condiciones Posventa",
+    "pregunta": "¿Cuándo NO está obligada Renfe a indemnizar al viajero, según el art. 19.10 del Reglamento?",
+    "opciones": [
+      "Cuando hay un fallo técnico interno.",
+      "Por circunstancias extraordinarias ajenas a la explotación, culpa del viajero o comportamiento de terceros.",
+      "Cuando llega tarde por exceso de viajeros.",
+      "Cuando hay obras programadas."
+    ],
+    "correcta": 1,
+    "explicacion": "No procede indemnización por circunstancias extraordinarias ajenas a la explotación, culpa del viajero o comportamiento de terceros, conforme al art. 19.10 del Reglamento 2021/782."
+  },
+  {
+    "id": 566,
+    "bloque": "Condiciones Posventa",
+    "pregunta": "¿Qué porcentaje de indemnización se aplica al servicio Avant cuando llega con más de 30 minutos de retraso?",
+    "opciones": [
+      "25%.",
+      "50%.",
+      "75%.",
+      "100%."
+    ],
+    "correcta": 3,
+    "explicacion": "En servicios Avant: retraso superior a 30 minutos a la llegada genera 100% de indemnización según el compromiso voluntario."
+  },
+  {
+    "id": 567,
+    "bloque": "Condiciones Posventa",
+    "pregunta": "En servicios comerciales, ¿se aplica el Compromiso Voluntario de Puntualidad en casos de fuerza mayor?",
+    "opciones": [
+      "Sí, siempre.",
+      "No, en fuerza mayor no se aplica el Compromiso ni indemnizaciones facultativas.",
+      "Sí, con el 50%.",
+      "Solo si lo decide el cliente."
+    ],
+    "correcta": 1,
+    "explicacion": "Por motivo de causa de fuerza mayor no se aplica el Compromiso Voluntario de Puntualidad ni otras indemnizaciones facultativas."
+  },
+  {
+    "id": 568,
+    "bloque": "Condiciones Posventa",
+    "pregunta": "¿En qué casos puede suspenderse temporalmente el compromiso voluntario de puntualidad en Servicio Público?",
+    "opciones": [
+      "Solo en huelgas.",
+      "Averías graves de infraestructura (señales, catenaria, enclavamientos) y obras programadas inferiores a 60 días.",
+      "Por exceso de viajeros.",
+      "Cuando hay buen tiempo."
+    ],
+    "correcta": 1,
+    "explicacion": "Se puede suspender por averías graves en instalaciones de infraestructura (señales, enclavamientos, catenaria, etc.) y obras programadas con periodo inferior a 60 días."
+  },
+  {
+    "id": 569,
+    "bloque": "Condiciones Posventa",
+    "pregunta": "¿En qué casos se mantiene el Compromiso Voluntario de Puntualidad aunque haya circunstancias especiales?",
+    "opciones": [
+      "Nunca, siempre se suspende.",
+      "En trenes incluidos en servicios mínimos en huelga y en servicios comerciales que exploren tramos de Alta Velocidad.",
+      "Solo si hay obras menores de 30 días.",
+      "Cuando lo solicita el viajero."
+    ],
+    "correcta": 1,
+    "explicacion": "Se mantiene el Compromiso en trenes incluidos en servicios mínimos en periodos de huelga y en servicios comerciales que realicen funciones de exploración en tramos de alta velocidad."
+  },
+  {
+    "id": 570,
+    "bloque": "Condiciones Posventa",
+    "pregunta": "Si el viajero es informado con antelación suficiente de la cancelación, ¿tiene derecho a indemnización por retraso?",
+    "opciones": [
+      "Sí, en todos los casos.",
+      "No, salvo casos no informados con antelación o no debidos a fuerza mayor.",
+      "Solo el 50%.",
+      "Solo si reclama por escrito."
+    ],
+    "correcta": 1,
+    "explicacion": "No tiene derecho a indemnización por retraso si el viajero es informado de la cancelación con antelación suficiente y de forma adecuada o en supuestos de fuerza mayor."
+  },
+  {
+    "id": 571,
+    "bloque": "Condiciones Posventa",
+    "pregunta": "¿Qué se entiende por 'rescisión del contrato de transporte' en posventa?",
+    "opciones": [
+      "Cambio de fecha gratuito.",
+      "Devolución íntegra del importe del billete (o ida y vuelta) por causas imputables a Renfe.",
+      "Anulación con penalización.",
+      "Mejora gratuita de clase."
+    ],
+    "correcta": 1,
+    "explicacion": "La rescisión del contrato de transporte implica percibir el importe íntegro del billete (o de ida y vuelta) cuando concurren las causas previstas en posventa."
+  },
+  {
+    "id": 572,
+    "bloque": "Tarjeta Dorada",
+    "pregunta": "¿Quiénes pueden adquirir la Tarjeta Dorada?",
+    "opciones": [
+      "Solo personas con discapacidad.",
+      "Mayores de 60 años, pensionistas con incapacidad y personas con discapacidades importantes.",
+      "Mayores de 65 años.",
+      "Mayores de 70 años."
+    ],
+    "correcta": 1,
+    "explicacion": "Pueden adquirir la Tarjeta Dorada los mayores de 60 años, pensionistas y personas con discapacidades importantes, según el detalle del cuadro de beneficiarios."
+  },
+  {
+    "id": 573,
+    "bloque": "Tarjeta Dorada",
+    "pregunta": "¿Cuál es el precio de la Tarjeta Dorada por un año?",
+    "opciones": [
+      "3 €.",
+      "6 €.",
+      "10 €.",
+      "15 €."
+    ],
+    "correcta": 1,
+    "explicacion": "El precio por compra o renovación es de 6 € por 1 año, 12 € por 2 años y 15 € por 3 años."
+  },
+  {
+    "id": 574,
+    "bloque": "Tarjeta Dorada",
+    "pregunta": "¿Qué descuento aplica la Tarjeta Dorada de lunes a viernes en AVE/Larga Distancia?",
+    "opciones": [
+      "20%.",
+      "25%.",
+      "30%.",
+      "40%."
+    ],
+    "correcta": 1,
+    "explicacion": "De lunes a viernes, el descuento en AVE, Larga Distancia y Avant es del 25%; sábados y domingos sube al 40%."
+  },
+  {
+    "id": 575,
+    "bloque": "Tarjeta Dorada",
+    "pregunta": "¿Qué descuento aplica la Tarjeta Dorada los sábados y domingos en AVE/LD?",
+    "opciones": [
+      "25%.",
+      "30%.",
+      "40%.",
+      "50%."
+    ],
+    "correcta": 2,
+    "explicacion": "Sábados y domingos, el descuento en AVE, Larga Distancia y Avant es del 40%."
+  },
+  {
+    "id": 576,
+    "bloque": "Tarjeta Dorada",
+    "pregunta": "¿Qué descuento aplica la Tarjeta Dorada en Media Distancia y Cercanías de ancho métrico?",
+    "opciones": [
+      "25%.",
+      "30%.",
+      "40%.",
+      "50%."
+    ],
+    "correcta": 3,
+    "explicacion": "En Media Distancia y Cercanías de ancho métrico el descuento es del 50% todos los días."
+  },
+  {
+    "id": 577,
+    "bloque": "Tarjeta Dorada",
+    "pregunta": "¿Cuál es el ahorro porcentual al adquirir la Tarjeta Dorada para 3 años frente al precio anual?",
+    "opciones": [
+      "8%.",
+      "12%.",
+      "16%.",
+      "25%."
+    ],
+    "correcta": 2,
+    "explicacion": "La opción de 3 años a 15 € supone un ahorro del 16% frente al precio anual de 6 €."
+  },
+  {
+    "id": 578,
+    "bloque": "Tarjeta Dorada",
+    "pregunta": "¿Qué precio fijo paga el titular de Tarjeta Dorada 'con acompañante' al ocupar plaza H en trenes de Servicios Comerciales?",
+    "opciones": [
+      "3 €.",
+      "5 €.",
+      "7 €.",
+      "10 €."
+    ],
+    "correcta": 2,
+    "explicacion": "Cuando el titular con derecho a acompañante ocupa plaza H, abonará un precio fijo de 7 € en Servicios Comerciales y un máximo de 7 € en Servicio Público."
+  },
+  {
+    "id": 579,
+    "bloque": "Tarjeta Dorada",
+    "pregunta": "¿Quiénes pueden adquirir la Tarjeta Dorada de modalidad 'con acompañante'?",
+    "opciones": [
+      "Mayores de 65 años.",
+      "Pensionistas.",
+      "Personas con una discapacidad igual o superior al 65%.",
+      "Familia Numerosa Especial."
+    ],
+    "correcta": 2,
+    "explicacion": "Pueden adquirir la modalidad 'con acompañante' las personas con una discapacidad igual o superior al 65%, que pueden ser acompañadas por otra persona."
+  },
+  {
+    "id": 580,
+    "bloque": "Tarjeta Dorada",
+    "pregunta": "¿Cuál es la deducción por anulación de billetes Avant/MD Convencional con Tarjeta Dorada?",
+    "opciones": [
+      "10%.",
+      "15% sobre el precio del billete.",
+      "25%.",
+      "30%."
+    ],
+    "correcta": 1,
+    "explicacion": "Las anulaciones de billetes Avant/MD Convencional con Tarjeta Dorada tienen una deducción del 15% sobre el precio del billete."
+  },
+  {
+    "id": 581,
+    "bloque": "Tarjeta Dorada",
+    "pregunta": "¿Cuántas operaciones de cambio máximas se permiten sobre un billete adquirido con Tarjeta Dorada en un acto de compra?",
+    "opciones": [
+      "1.",
+      "2.",
+      "Máximo tres operaciones de cambio.",
+      "Sin límite."
+    ],
+    "correcta": 2,
+    "explicacion": "Sobre un billete adquirido en un acto de compra solo se pueden efectuar un máximo de tres operaciones de cambio."
+  },
+  {
+    "id": 582,
+    "bloque": "Tarjeta Dorada",
+    "pregunta": "Para Avant y MD Convencional con Tarjeta Dorada, ¿qué coste tiene el primer cambio?",
+    "opciones": [
+      "10%.",
+      "20%.",
+      "Sin coste, independientemente de si es mismo o distinto día.",
+      "5 € fijos."
+    ],
+    "correcta": 2,
+    "explicacion": "Se admite el primer cambio del billete sin coste independientemente de si es para el mismo o distinto día; en cambios siguientes se abona el 10%."
+  },
+  {
+    "id": 583,
+    "bloque": "Tarjeta Dorada",
+    "pregunta": "¿Se puede acumular el descuento de Tarjeta Dorada con otros descuentos?",
+    "opciones": [
+      "Sí, con todos.",
+      "No, salvo Familia Numerosa y los expresamente autorizados.",
+      "Sí, solo en horarios valle.",
+      "Sí, con Tarjeta Joven."
+    ],
+    "correcta": 1,
+    "explicacion": "El descuento no es acumulable con otros, excepto el derivado de ser titular de Familia Numerosa y los que expresamente lo permitan."
+  },
+  {
+    "id": 584,
+    "bloque": "Tarjeta Dorada",
+    "pregunta": "¿Dónde se puede anular la Tarjeta Dorada sin gastos si no se ha utilizado?",
+    "opciones": [
+      "Solo en taquillas el mismo día de compra.",
+      "En www.renfe.com hasta 15 días después de su renovación si no se ha utilizado, o en taquillas/agencias el mismo día de compra.",
+      "En cualquier momento sin restricciones.",
+      "Solo por correo postal."
+    ],
+    "correcta": 1,
+    "explicacion": "En www.renfe.com puede anularse sin gastos hasta 15 días después de la renovación si no se ha utilizado; en taquillas o agencias presenciales, el mismo día de la compra o renovación."
+  },
+  {
+    "id": 585,
+    "bloque": "Tarjeta Dorada",
+    "pregunta": "¿Puede cargarse la Tarjeta Dorada en una Renfe & Tú?",
+    "opciones": [
+      "No, son incompatibles.",
+      "Sí, en las Tarjetas 'Renfe & Tú' y '+Renfe & Tú' personalizadas.",
+      "Solo en formato físico.",
+      "Solo en App Renfe."
+    ],
+    "correcta": 1,
+    "explicacion": "La Tarjeta Dorada puede cargarse en las Tarjetas sin contacto 'Renfe & Tú' y '+Renfe & Tú' personalizadas conforme a la T.E. nº 5 II.2."
+  },
+  {
+    "id": 586,
+    "bloque": "Tarjeta Dorada",
+    "pregunta": "¿En qué servicios es aplicable la Tarjeta Dorada?",
+    "opciones": [
+      "Solo AVE.",
+      "En todos los recorridos nacionales de AVE, LD, Avant, MD Convencional, Cercanías (ambos anchos) y AVE Internacional España-Francia.",
+      "Solo Cercanías.",
+      "Solo trenes turísticos."
+    ],
+    "correcta": 1,
+    "explicacion": "Es aplicable en todos los recorridos nacionales de AVE, Larga Distancia, Avant, Media Distancia Convencional y Cercanías (ambos anchos), y en AVE Internacional España-Francia."
+  },
+  {
+    "id": 587,
+    "bloque": "Pase Vía",
+    "pregunta": "¿En qué servicios es válido el Abono Pase Vía?",
+    "opciones": [
+      "Solo AVE.",
+      "Servicios Avant, en trayectos, trenes y servicios autorizados, incluidos sinergiados y comerciales declarados AVANT RECURRENTES.",
+      "Solo Cercanías.",
+      "Solo Larga Distancia."
+    ],
+    "correcta": 1,
+    "explicacion": "El Pase Vía es válido en todos los servicios Avant en los trayectos, trenes y servicios autorizados, incluidos los sinergiados o compartidos y los Servicios Comerciales declarados AVANT RECURRENTES."
+  },
+  {
+    "id": 588,
+    "bloque": "Pase Vía",
+    "pregunta": "¿Cuál es el descuento inicial del Pase Vía sobre la tarifa Avant?",
+    "opciones": [
+      "20%.",
+      "30%.",
+      "45%.",
+      "50%."
+    ],
+    "correcta": 2,
+    "explicacion": "El Pase Vía aplica un descuento inicial del 45% sobre la tarifa Avant, incrementándose con los viajes realizados."
+  },
+  {
+    "id": 589,
+    "bloque": "Pase Vía",
+    "pregunta": "¿Cuál es la recurrencia mínima exigida al Pase Vía?",
+    "opciones": [
+      "10 viajes al mes.",
+      "20 viajes al trimestre o 10 viajes en 45 días.",
+      "30 viajes al trimestre.",
+      "15 viajes en 30 días."
+    ],
+    "correcta": 1,
+    "explicacion": "La recurrencia mínima exigida es de 20 viajes en el trimestre o 10 viajes en 45 días."
+  },
+  {
+    "id": 590,
+    "bloque": "Pase Vía",
+    "pregunta": "¿Con cuánta antelación puede anularse una reserva del Pase Vía sin coste?",
+    "opciones": [
+      "15 minutos antes.",
+      "30 minutos antes.",
+      "60 minutos antes.",
+      "90 minutos antes."
+    ],
+    "correcta": 2,
+    "explicacion": "La anulación de la reserva sin coste requiere una antelación mínima de 60 minutos."
+  },
+  {
+    "id": 591,
+    "bloque": "Pase Vía",
+    "pregunta": "¿Cuántas reservas activas máximas puede tener un usuario del Pase Vía al día?",
+    "opciones": [
+      "1.",
+      "2.",
+      "Cuatro reservas (ida y/o vuelta).",
+      "Sin límite."
+    ],
+    "correcta": 2,
+    "explicacion": "Solo se pueden tener cuatro reservas activas al día (ida y/o vuelta)."
+  },
+  {
+    "id": 592,
+    "bloque": "Pase Vía",
+    "pregunta": "¿Cuál es la validez temporal del Pase Vía?",
+    "opciones": [
+      "Mensual.",
+      "Por trimestres naturales (enero-marzo, abril-junio, julio-sept, oct-dic).",
+      "Anual.",
+      "Bimestral."
+    ],
+    "correcta": 1,
+    "explicacion": "La validez es por trimestres naturales (enero-marzo, abril-junio, julio-septiembre, octubre-diciembre)."
+  },
+  {
+    "id": 593,
+    "bloque": "Pase Vía",
+    "pregunta": "Si transcurren tres días desde el primer impago sin regularizar, ¿qué ocurre con el Pase Vía?",
+    "opciones": [
+      "Nada, se sigue cobrando.",
+      "Se cancelan todas las reservas y se pierde el derecho a nuevas suscripciones hasta saldar la deuda.",
+      "Se penaliza con 50 €.",
+      "Renfe inicia acciones legales."
+    ],
+    "correcta": 1,
+    "explicacion": "Si transcurren tres días desde el primer impago sin regularizar, se cancelan todas las reservas vigentes y el viajero pierde el derecho a nuevas suscripciones y a adquirir otros abonos AVANT hasta saldar la deuda."
+  },
+  {
+    "id": 594,
+    "bloque": "Pase Vía",
+    "pregunta": "¿Es posible el cambio de fecha/hora de una reserva del Pase Vía?",
+    "opciones": [
+      "Sí, una vez por reserva.",
+      "No, no se admite el cambio.",
+      "Sí, pagando 1 €.",
+      "Sí, hasta 30 minutos antes."
+    ],
+    "correcta": 1,
+    "explicacion": "No se admite el cambio de fecha ni hora de la reserva del viaje del Pase Vía."
+  },
+  {
+    "id": 595,
+    "bloque": "Pase Vía",
+    "pregunta": "Si el viajero no realiza los 20 viajes mínimos del trimestre, ¿qué se le cobra?",
+    "opciones": [
+      "Nada.",
+      "La diferencia entre 20 y los viajes realizados, al precio del origen-destino más utilizado.",
+      "Una multa fija de 100 €.",
+      "Se le bloquea la cuenta."
+    ],
+    "correcta": 1,
+    "explicacion": "Se le pasa el cargo por la diferencia entre 20 y los viajes realizados; el importe corresponde al origen-destino más utilizado de los efectuados."
+  },
+  {
+    "id": 596,
+    "bloque": "Pase Vía",
+    "pregunta": "¿Qué ocurre si un viajero del Pase Vía no muestra documento que justifique el descuento?",
+    "opciones": [
+      "Nada.",
+      "Se le considera viajero desprovisto de billete válido y se bloquea la suscripción durante 60 días.",
+      "Se le sanciona con 50 €.",
+      "Se le cobra el precio íntegro."
+    ],
+    "correcta": 1,
+    "explicacion": "Si no presenta el documento justificativo del descuento se le considera desprovisto de billete válido, se bloquea la suscripción y no podrá adquirir nueva suscripción durante 60 días."
+  },
+  {
+    "id": 597,
+    "bloque": "Pase Vía",
+    "pregunta": "¿Se puede prolongar el recorrido con un Pase Vía?",
+    "opciones": [
+      "Sí, abonando la diferencia.",
+      "Sí, en algunos casos.",
+      "No, no se admite la prolongación de recorrido.",
+      "Sí, en MD Convencional."
+    ],
+    "correcta": 2,
+    "explicacion": "No se admite la prolongación del recorrido con el Pase Vía."
+  },
+  {
+    "id": 598,
+    "bloque": "Pase Vía",
+    "pregunta": "¿Puede acumular Puntos Renfe la compra del Pase Vía?",
+    "opciones": [
+      "No, nunca.",
+      "La compra del Abono genera Puntos Renfe pero no puede ser adquirido con ellos; los Puntos se obtienen al realizar cada viaje.",
+      "Solo en oferta.",
+      "Solo el primer trimestre."
+    ],
+    "correcta": 1,
+    "explicacion": "La compra del Pase Vía genera Puntos Renfe pero no puede ser adquirido con ellos; los Puntos se obtienen al realizar cada viaje."
+  },
+  {
+    "id": 599,
+    "bloque": "Cambios y Anulaciones",
+    "pregunta": "¿Cuál es el gasto general de anulación en servicios Avant, MD Convencional, Cercanías y Rodalies?",
+    "opciones": [
+      "10%.",
+      "15% del precio del billete.",
+      "20%.",
+      "30%."
+    ],
+    "correcta": 1,
+    "explicacion": "Como condición general, en la anulación de billetes Avant, MD Convencional, Cercanías y Rodalies se deduce el 15% del precio del billete."
+  },
+  {
+    "id": 600,
+    "bloque": "Cambios y Anulaciones",
+    "pregunta": "¿Cuál es el gasto de anulación de la opción de precio BÁSICO en AVE, Alvia, Euromed e Intercity?",
+    "opciones": [
+      "0%.",
+      "30%.",
+      "50%.",
+      "100% (no reembolsable)."
+    ],
+    "correcta": 3,
+    "explicacion": "La opción de precio BÁSICO tiene una anulación del 100% (no reembolsable) salvo que se haya adquirido el complemento de mejora."
+  },
+  {
+    "id": 601,
+    "bloque": "Cambios y Anulaciones",
+    "pregunta": "¿Cuál es el gasto de anulación de la opción ELIGE en AVE/Alvia/Euromed/Intercity?",
+    "opciones": [
+      "10%.",
+      "30%.",
+      "50%.",
+      "100%."
+    ],
+    "correcta": 1,
+    "explicacion": "La opción de precio ELIGE tiene un 30% de gastos de anulación."
+  },
+  {
+    "id": 602,
+    "bloque": "Cambios y Anulaciones",
+    "pregunta": "¿Cuál es el gasto de anulación de la opción PRÉMIUM si se anula hasta 7 días antes?",
+    "opciones": [
+      "0%.",
+      "5%.",
+      "10%.",
+      "15%."
+    ],
+    "correcta": 0,
+    "explicacion": "PRÉMIUM permite anulación sin coste hasta 7 días antes; pasado ese plazo, el gasto es del 5%."
+  },
+  {
+    "id": 603,
+    "bloque": "Cambios y Anulaciones",
+    "pregunta": "¿Cuál es el coste del complemento 'Reembolso' adquirido sobre ELIGE/ELIGE CONFORT?",
+    "opciones": [
+      "3 €.",
+      "5 €.",
+      "8 €.",
+      "10 €."
+    ],
+    "correcta": 1,
+    "explicacion": "El complemento 'Reembolso' adquirido sobre ELIGE o ELIGE CONFORT tiene un coste de 5 €."
+  },
+  {
+    "id": 604,
+    "bloque": "Cambios y Anulaciones",
+    "pregunta": "¿Cuál es el coste del complemento 'Pack Superflex' en ELIGE/ELIGE CONFORT?",
+    "opciones": [
+      "5 €.",
+      "8 €.",
+      "10 €.",
+      "15 €."
+    ],
+    "correcta": 2,
+    "explicacion": "El complemento 'Pack Superflex' adquirido sobre ELIGE o ELIGE CONFORT tiene un coste de 10 €."
+  },
+  {
+    "id": 605,
+    "bloque": "Cambios y Anulaciones",
+    "pregunta": "En MD Convencional, Cercanías y Rodalies emitidos por sistema no centralizado, ¿cuál es el plazo para anular por error?",
+    "opciones": [
+      "Inmediato.",
+      "Antes de transcurridas 2 horas desde la adquisición.",
+      "Hasta 24 horas.",
+      "Hasta el día siguiente."
+    ],
+    "correcta": 1,
+    "explicacion": "En servicios MD (ancho ibérico), Cercanías y Rodalies emitidos por sistema no centralizado de plazas, la anulación por error debe efectuarse antes de transcurridas dos horas desde la adquisición."
+  },
+  {
+    "id": 606,
+    "bloque": "Cambios y Anulaciones",
+    "pregunta": "¿Cuál es el reintegro habitual del billete tras una anulación por error o cortesía?",
+    "opciones": [
+      "50%.",
+      "75%.",
+      "100% incluidos gastos de gestión cuando existan.",
+      "100% sin gastos de gestión."
+    ],
+    "correcta": 2,
+    "explicacion": "En anulaciones sin gastos por error o cortesía se devuelve el 100% del importe del billete incluidos los gastos de gestión cuando existan."
+  },
+  {
+    "id": 607,
+    "bloque": "Cambios y Anulaciones",
+    "pregunta": "Si un título multiviaje se anula tras alguna formalización con tarifa superior, ¿qué gastos tiene?",
+    "opciones": [
+      "Sin gastos.",
+      "10%.",
+      "15% de gastos de anulación sobre el importe abonado.",
+      "30%."
+    ],
+    "correcta": 2,
+    "explicacion": "Las anulaciones de formalizaciones que conllevan un abono por tarifa o clase superior tienen un 15% de gastos sobre el importe abonado."
+  },
+  {
+    "id": 608,
+    "bloque": "Cambios y Anulaciones",
+    "pregunta": "¿Por qué medio se reintegra el importe de una anulación?",
+    "opciones": [
+      "Siempre en metálico.",
+      "Solo en bonos Renfe.",
+      "Mediante el mismo medio de pago previamente utilizado, salvo disposición en contra.",
+      "En transferencia 30 días después."
+    ],
+    "correcta": 2,
+    "explicacion": "El reintegro se produce mediante el mismo medio de pago previamente utilizado, salvo disposición en contra."
+  },
+  {
+    "id": 609,
+    "bloque": "Cambios y Anulaciones",
+    "pregunta": "¿Pueden incorporarse los complementos de mejora de condiciones de anulación después de la compra?",
+    "opciones": [
+      "Sí, hasta 24 h después.",
+      "Sí, pagando un suplemento.",
+      "No, solo pueden adquirirse en el momento de la compra del billete.",
+      "Sí, mediante App Renfe."
+    ],
+    "correcta": 2,
+    "explicacion": "Los complementos de mejora de condiciones están disponibles para su adquisición exclusivamente en el momento de la compra; no pueden incorporarse después."
+  },
+  {
+    "id": 610,
+    "bloque": "Cambios y Anulaciones",
+    "pregunta": "¿Qué ocurre al anular un billete con complementos asociados?",
+    "opciones": [
+      "Los complementos se conservan.",
+      "La anulación del billete implica la anulación de todos los complementos asociados.",
+      "Solo se anulan los complementos del seguro.",
+      "Se reembolsan los complementos al 50%."
+    ],
+    "correcta": 1,
+    "explicacion": "La anulación de un billete implica la anulación de todos los complementos asociados al mismo."
+  },
+  {
+    "id": 611,
+    "bloque": "Billetes FIP",
+    "pregunta": "¿Qué significa FIP en el contexto del personal ferroviario?",
+    "opciones": [
+      "Federación Internacional de Pasajeros.",
+      "Facilidades Internacionales al Personal.",
+      "Fondo Internacional de Pensiones.",
+      "Federación Iberoamericana del Personal."
+    ],
+    "correcta": 1,
+    "explicacion": "FIP corresponde a 'Facilidades Internacionales al Personal', un reglamento común que regula los viajes internacionales del personal ferroviario y sus familiares."
+  },
+  {
+    "id": 612,
+    "bloque": "Billetes FIP",
+    "pregunta": "¿Quiénes pueden ser beneficiarios de los acuerdos FIP?",
+    "opciones": [
+      "Solo personal en activo.",
+      "Personal ferroviario en activo y pensionista, así como determinados familiares.",
+      "Solo personal directivo.",
+      "Solo familiares directos."
+    ],
+    "correcta": 1,
+    "explicacion": "Pueden beneficiarse el personal ferroviario tanto en activo como pensionista, así como determinados familiares regulados por los acuerdos bilaterales."
+  },
+  {
+    "id": 613,
+    "bloque": "Billetes FIP",
+    "pregunta": "¿Qué dos modalidades generales establecen los acuerdos bilaterales FIP?",
+    "opciones": [
+      "Tarifa plana y bonos.",
+      "Un billete gratuito por año y por Red, y una tarjeta de reducción.",
+      "Pase mensual y anual.",
+      "Descuento del 50% solo."
+    ],
+    "correcta": 1,
+    "explicacion": "Los acuerdos bilaterales establecen, en general, dos modalidades: un billete gratuito por año y por Red y una tarjeta de reducción."
+  },
+  {
+    "id": 614,
+    "bloque": "Billetes FIP",
+    "pregunta": "¿Cuántas casillas tiene cada billete cupón FIP manual?",
+    "opciones": [
+      "Dos.",
+      "Tres.",
+      "Cuatro.",
+      "Seis."
+    ],
+    "correcta": 2,
+    "explicacion": "Bajo la cubierta del billete FIP manual se inserta un billete cupón de cuatro casillas para cada empresa ferroviaria a utilizar."
+  },
+  {
+    "id": 615,
+    "bloque": "Billetes FIP",
+    "pregunta": "¿Qué característica tienen los billetes FIP manuales en cuanto a numeración?",
+    "opciones": [
+      "No se numeran.",
+      "La cubierta y los cupones llevan un número de control idéntico obtenido por perforación simultánea.",
+      "Se numeran con código de barras.",
+      "Cada cupón lleva un número distinto."
+    ],
+    "correcta": 1,
+    "explicacion": "La cubierta y los cupones llevan un número de control idéntico, obtenido por perforación simultánea del conjunto."
+  },
+  {
+    "id": 616,
+    "bloque": "Billetes FIP",
+    "pregunta": "¿Son válidos los billetes FIP electrónicos emitidos manualmente?",
+    "opciones": [
+      "Sí.",
+      "Sí, con sello.",
+      "No, no son válidos si se emiten manualmente.",
+      "Solo si los firma el jefe de estación."
+    ],
+    "correcta": 2,
+    "explicacion": "Los billetes electrónicos FIP están confeccionados por impresoras especiales y no son válidos si se emiten manualmente."
+  },
+  {
+    "id": 617,
+    "bloque": "Billetes FIP",
+    "pregunta": "¿Qué cubierta puede usarse para los billetes FIP electrónicos?",
+    "opciones": [
+      "Solo la cubierta FIP oficial.",
+      "La cubierta con anagrama FIP o cualquier otra cubierta comercial autorizada para billetes internacionales.",
+      "Cualquier sobre.",
+      "Solo la cubierta del operador emisor."
+    ],
+    "correcta": 1,
+    "explicacion": "Para billetes electrónicos FIP puede utilizarse la cubierta con anagrama FIP o cualquier otra cubierta comercial autorizada para billetes internacionales."
+  },
+  {
+    "id": 618,
+    "bloque": "Billetes FIP",
+    "pregunta": "¿Cuántos cupones puede contener una cubierta FIP en función del viaje?",
+    "opciones": [
+      "Siempre uno.",
+      "Siempre tres.",
+      "Uno o más, según el número de redes ferroviarias extranjeras a utilizar.",
+      "Hasta diez fijos."
+    ],
+    "correcta": 2,
+    "explicacion": "Cada cubierta puede comprender uno o más billetes cupón según el número de redes de empresas ferroviarias extranjeras que vayan a utilizarse en el viaje."
+  },
+  {
+    "id": 619,
+    "bloque": "Billetes FIP",
+    "pregunta": "¿Para qué se especifica cada billete cupón dentro de la cubierta FIP?",
+    "opciones": [
+      "Para una persona distinta.",
+      "Cada cupón es específico para viajar en la red de la empresa que en él se exprese.",
+      "Para distintos servicios.",
+      "Para distintas fechas."
+    ],
+    "correcta": 1,
+    "explicacion": "Cada billete cupón será específico para viajar en la red de la empresa ferroviaria que en el mismo se exprese; el conjunto constituye el título de transporte."
+  },
+  {
+    "id": 620,
+    "bloque": "Billetes FIP",
+    "pregunta": "¿Qué reglamento común regula los acuerdos FIP?",
+    "opciones": [
+      "Reglamento (UE) 2021/782.",
+      "Reglamento FIP (Facilidades Internacionales al Personal).",
+      "Reglamento CIV-PRR.",
+      "Reglamento UIC 100."
+    ],
+    "correcta": 1,
+    "explicacion": "Los acuerdos recíprocos entre empresas ferroviarias se enmarcan en un reglamento común denominado FIP (Facilidades Internacionales al Personal)."
+  },
+  {
+    "id": 621,
+    "bloque": "Billetes FIP",
+    "pregunta": "¿Qué nombre figura en la cubierta del billete cupón FIP?",
+    "opciones": [
+      "El de la empresa emisora.",
+      "El nombre del beneficiario (titular del viaje).",
+      "El de quien lo entrega.",
+      "El número de empleado."
+    ],
+    "correcta": 1,
+    "explicacion": "Bajo la cubierta figurará el nombre del beneficiario, e incluirá el cupón específico para cada empresa ferroviaria del trayecto."
+  },
+  {
+    "id": 622,
+    "bloque": "Billetes FIP",
+    "pregunta": "¿Qué nombre comercial recibe esta Tarifa Especial FIP en la documentación oficial?",
+    "opciones": [
+      "Tarifa Especial Nº 1.",
+      "Tarifa Especial Nº 2 (TE2).",
+      "Tarifa Especial Nº 3.",
+      "Tarifa Especial Nº 7."
+    ],
+    "correcta": 1,
+    "explicacion": "La normativa figura como Tarifa Especial nº 2 (TE 2) para los viajes internacionales del personal ferroviario y sus familiares."
+  },
+  {
+    "id": 623,
+    "bloque": "Billetes FIP",
+    "pregunta": "Los billetes FIP electrónicos se diferencian de los manuales en que:",
+    "opciones": [
+      "Solo son válidos en AVE.",
+      "Pueden emitirse aislados o dentro de una cubierta.",
+      "Llevan código QR siempre.",
+      "Sólo son para directivos."
+    ],
+    "correcta": 1,
+    "explicacion": "Los billetes electrónicos FIP pueden emitirse aislados o dentro de una cubierta, ya sea agrupados o cada billete con la suya propia."
+  },
+  {
+    "id": 624,
+    "bloque": "Billetes FIP",
+    "pregunta": "¿Sobre qué tipo de viajes regula el reglamento FIP?",
+    "opciones": [
+      "Viajes turísticos nacionales.",
+      "Viajes internacionales del personal ferroviario y sus familiares.",
+      "Viajes de Cercanías.",
+      "Solo Trenes Turísticos."
+    ],
+    "correcta": 1,
+    "explicacion": "El reglamento FIP regula los viajes internacionales del personal ferroviario (en activo o pensionista) y sus familiares."
+  },
+  {
+    "id": 625,
+    "bloque": "Billetes FIP",
+    "pregunta": "¿Quién regula los acuerdos bilaterales FIP entre empresas ferroviarias?",
+    "opciones": [
+      "Sólo la UE.",
+      "Acuerdos recíprocos entre las propias empresas ferroviarias adheridas.",
+      "El Ministerio de Transportes.",
+      "La OTAN."
+    ],
+    "correcta": 1,
+    "explicacion": "Los viajes internacionales del personal ferroviario están regulados por acuerdos recíprocos entre empresas ferroviarias en el marco del reglamento común FIP."
+  },
+  {
+    "id": 626,
+    "bloque": "Pases Internacionales",
+    "pregunta": "¿Cuántos países europeos cubre el Eurail Global Pass Adult?",
+    "opciones": [
+      "25 países.",
+      "30 países.",
+      "33 países.",
+      "40 países."
+    ],
+    "correcta": 2,
+    "explicacion": "El Eurail Global Pass Adult es utilizable en 1ª o 2ª clase en las compañías participantes de 33 países europeos."
+  },
+  {
+    "id": 627,
+    "bloque": "Pases Internacionales",
+    "pregunta": "¿Qué edad máxima tiene un titular de Eurail Youth?",
+    "opciones": [
+      "Menores de 26 años.",
+      "Menores de 28 años.",
+      "Menores de 30 años.",
+      "Menores de 25 años."
+    ],
+    "correcta": 1,
+    "explicacion": "Eurail Youth se destina a jóvenes que no tengan cumplidos 28 años el primer día de validez del pase."
+  },
+  {
+    "id": 628,
+    "bloque": "Pases Internacionales",
+    "pregunta": "¿A qué edad mínima se accede al Eurail Senior?",
+    "opciones": [
+      "55 años.",
+      "60 años cumplidos el primer día de validez.",
+      "65 años.",
+      "70 años."
+    ],
+    "correcta": 1,
+    "explicacion": "El Eurail Senior se destina a adultos con 60 años cumplidos el primer día de validez del pase."
+  },
+  {
+    "id": 629,
+    "bloque": "Pases Internacionales",
+    "pregunta": "¿Hasta qué edad viajan gratis los niños sin Eurail Child Pass?",
+    "opciones": [
+      "0 a 2 años.",
+      "0 a 3 años (salvo que ocupen asiento/cama).",
+      "0 a 5 años.",
+      "0 a 6 años."
+    ],
+    "correcta": 1,
+    "explicacion": "Los niños de 0 a 3 años viajan sin pase salvo que ocupen asiento/cama; en ese caso necesitan Child Pass o Youth Pass."
+  },
+  {
+    "id": 630,
+    "bloque": "Pases Internacionales",
+    "pregunta": "¿Cuántos Child Pass simultáneos puede acompañar un titular Eurail mayor de 18 años?",
+    "opciones": [
+      "Uno.",
+      "Hasta dos (2) Child Pass simultáneamente.",
+      "Hasta tres.",
+      "Sin límite."
+    ],
+    "correcta": 1,
+    "explicacion": "Cada Youth (12–27), Adult (28–59) o Senior (60+) puede acompañar hasta dos (2) Child Pass simultáneamente; el acompañante debe tener 18 años o más."
+  },
+  {
+    "id": 631,
+    "bloque": "Pases Internacionales",
+    "pregunta": "¿Qué deben usar los niños tercer y sucesivos si viajan con un adulto Eurail?",
+    "opciones": [
+      "Child Pass adicional.",
+      "Youth Pass.",
+      "Adult Pass.",
+      "No necesitan pase."
+    ],
+    "correcta": 1,
+    "explicacion": "Si viajan más de dos niños, el tercero y los sucesivos deberán usar Youth Pass."
+  },
+  {
+    "id": 632,
+    "bloque": "Pases Internacionales",
+    "pregunta": "¿Quién puede comprar un Eurail Pass?",
+    "opciones": [
+      "Residentes en cualquier país.",
+      "Personas con residencia permanente fuera de Europa, Federación de Rusia y Turquía.",
+      "Solo ciudadanos europeos.",
+      "Solo turistas con visado."
+    ],
+    "correcta": 1,
+    "explicacion": "El Eurail Pass puede ser adquirido por personas con residencia permanente fuera de Europa, Federación de Rusia y Turquía."
+  },
+  {
+    "id": 633,
+    "bloque": "Pases Internacionales",
+    "pregunta": "¿Qué mención llevan los pases gratuitos de promoción Eurail?",
+    "opciones": [
+      "'PROMO'.",
+      "'COMPLIMENTARY TICKET' con cruz superpuesta a 'NOT FOR SALE'.",
+      "'PROMO FREE'.",
+      "'TEST'."
+    ],
+    "correcta": 1,
+    "explicacion": "Los pases gratuitos de promoción son del tipo 'COMPLIMENTARY TICKET' con una cruz superpuesta a la mención 'NOT FOR SALE' en la casilla de precio."
+  },
+  {
+    "id": 634,
+    "bloque": "Pases Internacionales",
+    "pregunta": "¿Qué mención aparece en los pases AD75 del personal de distribuidores Eurail?",
+    "opciones": [
+      "'FREE'.",
+      "'AD75' encima del importe correspondiente en la casilla de precio.",
+      "'STAFF'.",
+      "'PERSONAL'."
+    ],
+    "correcta": 1,
+    "explicacion": "Los pases AD75 (precio reducido para personal de distribuidores) llevan la mención 'AD75' encima del importe correspondiente en la casilla de precio."
+  },
+  {
+    "id": 635,
+    "bloque": "Pases Internacionales",
+    "pregunta": "¿Cómo se presenta el Eurail Pass?",
+    "opciones": [
+      "Suelto.",
+      "Grapado en una cubierta; es personal e intransferible.",
+      "En tarjeta sin contacto.",
+      "Solo digital."
+    ],
+    "correcta": 1,
+    "explicacion": "El Eurail Pass se presenta siempre grapado en una cubierta; es personal e intransferible y requiere acreditar identidad."
+  },
+  {
+    "id": 636,
+    "bloque": "Pases Internacionales",
+    "pregunta": "¿Qué duraciones tiene el Eurail Global Pass continuo Adult?",
+    "opciones": [
+      "Solo 30 días.",
+      "15 días, 22 días, 1, 2 o 3 meses.",
+      "Solo 1 mes.",
+      "Hasta 6 meses."
+    ],
+    "correcta": 1,
+    "explicacion": "El Eurail Global Pass continuo está disponible para 15 días, 22 días, 1, 2 o 3 meses."
+  },
+  {
+    "id": 637,
+    "bloque": "Pases Internacionales",
+    "pregunta": "¿Qué duraciones flexibles ofrece el Eurail Global Pass?",
+    "opciones": [
+      "4, 5 o 7 días en 1 mes; 10 o 15 días en 2 meses.",
+      "10 días en 1 mes solamente.",
+      "Solo 7 días en 1 mes.",
+      "30 días seguidos."
+    ],
+    "correcta": 0,
+    "explicacion": "La modalidad flexible permite viajar 4, 5 o 7 días consecutivos o no en un plazo de 1 mes, o bien 10 o 15 días en un plazo de 2 meses."
+  },
+  {
+    "id": 638,
+    "bloque": "Pases Internacionales",
+    "pregunta": "¿Qué número de viajes ofrece el Renfe Spain Pass?",
+    "opciones": [
+      "2 o 4 viajes.",
+      "4, 6, 8 o 10 viajes.",
+      "5 o 10 viajes.",
+      "Ilimitados."
+    ],
+    "correcta": 1,
+    "explicacion": "El Renfe Spain Pass permite realizar 4, 6, 8 o 10 viajes en trenes de Renfe Viajeros según la modalidad escogida."
+  },
+  {
+    "id": 639,
+    "bloque": "Pases Internacionales",
+    "pregunta": "¿A qué clientes está dirigido el Spain Rail Pass?",
+    "opciones": [
+      "Residentes en España.",
+      "Clientes con residencia permanente fuera de España.",
+      "Solo turistas europeos.",
+      "Empresas."
+    ],
+    "correcta": 1,
+    "explicacion": "El Spain Rail Pass está dirigido a clientes con residencia permanente fuera de España, con precios diferentes para adultos y niños."
+  },
+  {
+    "id": 640,
+    "bloque": "Pases Internacionales",
+    "pregunta": "¿Cuál es la modalidad NIÑO del Spain Rail Pass?",
+    "opciones": [
+      "Niños entre 0 y 3 años.",
+      "Niños entre 4 y 13 años cumplidos el primer día de validez del pase.",
+      "Menores de 16 años.",
+      "Niños entre 6 y 12 años."
+    ],
+    "correcta": 1,
+    "explicacion": "La modalidad NIÑO se destina a niños entre 4 y 13 años cumplidos el primer día de validez del pase."
+  },
+  {
+    "id": 641,
+    "bloque": "Pases Internacionales",
+    "pregunta": "¿Cuál es la validez del Spain Rail Pass?",
+    "opciones": [
+      "1 mes.",
+      "3 meses.",
+      "6 meses desde su adquisición.",
+      "1 año."
+    ],
+    "correcta": 2,
+    "explicacion": "La validez del Spain Rail Pass es de 6 meses desde su adquisición."
+  },
+  {
+    "id": 642,
+    "bloque": "Pases Internacionales",
+    "pregunta": "¿Cuánto tiempo tiene el cliente desde la primera formalización para realizar todos los viajes?",
+    "opciones": [
+      "15 días.",
+      "Un mes.",
+      "3 meses.",
+      "6 meses."
+    ],
+    "correcta": 1,
+    "explicacion": "Desde la primera formalización, el cliente dispone de un mes para realizar el número de viajes escogidos al adquirir el pase."
+  },
+  {
+    "id": 643,
+    "bloque": "Pases Internacionales",
+    "pregunta": "¿Es transferible el Spain Rail Pass?",
+    "opciones": [
+      "Sí, entre familiares directos.",
+      "No, es personal e intransferible; solo puede viajar el titular.",
+      "Sí, con autorización notarial.",
+      "Sí, una vez al mes."
+    ],
+    "correcta": 1,
+    "explicacion": "El pase es personal e intransferible; no pueden realizarse formalizaciones para diferentes personas con el mismo y solo viaja el titular."
+  },
+  {
+    "id": 644,
+    "bloque": "Pases Internacionales",
+    "pregunta": "¿En qué clases se ofrece el Spain Rail Pass?",
+    "opciones": [
+      "Solo Estándar.",
+      "Solo Confort.",
+      "CONFORT y ESTÁNDAR.",
+      "Turista y Preferente."
+    ],
+    "correcta": 2,
+    "explicacion": "El Spain Rail Pass se ofrece en clases CONFORT y ESTÁNDAR para ambas modalidades (Adulto y Niño)."
+  },
+  {
+    "id": 645,
+    "bloque": "Pases Internacionales",
+    "pregunta": "Si el titular de un Spain Rail Pass ESTÁNDAR ocupa una acomodación superior (Confort), ¿qué procede?",
+    "opciones": [
+      "No se permite.",
+      "Abona la diferencia entre el precio de referencia Confort y Estándar (100%).",
+      "Es gratuito.",
+      "Pagará 5 € fijos."
+    ],
+    "correcta": 1,
+    "explicacion": "Con un pase ESTÁNDAR, el titular puede ocupar una acomodación superior abonando la diferencia entre el precio de referencia Confort y el de Estándar."
+  },
+  {
+    "id": 646,
+    "bloque": "Pases Internacionales",
+    "pregunta": "¿Es acumulable el descuento del Spain Rail Pass con otros descuentos?",
+    "opciones": [
+      "Sí, con todos.",
+      "No, no es acumulable con otros descuentos.",
+      "Solo con Familia Numerosa.",
+      "Solo con Tarjeta Dorada."
+    ],
+    "correcta": 1,
+    "explicacion": "El precio del pase no es acumulable con otros descuentos."
+  },
+  {
+    "id": 647,
+    "bloque": "Pases Internacionales",
+    "pregunta": "¿Es aplicable el Spain Rail Pass al Tren Celta?",
+    "opciones": [
+      "Sí.",
+      "Sí, con suplemento.",
+      "No, no es aplicable al Tren Celta.",
+      "Solo si se reserva con 7 días."
+    ],
+    "correcta": 2,
+    "explicacion": "El Spain Rail Pass es aplicable en AVE, AVE Internacional (recorrido interno español), Alvia, Euromed, Intercity, Avant y Media Distancia Convencional; no aplicable en Tren Celta."
+  },
+  {
+    "id": 648,
+    "bloque": "Acuerdo Continuación de Viaje",
+    "pregunta": "¿Qué significa el acrónimo AJC?",
+    "opciones": [
+      "Acuerdo Justificativo de Cancelación.",
+      "Agreement concerning Journey Continuation (Acuerdo de Continuación de Viaje).",
+      "Acuerdo Jurídico Comercial.",
+      "Avant Junction Connection."
+    ],
+    "correcta": 1,
+    "explicacion": "El acuerdo AJC (Agreement concerning Journey Continuation) es un acuerdo internacional entre empresas ferroviarias adheridas para ayudar a viajeros en caso de retrasos o cancelaciones."
+  },
+  {
+    "id": 649,
+    "bloque": "Acuerdo Continuación de Viaje",
+    "pregunta": "¿En qué trenes de Renfe se aplica el acuerdo AJC?",
+    "opciones": [
+      "Solo AVE.",
+      "AVE, AVE Internacional, AVLO, Alvia, Euromed e Intercity (no en Cercanías, MD Convencional ni Avant).",
+      "Solo Larga Distancia.",
+      "Cualquier tren nacional."
+    ],
+    "correcta": 1,
+    "explicacion": "Se aplica a trenes AVE, AVE Internacional, AVLO, Alvia, Euromed e Intercity; quedan fuera Cercanías, Media Distancia Convencional y Avant."
+  },
+  {
+    "id": 650,
+    "bloque": "Acuerdo Continuación de Viaje",
+    "pregunta": "¿Qué incluye el acuerdo AJC?",
+    "opciones": [
+      "Alojamiento.",
+      "Manutención.",
+      "Solo el billete (no incluye gastos de alojamiento, manutención u otros).",
+      "Compensación económica."
+    ],
+    "correcta": 2,
+    "explicacion": "El acuerdo AJC sólo aplica al billete; no incluye alojamiento, manutención, desplazamientos adicionales u otros gastos."
+  },
+  {
+    "id": 651,
+    "bloque": "Acuerdo Continuación de Viaje",
+    "pregunta": "¿Qué tiempo mínimo entre conexiones se exige cuando estas son en la misma estación?",
+    "opciones": [
+      "15 minutos.",
+      "30 minutos.",
+      "45 minutos.",
+      "1 hora."
+    ],
+    "correcta": 1,
+    "explicacion": "El tiempo mínimo entre conexiones cuando se realizan en la misma estación es de 30 minutos."
+  },
+  {
+    "id": 652,
+    "bloque": "Acuerdo Continuación de Viaje",
+    "pregunta": "¿Y si las conexiones son en estaciones diferentes de la misma localidad?",
+    "opciones": [
+      "30 minutos.",
+      "45 minutos.",
+      "1 hora.",
+      "2 horas."
+    ],
+    "correcta": 1,
+    "explicacion": "Si la conexión es en diferentes estaciones de la misma localidad, el tiempo mínimo exigido es de 45 minutos."
+  },
+  {
+    "id": 653,
+    "bloque": "Acuerdo Continuación de Viaje",
+    "pregunta": "¿Cuál es el tiempo máximo de emisión del billete de continuidad tras solicitarla?",
+    "opciones": [
+      "1 hora.",
+      "2 horas.",
+      "3 horas (salvo excepción).",
+      "6 horas."
+    ],
+    "correcta": 2,
+    "explicacion": "El tiempo máximo de emisión del billete de continuidad se fija en 3 horas desde la solicitud, salvo casos en los que el siguiente tren no llegue en ese plazo."
+  },
+  {
+    "id": 654,
+    "bloque": "Acuerdo Continuación de Viaje",
+    "pregunta": "¿Quién puede emitir el justificante AJC cuando el retraso procede de Renfe?",
+    "opciones": [
+      "Solo Adif.",
+      "El personal a bordo (terminal SerTren) o en taquillas/Centros de Servicio (VCX).",
+      "La policía.",
+      "El Ministerio."
+    ],
+    "correcta": 1,
+    "explicacion": "El justificante puede emitirse por el personal a bordo del tren mediante el terminal SerTren o bien en taquillas y Centros de Servicio a través de VCX."
+  },
+  {
+    "id": 655,
+    "bloque": "Acuerdo Continuación de Viaje",
+    "pregunta": "¿Qué debe aportar el viajero para que se le emita el justificante AJC?",
+    "opciones": [
+      "Solo el DNI.",
+      "El billete del tren de Renfe con retraso/cancelado y el billete del tren del otro operador con el que conecta.",
+      "Una factura.",
+      "Un correo electrónico."
+    ],
+    "correcta": 1,
+    "explicacion": "El viajero debe aportar el billete del tren de Renfe con retraso o cancelado y el billete del tren del otro operador con el que trataba de hacer conexión."
+  },
+  {
+    "id": 656,
+    "bloque": "Acuerdo Continuación de Viaje",
+    "pregunta": "¿Cubre el AJC los servicios prestados por billetes integrados de OSP?",
+    "opciones": [
+      "Sí, todos.",
+      "No, se excluyen los tramos prestados por servicios OSP en billetes integrados.",
+      "Sí, con suplemento.",
+      "Solo en Cataluña."
+    ],
+    "correcta": 1,
+    "explicacion": "Se excluyen del AJC los Trenes Turísticos de Lujo, Trenes Temáticos y, en billetes integrados, los tramos prestados por servicios OSP."
+  },
+  {
+    "id": 657,
+    "bloque": "Acuerdo Continuación de Viaje",
+    "pregunta": "¿Cuál es el objetivo declarado del acuerdo AJC?",
+    "opciones": [
+      "Crear nuevos productos.",
+      "Ofrecer a los viajeros la oportunidad de continuar su viaje hasta el destino final, sin coste adicional, como gesto comercial.",
+      "Reducir tarifas.",
+      "Sustituir el Reglamento UE."
+    ],
+    "correcta": 1,
+    "explicacion": "El objetivo del acuerdo es ofrecer al viajero la oportunidad de continuar su viaje hasta el destino final sin coste adicional, como gesto comercial."
+  },
+  {
+    "id": 658,
+    "bloque": "Acuerdo Continuación de Viaje",
+    "pregunta": "¿En qué dos procesos se materializa el AJC?",
+    "opciones": [
+      "Reclamación y reembolso.",
+      "Emisión de justificante por la empresa que falla, y emisión del billete de continuación por la empresa donde se retoma el viaje.",
+      "Mediación y arbitraje.",
+      "Cambio y anulación."
+    ],
+    "correcta": 1,
+    "explicacion": "Los dos procesos son: emisión del justificante por la empresa firmante que no presta el servicio previsto, y emisión del billete de continuación por la empresa donde se retoma el viaje."
+  },
+  {
+    "id": 659,
+    "bloque": "Acuerdo Continuación de Viaje",
+    "pregunta": "¿En qué sistema de Renfe puede contrastarse la información del retraso o cancelación?",
+    "opciones": [
+      "Sistema VLP.",
+      "Copérnico.",
+      "SerTren manual.",
+      "VCX privado."
+    ],
+    "correcta": 1,
+    "explicacion": "El billete del tren de Renfe con retraso o cancelado puede ser contrastado a través del sistema Copérnico."
+  },
+  {
+    "id": 1221,
+    "bloque": "SAT - Servicios Logísticos en Tierra",
+    "pregunta": "¿Qué significa el acrónimo SAT en el ámbito de los servicios ferroviarios?",
+    "opciones": [
+      "Sistema Automatizado de Tráfico.",
+      "Servicios Auxiliares/Logísticos en Tierra.",
+      "Sociedad Anónima de Trenes.",
+      "Servicios de Acceso al Tren."
+    ],
+    "correcta": 1,
+    "explicacion": "SAT corresponde a Servicios Auxiliares (o Logísticos) en Tierra: el conjunto de tareas que se realizan en estaciones y zonas técnicas para preparar, limpiar, formar y revisar los trenes antes y después de su circulación comercial."
+  },
+  {
+    "id": 1222,
+    "bloque": "SAT - Servicios Logísticos en Tierra",
+    "pregunta": "¿Cuál es una de las principales funciones de LogiRAIL en el ámbito SAT?",
+    "opciones": [
+      "Vender billetes en taquilla.",
+      "Realizar maniobras, formación de trenes, abastecimiento y servicios auxiliares en tierra.",
+      "Conducir trenes comerciales de Larga Distancia.",
+      "Inspeccionar la red de vías de Adif."
+    ],
+    "correcta": 1,
+    "explicacion": "LogiRAIL, como empresa del grupo Renfe, presta servicios auxiliares y logísticos en tierra: maniobras, formación de trenes, limpieza, abastecimiento, revisiones técnicas básicas y otras tareas en bases técnicas y estaciones."
+  },
+  {
+    "id": 1223,
+    "bloque": "SAT - Servicios Logísticos en Tierra",
+    "pregunta": "¿Qué se entiende por 'maniobras' dentro del SAT?",
+    "opciones": [
+      "La conducción comercial entre estaciones.",
+      "Los movimientos de tren y composiciones dentro de instalaciones técnicas, estaciones y desvíos para formación, estacionamiento o cambio de vía.",
+      "El control automático del tráfico.",
+      "La venta de billetes en máquinas."
+    ],
+    "correcta": 1,
+    "explicacion": "Las maniobras son los desplazamientos controlados de material rodante dentro de instalaciones ferroviarias para formar trenes, estacionarlos, cambiarlos de vía o prepararlos para su circulación."
+  },
+  {
+    "id": 1224,
+    "bloque": "SAT - Servicios Logísticos en Tierra",
+    "pregunta": "¿Quién es responsable de garantizar la seguridad durante las maniobras SAT?",
+    "opciones": [
+      "Únicamente el maquinista.",
+      "El equipo de maniobras al completo, bajo la supervisión del responsable o jefe de maniobras designado.",
+      "Solo Adif.",
+      "El cliente."
+    ],
+    "correcta": 1,
+    "explicacion": "La seguridad en las maniobras es responsabilidad colectiva del equipo, dirigido por el responsable/jefe de maniobras, que coordina movimientos, comunicaciones y verificación de las condiciones de circulación."
+  },
+  {
+    "id": 1225,
+    "bloque": "SAT - Servicios Logísticos en Tierra",
+    "pregunta": "¿Qué equipo de protección individual (EPI) es básico en las operaciones SAT en vía?",
+    "opciones": [
+      "Solo casco.",
+      "Chaleco de alta visibilidad, calzado de seguridad, casco cuando proceda, guantes y, en su caso, protección auditiva.",
+      "Únicamente guantes.",
+      "Ningún equipo es obligatorio."
+    ],
+    "correcta": 1,
+    "explicacion": "En las operaciones SAT en zonas de vía se exige chaleco de alta visibilidad, calzado de seguridad, casco si hay riesgo de caída de objetos, guantes y protección auditiva en entornos ruidosos, conforme a la PRL."
+  },
+  {
+    "id": 1226,
+    "bloque": "SAT - Servicios Logísticos en Tierra",
+    "pregunta": "Dentro de los servicios SAT, ¿qué es la 'formación' de un tren?",
+    "opciones": [
+      "Curso académico para los maquinistas.",
+      "La composición física del tren: acoplar locomotoras, coches o vagones y dejarlo listo para circular comercialmente.",
+      "La inspección técnica anual.",
+      "El protocolo de evacuación."
+    ],
+    "correcta": 1,
+    "explicacion": "La 'formación' del tren es la operación logística de componerlo: enganchar locomotora, coches o vagones, comprobar acoples, frenos, iluminación y dejarlo listo para iniciar su servicio comercial."
+  },
+  {
+    "id": 1227,
+    "bloque": "SAT - Servicios Logísticos en Tierra",
+    "pregunta": "¿Qué actividades comprende típicamente el SAT?",
+    "opciones": [
+      "Solo limpieza interior.",
+      "Maniobras, formación de trenes, abastecimiento (agua, combustible), limpieza, revisiones básicas y custodia del material rodante.",
+      "Únicamente revisión técnica.",
+      "Tareas administrativas."
+    ],
+    "correcta": 1,
+    "explicacion": "El SAT engloba múltiples actividades: maniobras, formación, abastecimiento, limpieza, revisiones rutinarias, custodia y preparación de los trenes para el servicio comercial."
+  },
+  {
+    "id": 1228,
+    "bloque": "SAT - Servicios Logísticos en Tierra",
+    "pregunta": "Las comunicaciones radiotelefónicas durante las maniobras SAT deben:",
+    "opciones": [
+      "Realizarse con lenguaje informal.",
+      "Seguir un protocolo normalizado con confirmación (repetición) de las órdenes para evitar errores.",
+      "Hacerse por móvil personal.",
+      "Solo cuando lo decida el maquinista."
+    ],
+    "correcta": 1,
+    "explicacion": "Las comunicaciones en maniobras se rigen por un protocolo normalizado con repetición/confirmación de las órdenes (read-back) para garantizar la correcta interpretación de cada instrucción y evitar errores de seguridad."
+  },
+  {
+    "id": 1229,
+    "bloque": "SAT - Servicios Logísticos en Tierra",
+    "pregunta": "¿Qué documento autoriza la realización de las maniobras en una instalación?",
+    "opciones": [
+      "El billete comercial.",
+      "La autorización/permiso de maniobras emitido por el responsable competente, conforme a la normativa interna y las consignas de la instalación.",
+      "Ningún documento.",
+      "La factura del cliente."
+    ],
+    "correcta": 1,
+    "explicacion": "Las maniobras se realizan bajo autorización del responsable competente y conforme a las consignas específicas de cada instalación, que regulan vías permitidas, velocidades y procedimientos."
+  },
+  {
+    "id": 1230,
+    "bloque": "SAT - Servicios Logísticos en Tierra",
+    "pregunta": "¿En qué tipo de instalaciones se desarrollan principalmente las actividades SAT?",
+    "opciones": [
+      "Solo en oficinas centrales.",
+      "Bases técnicas, talleres, estaciones de origen/destino, vías de apartado y áreas de mantenimiento.",
+      "Solo a bordo del tren en circulación.",
+      "En la calle, fuera del recinto ferroviario."
+    ],
+    "correcta": 1,
+    "explicacion": "Las actividades SAT se desarrollan en bases técnicas, talleres, vías de apartado y estaciones (especialmente de origen y destino) donde se prepara, limpia y forma el material rodante."
+  },
+  {
+    "id": 1231,
+    "bloque": "SAT - Servicios Logísticos en Tierra",
+    "pregunta": "¿Qué velocidad máxima general se aplica en maniobras dentro de una instalación, salvo indicación distinta?",
+    "opciones": [
+      "120 km/h.",
+      "80 km/h.",
+      "30 km/h en circulación libre y aún menor en proximidad a obstáculos o señales restrictivas.",
+      "100 km/h."
+    ],
+    "correcta": 2,
+    "explicacion": "Las velocidades de maniobra son sensiblemente inferiores a la circulación comercial: típicamente hasta 30 km/h en libre y limitaciones más restrictivas a partir de señales, agujas o personal en vía. La normativa concreta lo fija cada consigna."
+  },
+  {
+    "id": 1232,
+    "bloque": "SAT - Servicios Logísticos en Tierra",
+    "pregunta": "Si durante una maniobra SAT se observa un riesgo inminente, ¿qué se debe hacer?",
+    "opciones": [
+      "Continuar la operación.",
+      "Detener inmediatamente la maniobra y avisar al responsable. La seguridad es prioritaria sobre la productividad.",
+      "Ignorarlo si la pieza siguiente es urgente.",
+      "Esperar al final del turno para informar."
+    ],
+    "correcta": 1,
+    "explicacion": "Ante cualquier riesgo inminente se detiene la maniobra y se avisa al responsable. Conforme a la cultura de seguridad operacional, la seguridad prevalece sobre la productividad."
+  },
+  {
+    "id": 1233,
+    "bloque": "SAT - Servicios Logísticos en Tierra",
+    "pregunta": "¿Quién puede impartir las órdenes de movimiento al maquinista en una maniobra SAT?",
+    "opciones": [
+      "Cualquier trabajador presente.",
+      "Únicamente el agente facultado para ello (responsable/jefe de maniobras o agente autorizado), conforme al protocolo.",
+      "El viajero.",
+      "Adif siempre."
+    ],
+    "correcta": 1,
+    "explicacion": "Las órdenes al maquinista en maniobras solo las imparte el agente facultado (responsable o jefe de maniobras, o el agente designado), conforme al protocolo de comunicaciones."
+  },
+  {
+    "id": 1234,
+    "bloque": "SAT - Servicios Logísticos en Tierra",
+    "pregunta": "¿Qué se exige antes de iniciar una maniobra SAT?",
+    "opciones": [
+      "Nada, basta la voluntad del maquinista.",
+      "Comprobar la autorización, la composición correcta del tren, frenos, comunicaciones y la ausencia de personal en zona de riesgo.",
+      "Solo arrancar el motor.",
+      "Llamar al cliente."
+    ],
+    "correcta": 1,
+    "explicacion": "Antes de iniciar una maniobra se comprueba la autorización, la composición del tren, los frenos, las comunicaciones radiotelefónicas y que no hay personas u obstáculos en la zona de movimiento."
+  },
+  {
+    "id": 1235,
+    "bloque": "SAT - Servicios Logísticos en Tierra",
+    "pregunta": "¿Es LogiRAIL una empresa independiente o pertenece al Grupo Renfe?",
+    "opciones": [
+      "Es una empresa privada sin relación con Renfe.",
+      "Es una empresa filial del Grupo Renfe, especializada en servicios logísticos y auxiliares en tierra.",
+      "Pertenece a Adif.",
+      "Es una administración pública estatal."
+    ],
+    "correcta": 1,
+    "explicacion": "LogiRAIL es una empresa del Grupo Renfe especializada en servicios logísticos, auxiliares y de mantenimiento, prestando entre otros los servicios SAT."
+  },
+  {
+    "id": 1236,
+    "bloque": "SAT - Servicios Logísticos en Tierra",
+    "pregunta": "Si durante una maniobra SAT hay un cambio de turno, ¿qué procede?",
+    "opciones": [
+      "Continuar sin comunicar nada.",
+      "Realizar el relevo con traspaso formal de información (estado de la maniobra, riesgos detectados, órdenes pendientes).",
+      "Abandonar la operación.",
+      "Esperar a la próxima maniobra."
+    ],
+    "correcta": 1,
+    "explicacion": "Todo relevo en operaciones SAT exige un traspaso formal de información: estado de la maniobra, situación del material, órdenes pendientes y riesgos detectados, para garantizar la continuidad segura."
+  },
+  {
+    "id": 1237,
+    "bloque": "SAT - Servicios Logísticos en Tierra",
+    "pregunta": "Las consignas locales de una instalación SAT:",
+    "opciones": [
+      "No son vinculantes.",
+      "Son de obligado cumplimiento y prevalecen junto con la normativa general en la regulación de las maniobras y operaciones de esa instalación.",
+      "Pueden cumplirse o no según el responsable.",
+      "Solo aplican a Adif."
+    ],
+    "correcta": 1,
+    "explicacion": "Las consignas locales de cada instalación son de obligado cumplimiento y regulan los aspectos específicos: vías habilitadas, velocidades, procedimientos y limitaciones particulares."
+  },
+  {
+    "id": 1238,
+    "bloque": "SAT - Servicios Logísticos en Tierra",
+    "pregunta": "¿Qué se entiende por 'composición' del tren en SAT?",
+    "opciones": [
+      "El número de vagones que se venden.",
+      "La disposición física de locomotora(s) y vehículos remolcados que conforman el tren para una circulación concreta.",
+      "El horario.",
+      "El precio del billete."
+    ],
+    "correcta": 1,
+    "explicacion": "La composición es la disposición física del tren (locomotora más vehículos remolcados o automotor) que se forma específicamente para una circulación. Esta composición debe constar correctamente en la documentación."
+  }
+
+]

@@ -1,0 +1,174 @@
+===============================================================================
+RESPUESTAS PARA GOOGLE PLAY DATA SAFETY FORM
+Copiar-pega directamente en el formulario
+===============================================================================
+
+1. ¿Recoges datos de usuarios?
+────────────────────────────────────────────────────────────────────────────────
+☑ Sí
+□ No
+
+
+2. Información personal recopilada
+────────────────────────────────────────────────────────────────────────────────
+Marca TODOS los que aplican:
+
+DATOS DE IDENTIDAD
+☑ Nombre (Opcional: NO lo recogemos, pero puedes completarlo en perfil)
+☑ Dirección de correo electrónico (requerida para autenticación)
+□ Número de teléfono (NO)
+□ Número de identificación personal (NO)
+□ Dirección física (NO)
+
+DATOS FINANCIEROS
+☑ Información de compra / Historial de transacciones (suscripciones, pagos)
+□ Información de tarjeta de crédito (NO - manejada por Revolut/Google)
+□ Información bancaria (NO - manejada por Revolut)
+□ Información financiera (NO)
+
+UBICACIÓN
+□ Ubicación precisa (NO)
+□ Ubicación aproximada (NO)
+
+DATOS PERSONALES
+☑ Otros datos personales: "Datos académicos de progreso educativo: respuestas a tests,
+  preguntas correctas/incorrectas, puntuaciones, tiempo empleado en tests, bloques
+  temáticos practicados, preguntas marcadas como dudosas"
+
+DATOS DE USO DE LA APP
+☑ Interacción con la app (vía Firebase Analytics): secciones visitadas, tiempo
+  de uso, pruebas realizadas, frecuencia de interacción
+
+
+3. Propósito de recopilación de datos
+────────────────────────────────────────────────────────────────────────────────
+Marca TODOS los que aplican:
+
+☑ Gestión de cuentas (autenticación, recuperación de contraseña)
+☑ Comunicación (notificaciones, soporte al usuario, actualizaciones)
+☑ Análisis (Firebase Analytics para mejorar la app)
+☑ Funcionalidad de app (guardar progreso, sincronización)
+☑ Cumplimiento legal y de seguridad (fraude, abuso, TOS)
+□ Publicidad personalizada (NO - AdMob muestra anuncios genéricos)
+□ Investigación de mercado (NO)
+□ Venta de datos (NO - nunca vendemos)
+
+
+4. Información sensible recopilada
+────────────────────────────────────────────────────────────────────────────────
+□ Información de salud sensible (NO)
+□ Información financiera sensible (NO - manejada por terceros)
+□ Información de ubicación sensible (NO)
+□ Información personal sensible (NO)
+□ Otros (NO)
+
+☑ No se recopila información sensible
+
+
+5. ¿Los usuarios pueden solicitar la eliminación de sus datos?
+────────────────────────────────────────────────────────────────────────────────
+☑ Sí
+□ No
+
+DESCRIPCIÓN:
+"Los usuarios pueden eliminar su cuenta desde la app (Ajustes → Perfil → Eliminar
+cuenta). Al hacerlo, todos sus datos se eliminan permanentemente en un plazo de 30
+días. También pueden contactar a perezperezleocadio@gmail.com para ejercer derechos
+de supresión según el RGPD."
+
+
+6. ¿Se comparten datos personales con terceros?
+────────────────────────────────────────────────────────────────────────────────
+☑ Sí
+□ No
+
+TERCEROS:
+
+-- Tercero 1: Google Firebase --
+Categorías compartidas: Email, contraseña (cifrada), datos de progreso, datos de uso
+Propósito: Almacenamiento de datos, autenticación, análisis
+¿Contratista o negocio propio?: Negocio propio de Google
+Política de privacidad: firebase.google.com/support/privacy
+
+-- Tercero 2: Google Analytics --
+Categorías compartidas: Datos de uso anónimos
+Propósito: Análisis agregado de uso de app
+¿Contratista o negocio propio?: Negocio propio de Google
+Política de privacidad: policies.google.com/privacy
+
+-- Tercero 3: Google AdMob --
+Categorías compartidas: Identificador de publicidad del dispositivo (GAID/IDFA)
+Propósito: Mostrar publicidad (versión gratuita solo)
+¿Contratista o negocio propio?: Negocio propio de Google
+Política de privacidad: policies.google.com/technologies/ads
+
+-- Tercero 4: Revolut --
+Categorías compartidas: Email, monto de transacción, ID de usuario
+Propósito: Procesamiento seguro de pagos y suscripciones
+¿Contratista o negocio propio?: Negocio propio (FinTech europeo)
+Política de privacidad: revolut.com/en-ES/legal/privacy
+
+-- Tercero 5: Google Play Store --
+Categorías compartidas: Estado de suscripción, información de billing
+Propósito: Gestión de suscripciones y facturación
+¿Contratista o negocio propio?: Negocio propio de Google
+Política de privacidad: policies.google.com/privacy
+
+
+7. Cifrado de datos
+────────────────────────────────────────────────────────────────────────────────
+☑ Cifras datos personales en tránsito
+☑ Cifras datos personales en reposo
+
+DETALLES:
+"Todas las comunicaciones entre app y servidor utilizan HTTPS/TLS. Contraseñas se
+cifran con bcrypt. Datos en Firebase están cifrados en reposo. Pagos procesados con
+estándares de industria (PCI-DSS por Revolut)."
+
+
+8. Política de privacidad
+────────────────────────────────────────────────────────────────────────────────
+URL: https://TU-DOMINIO/privacidad
+(O donde alojes tu política - asegúrate que sea accesible públicamente)
+
+"La política está disponible en la app y en línea. Proporciona información completa
+sobre recopilación de datos, uso, terceros, derechos de usuario y cómo ejercerlos."
+
+
+9. ¿Es una app para menores (COPPA)?
+────────────────────────────────────────────────────────────────────────────────
+□ Sí, es dirigida a menores
+□ Sí, es dirigida a menores pero tiene restricciones de edad
+☑ No, no es dirigida a menores (dirigida a mayores de 18)
+
+DETALLES:
+"El Opositor está dirigido a adultos mayores de 18 años (oposiciones españolas).
+Si detectamos usuarios menores, sus cuentas se eliminan inmediatamente."
+
+
+10. ¿Hay más info importante que revelar?
+────────────────────────────────────────────────────────────────────────────────
+Déjalo en blanco O escribe:
+
+"La app recopila datos académicos (respuestas de tests, progreso) para funcionar.
+Esto es diferente de spyware o rastreo invasivo: necesitamos estos datos para
+proporcionar el servicio de simulador. Los usuarios tienen control total sobre
+sus datos y pueden eliminarlos en cualquier momento."
+
+
+===============================================================================
+CHECKLIST FINAL ANTES DE ENVIAR
+===============================================================================
+
+☐ Todos los terceros (Firebase, Analytics, AdMob, Revolut, Play Store) fueron listados
+☐ El cifrado de datos fue confirmado
+☐ La URL de política de privacidad está correcta y es accesible
+☐ Mencionaste que no es para menores (COPPA)
+☐ Confirmaste que cifras en tránsito Y en reposo
+☐ Listaste TODOS los propósitos (gestión, comunicación, análisis, funcionalidad, cumplimiento)
+☐ Aclaraste que los datos académicos son necesarios para la app (no es spyware)
+
+⚠️ IMPORTANTE: Google puede auditar estas respuestas. Si detecta falsedades,
+   puede rechazar o banear tu app y tu cuenta de desarrollador.
+
+===============================================================================

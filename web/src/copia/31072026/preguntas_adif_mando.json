@@ -1,0 +1,1822 @@
+﻿[
+    {
+        "id":  6001,
+        "bloque":  "Ley 47/2003 (General Presupuestaria)",
+        "pregunta":  "Según el artículo 1 de la Ley 47/2003, General Presupuestaria, ¿cuál es el objeto de dicha ley?",
+        "opciones":  [
+                         "La regulación del régimen presupuestario, económico-financiero, de contabilidad, intervención y de control financiero del sector público estatal.",
+                         "La regulación exclusiva del procedimiento de elaboración de los Presupuestos Generales del Estado.",
+                         "El establecimiento del régimen jurídico de la función pública y de las retribuciones de los empleados públicos.",
+                         "La regulación del sistema tributario estatal y de la gestión recaudatoria de los tributos."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 1 dispone que la ley tiene por objeto la regulación del régimen presupuestario, económico-financiero, de contabilidad, intervención y de control financiero del sector público estatal."
+    },
+    {
+        "id":  6002,
+        "bloque":  "Ley 47/2003 (General Presupuestaria)",
+        "pregunta":  "De acuerdo con el artículo 2 de la Ley 47/2003, ¿qué dos grandes bloques integran el sector público estatal?",
+        "opciones":  [
+                         "La Administración General del Estado y el sector público institucional estatal.",
+                         "La Administración General del Estado y las Comunidades Autónomas.",
+                         "El sector público administrativo y el sector público local.",
+                         "Las Cortes Generales y el Tribunal de Cuentas."
+                     ],
+        "correcta":  0,
+        "explicacion":  "Conforme al artículo 2.1, forman parte del sector público estatal la Administración General del Estado y el sector público institucional estatal."
+    },
+    {
+        "id":  6003,
+        "bloque":  "Ley 47/2003 (General Presupuestaria)",
+        "pregunta":  "Conforme al artículo 5 de la Ley 47/2003, ¿cómo se define la Hacienda Pública estatal?",
+        "opciones":  [
+                         "Como el conjunto de derechos y obligaciones de contenido económico cuya titularidad corresponde a la Administración General del Estado y a sus organismos autónomos.",
+                         "Como el conjunto de bienes patrimoniales adscritos al Ministerio de Hacienda.",
+                         "Como el órgano encargado exclusivamente de la recaudación de tributos estatales.",
+                         "Como la totalidad de los ingresos y gastos de las comunidades autónomas y entidades locales."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 5.1 define la Hacienda Pública estatal como el conjunto de derechos y obligaciones de contenido económico cuya titularidad corresponde a la Administración General del Estado y a sus organismos autónomos."
+    },
+    {
+        "id":  6004,
+        "bloque":  "Ley 47/2003 (General Presupuestaria)",
+        "pregunta":  "Salvo que las leyes reguladoras de los distintos recursos dispongan otra cosa, ¿en qué plazo prescribe, conforme al artículo 15 de la Ley 47/2003, el derecho de la Hacienda Pública estatal a reconocer o liquidar créditos a su favor?",
+        "opciones":  [
+                         "A los dos años.",
+                         "A los cuatro años.",
+                         "A los cinco años.",
+                         "A los diez años."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 15.1.a) fija en cuatro años el plazo de prescripción del derecho de la Hacienda Pública estatal a reconocer o liquidar créditos a su favor."
+    },
+    {
+        "id":  6005,
+        "bloque":  "Ley 47/2003 (General Presupuestaria)",
+        "pregunta":  "Según el artículo 26 de la Ley 47/2003, ¿por qué principios se rige la programación presupuestaria del sector público estatal?",
+        "opciones":  [
+                         "Estabilidad presupuestaria, sostenibilidad financiera, plurianualidad, transparencia, eficiencia en la asignación.",
+                         "Unidad de caja, centralización de fondos y anualidad estricta sin posibilidad de prórroga.",
+                         "Autonomía financiera absoluta de cada Ministerio respecto del Ministerio de Hacienda.",
+                         "Confidencialidad, reserva presupuestaria y exclusión del control parlamentario."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 26.1 establece que la programación presupuestaria se rige por los principios de estabilidad presupuestaria, sostenibilidad financiera, plurianualidad, transparencia, eficiencia, responsabilidad y lealtad institucional."
+    },
+    {
+        "id":  6006,
+        "bloque":  "Ley 47/2003 (General Presupuestaria)",
+        "pregunta":  "De acuerdo con el artículo 27 de la Ley 47/2003, los créditos presupuestarios de la Administración General del Estado con presupuesto limitativo:",
+        "opciones":  [
+                         "Se destinarán exclusivamente a la finalidad específica para la que hayan sid, modificaciones.",
+                         "Podrán destinarse libremente a cualquier finalidad siempre que exista disponibilidad de tesorería.",
+                         "Solo vinculan a nivel de sección presupuestaria, sin mayor especificación.",
+                         "Pueden reasignarse discrecionalmente por cada centro gestor sin necesidad de modificación presupuestaria."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 27.2 establece que los créditos con presupuesto limitativo se destinarán exclusivamente a la finalidad específica para la que hayan sido autorizados."
+    },
+    {
+        "id":  6007,
+        "bloque":  "Ley 47/2003 (General Presupuestaria)",
+        "pregunta":  "Según el artículo 37 de la Ley 47/2003, ¿antes de qué fecha debe remitirse a las Cortes Generales el proyecto de Ley de Presupuestos Generales del Estado?",
+        "opciones":  [
+                         "Antes del 1 de octubre del año anterior al que se refiera.",
+                         "Antes del 31 de diciembre del ejercicio en curso.",
+                         "Antes del 1 de enero del ejercicio al que se refiera.",
+                         "Antes del 30 de junio del año anterior al que se refiera."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 37.1 dispone que el proyecto de Ley de Presupuestos Generales del Estado se remitirá a las Cortes Generales antes del día 1 de octubre del año anterior al que se refiera."
+    },
+    {
+        "id":  6008,
+        "bloque":  "Ley 47/2003 (General Presupuestaria)",
+        "pregunta":  "Conforme al artículo 46 de la Ley 47/2003, los actos administrativos y disposiciones generales de rango inferior a ley que incumplan el límite de los créditos autorizados en los estados de gastos:",
+        "opciones":  [
+                         "Serán nulos de pleno derecho, sin perjuicio de las responsabilidades que procedan.",
+                         "Serán simplemente anulables y subsanables mediante convalidación posterior.",
+                         "Producirán plenos efectos si son ratificados por el Consejo de Ministros.",
+                         "Quedarán en suspenso hasta la siguiente Ley de Presupuestos."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 46 establece que serán nulos de pleno derecho los actos administrativos y disposiciones generales con rango inferior a ley que incumplan la limitación de los créditos para gastos, sin perjuicio de las responsabilidades reguladas en el título VII."
+    },
+    {
+        "id":  6009,
+        "bloque":  "Ley 47/2003 (General Presupuestaria)",
+        "pregunta":  "Según el artículo 47 de la Ley 47/2003, en los compromisos de gasto de carácter plurianual, ¿qué porcentaje máximo del crédito inicial puede imputarse al ejercicio inmediato siguiente a aquel en que se autorizó el compromiso?",
+        "opciones":  [
+                         "El 70 por ciento.",
+                         "El 50 por ciento.",
+                         "El 60 por ciento.",
+                         "El 90 por ciento."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 47.2 fija los porcentajes máximos aplicables en el ejercicio inmediato siguiente (70%), el segundo ejercicio (60%) y los ejercicios tercero y cuarto (50%)."
+    },
+    {
+        "id":  6010,
+        "bloque":  "Ley 47/2003 (General Presupuestaria)",
+        "pregunta":  "De acuerdo con el artículo 50 de la Ley 47/2003, ¿qué porcentaje del total de gastos para operaciones no financieras constituye, con carácter general, la dotación del Fondo de Contingencia de ejecución presupuestaria?",
+        "opciones":  [
+                         "El 2 por ciento.",
+                         "El 5 por ciento.",
+                         "El 1 por ciento.",
+                         "El 10 por ciento."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 50.1 dispone que el Fondo de Contingencia se dotará por importe del dos por ciento del total de gastos para operaciones no financieras, con las exclusiones que el propio precepto señala."
+    },
+    {
+        "id":  6011,
+        "bloque":  "Ley 47/2003 (General Presupuestaria)",
+        "pregunta":  "Según el artículo 58 de la Ley 47/2003, las incorporaciones de crédito que afecten al presupuesto del Estado se financiarán:",
+        "opciones":  [
+                         "Mediante baja en el Fondo de Contingencia o con baja en otros créditos de operaciones no financieras.",
+                         "Exclusivamente con cargo a nuevos ingresos tributarios extraordinarios.",
+                         "Mediante emisión de deuda pública a corto plazo sin necesidad de autorización.",
+                         "Con cargo al remanente de tesorería de las comunidades autónomas."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 58 establece que las incorporaciones de crédito en el presupuesto del Estado se financiarán mediante baja en el Fondo de Contingencia o con baja en otros créditos de operaciones no financieras."
+    },
+    {
+        "id":  6012,
+        "bloque":  "Ley 47/2003 (General Presupuestaria)",
+        "pregunta":  "Conforme al artículo 64 de la Ley 47/2003, las sociedades mercantiles estatales y las entidades públicas empresariales deben elaborar:",
+        "opciones":  [
+                         "Un presupuesto de explotación, que se integrarán en los Presupuestos Generales del Estado.",
+                         "Únicamente una memoria anual de actividades sin contenido económico.",
+                         "Un presupuesto limitativo idéntico al de los organismos autónomos.",
+                         "Un plan de auditoría interna en sustitución del presupuesto de explotación."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 64.1 obliga a las sociedades mercantiles estatales y entidades públicas empresariales a elaborar un presupuesto de explotación y otro de capital, integrados en los Presupuestos Generales del Estado."
+    },
+    {
+        "id":  6013,
+        "bloque":  "Ley 47/2003 (General Presupuestaria)",
+        "pregunta":  "Según el artículo 73 de la Ley 47/2003, ¿cuáles son las fases del procedimiento de gestión del Presupuesto de gastos del Estado?",
+        "opciones":  [
+                         "Aprobación del gasto, compromiso de gasto, reconocimiento de la obligación, ordenación del pago y pago material.",
+                         "Presupuestación, licitación, adjudicación, ejecución y liquidación.",
+                         "Autorización, disposición, intervención y fiscalización previa exclusivamente.",
+                         "Iniciativa, instrucción, propuesta y resolución."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 73.1 enumera como fases de la gestión del gasto la aprobación, el compromiso de gasto, el reconocimiento de la obligación, la ordenación del pago y el pago material."
+    },
+    {
+        "id":  6014,
+        "bloque":  "Ley 47/2003 (General Presupuestaria)",
+        "pregunta":  "Entre los fines de la contabilidad del sector público estatal enumerados en el artículo 120 de la Ley 47/2003 se encuentra:",
+        "opciones":  [
+                         "Mostrar la ejecución de los presupuestos y poner de manifiesto los resultados presupuestarios.",
+                         "Sustituir a la función interventora en todos los actos de gestión económica.",
+                         "Fijar el tipo de interés legal del dinero aplicable a la Hacienda Pública.",
+                         "Determinar la política monetaria del Banco de España."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 120.1 señala como uno de los fines de la contabilidad mostrar la ejecución de los presupuestos, poniendo de manifiesto los resultados presupuestarios."
+    },
+    {
+        "id":  6015,
+        "bloque":  "Ley 47/2003 (General Presupuestaria)",
+        "pregunta":  "Conforme al artículo 128 de la Ley 47/2003, las cuentas anuales de las entidades que deben aplicar los principios contables públicos comprenderán, entre otros documentos:",
+        "opciones":  [
+                         "El balance, la cuenta del resultad, el estad, el estad, el estad, memoria.",
+                         "Únicamente el balance y la cuenta de pérdidas y ganancias, sin memoria explicativa.",
+                         "El informe de fiscalización previa y el acta de arqueo de caja.",
+                         "El plan de auditorías y el informe de control financiero permanente."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 128.1 detalla que las cuentas anuales comprenderán el balance, la cuenta del resultado económico-patrimonial, el estado de cambios en el patrimonio neto, el estado de flujos de efectivo, el estado de liquidación del presupuesto y la memoria, formando todos ellos una unidad."
+    },
+    {
+        "id":  6016,
+        "bloque":  "Ley 47/2003 (General Presupuestaria)",
+        "pregunta":  "Según el artículo 131 de la Ley 47/2003, ¿antes de qué fecha debe remitirse al Tribunal de Cuentas la Cuenta General del Estado de cada año?",
+        "opciones":  [
+                         "Antes del 31 de octubre del año siguiente al que se refiera.",
+                         "Antes del 30 de junio del año siguiente al que se refiera.",
+                         "Antes del 31 de diciembre del propio ejercicio.",
+                         "Antes del 1 de marzo del año siguiente al que se refiera."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 131.1 establece que la Cuenta General del Estado se elevará al Gobierno para su remisión al Tribunal de Cuentas antes del día 31 de octubre del año siguiente al que se refiera."
+    },
+    {
+        "id":  6017,
+        "bloque":  "Ley 47/2003 (General Presupuestaria)",
+        "pregunta":  "De acuerdo con el artículo 148 de la Ley 47/2003, ¿cuál es el objeto de la función interventora?",
+        "opciones":  [
+                         "Controlar, antes de que sean aprobados, los actos del sector públic, así com, ellos.",
+                         "Elaborar el Plan General de Contabilidad Pública y sus normas de desarrollo.",
+                         "Aprobar anualmente los Presupuestos Generales del Estado en sustitución de las Cortes Generales.",
+                         "Fijar el importe de las sanciones en materia de responsabilidad patrimonial."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 148 define la función interventora como el control, previo a su aprobación, de los actos que den lugar al reconocimiento de derechos o a la realización de gastos, así como de los ingresos y pagos derivados de ellos."
+    },
+    {
+        "id":  6018,
+        "bloque":  "Ley 47/2003 (General Presupuestaria)",
+        "pregunta":  "Según el artículo 154 de la Ley 47/2003, cuando la Intervención, al fiscalizar, se manifiesta en desacuerdo con el contenido de un acto o con el procedimiento seguido para su adopción:",
+        "opciones":  [
+                         "Debe formular su repar, citand, l, solvente.",
+                         "Debe limitarse a una observación verbal que no tiene efectos suspensivos.",
+                         "Debe elevar directamente el expediente al Tribunal de Cuentas sin más trámite.",
+                         "Debe aprobar el expediente condicionado al pago de una sanción económica."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 154.1 dispone que la Intervención debe formular sus reparos por escrito, con cita de los preceptos legales en los que se sustente su criterio, suspendiéndose la tramitación del expediente hasta que se solvente."
+    },
+    {
+        "id":  6019,
+        "bloque":  "Ley 47/2003 (General Presupuestaria)",
+        "pregunta":  "Conforme al artículo 162 de la Ley 47/2003, la auditoría pública consiste en:",
+        "opciones":  [
+                         "La verificación, realizada con posterioridad, de la actividad económico-financiera del sector público estatal mediante procedimientos de revisión selectivos.",
+                         "El control previo y simultáneo de todos los actos de gestión económica, sustituyendo a la función interventora en todo caso.",
+                         "La fiscalización parlamentaria directa de los presupuestos anuales.",
+                         "La emisión de informes vinculantes sobre política fiscal por el Banco de España."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 162 define la auditoría pública como la verificación realizada con posterioridad y de forma sistemática de la actividad económico-financiera del sector público estatal, mediante procedimientos de revisión selectivos."
+    },
+    {
+        "id":  6020,
+        "bloque":  "Ley 47/2003 (General Presupuestaria)",
+        "pregunta":  "Según el artículo 177 de la Ley 47/2003, constituye una de las infracciones que pueden generar responsabilidad patrimonial:",
+        "opciones":  [
+                         "Comprometer gastos, liquidar obligaciones y ordenar pagos sin crédit, ley.",
+                         "Presentar con retraso inferior a un mes la memoria anual de un organismo autónomo.",
+                         "No asistir a una reunión de la Comisión de Políticas de Gasto.",
+                         "Proponer una modificación presupuestaria que finalmente no sea aprobada."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 177.1.c) tipifica como infracción comprometer gastos, liquidar obligaciones y ordenar pagos sin crédito suficiente o con infracción de la ley presupuestaria."
+    },
+    {
+        "id":  6101,
+        "bloque":  "Canal Ético Adif",
+        "pregunta":  "Según la Declaración Institucional de Lucha contra el Fraude, además de comunicar al Servicio Nacional de Coordinación Antifraude (SNCA), ¿mediante qué instrumento puede notificarse internamente un caso de fraude en Adif?",
+        "opciones":  [
+                         "Mediante un escrito dirigido directamente al Consejo de Administración de Adif.",
+                         "A través del Canal Ético, de acceso tanto externo como interno.",
+                         "Exclusivamente mediante denuncia ante la Inspección de Trabajo y Seguridad Social.",
+                         "Mediante comunicación verbal ante el Comité de Empresa correspondiente."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El documento señala que Adif cuenta con procedimientos para notificar los casos de fraude, tanto dentro de la propia entidad, mediante un Canal Ético de acceso externo e interno, como al Servicio Nacional de Coordinación Antifraude (SNCA)."
+    },
+    {
+        "id":  6102,
+        "bloque":  "Canal Ético Adif",
+        "pregunta":  "¿Qué norma regula la protección de las personas que comunican irregularidades a través del Canal Ético de Adif?",
+        "opciones":  [
+                         "La Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales.",
+                         "La Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno.",
+                         "La Le, de 20 de febrero, reguladora de la protección de las personas que informen sobre infracciones normativas y de lucha contra la corrupción.",
+                         "La Ley 7/2007, del Estatuto Básico del Empleado Público."
+                     ],
+        "correcta":  2,
+        "explicacion":  "La Declaración Institucional indica que cualquier notificación se gestionará de conformidad con la Ley 2/2023, de 20 de febrero, reguladora de la protección de las personas que informen sobre infracciones normativas y de lucha contra la corrupción, protegiendo al personal informante frente a represalias."
+    },
+    {
+        "id":  6103,
+        "bloque":  "Canal Ético Adif",
+        "pregunta":  "¿Con qué certificación relacionada con la prevención del soborno cuenta Adif según la Declaración Institucional de Lucha contra el Fraude?",
+        "opciones":  [
+                         "ISO 9001, de Sistemas de Gestión de la Calidad.",
+                         "ISO 37001, del sistema de gestión para prevenir el soborno.",
+                         "ISO 27001, de Seguridad de la Información.",
+                         "ISO 14001, de Gestión Ambiental."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El texto indica que Adif cuenta con la certificación ISO 37001 del sistema de gestión para prevenir el soborno en la entidad, en el marco del Sistema de Gestión de Cumplimiento Normativo y Antisoborno."
+    },
+    {
+        "id":  6104,
+        "bloque":  "Canal Ético Adif",
+        "pregunta":  "¿Cuáles son las garantías que Adif asegura respecto de las comunicaciones recibidas por el Canal Ético, según el Código Ético y de Conducta?",
+        "opciones":  [
+                         "Confidencialidad, no represalia y principio de contradicción.",
+                         "Gratuidad, celeridad procesal y publicidad de las actuaciones.",
+                         "Anonimato absoluto, indemnización económica y recurso judicial directo.",
+                         "Transparencia total, publicación de resultados y auditoría externa obligatoria."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El Código Ético y de Conducta enumera tres garantías del Canal Ético: la confidencialidad de los datos del comunicante, la no adopción de represalias contra quien comunique de buena fe, y el principio de contradicción, que ampara la presunción de inocencia y el derecho a la defensa de la persona investigada."
+    },
+    {
+        "id":  6105,
+        "bloque":  "Canal Ético Adif",
+        "pregunta":  "¿A qué órgano corresponde la gestión del Canal Ético de Adif?",
+        "opciones":  [
+                         "Al Comité de Ética y Cumplimiento.",
+                         "Al Consejo de Administración de Adif.",
+                         "Al Área de Cumplimiento Normativo.",
+                         "A la Dirección de Auditoría Interna."
+                     ],
+        "correcta":  2,
+        "explicacion":  "El Código Ético y de Conducta establece expresamente que la gestión del Canal Ético es competencia del Área de Cumplimiento Normativo."
+    },
+    {
+        "id":  6106,
+        "bloque":  "Canal Ético Adif",
+        "pregunta":  "¿De qué forma pueden realizarse las comunicaciones a través del Canal Ético de Adif?",
+        "opciones":  [
+                         "Únicamente de forma nominativa, identificando siempre al comunicante.",
+                         "Únicamente de forma anónima, sin posibilidad alguna de identificación.",
+                         "Mediante el formulario habilitado al efecto, pudiendo ser nominativas o anónimas.",
+                         "Solo mediante llamada telefónica directa al Área de Cumplimiento Normativo."
+                     ],
+        "correcta":  2,
+        "explicacion":  "El Código Ético y de Conducta señala que las comunicaciones realizadas a través del Canal Ético deberán llevarse a cabo mediante el formulario habilitado para ello y podrán ser nominativas o anónimas."
+    },
+    {
+        "id":  6107,
+        "bloque":  "Canal Ético Adif",
+        "pregunta":  "¿Desde qué herramienta corporativa es accesible el Canal Ético de Adif, conforme al Código Ético y de Conducta?",
+        "opciones":  [
+                         "Desde la intranet corporativa denominada Inicia.",
+                         "Únicamente desde la página web pública de Adif.",
+                         "Desde una aplicación móvil independiente de mensajería anónima.",
+                         "Desde el portal de empleo público del Estado."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El texto indica que Adif cuenta con un Canal Ético, accesible desde Inicia, mediante el cual se pueden comunicar posibles incumplimientos del Código, la normativa interna o la legislación aplicable."
+    },
+    {
+        "id":  6108,
+        "bloque":  "Canal Ético Adif",
+        "pregunta":  "¿Qué órgano es el máximo responsable de valorar las notificaciones recibidas sobre presuntos incumplimientos del Código Ético y de Conducta, especialmente en materia de corrupción y fraude?",
+        "opciones":  [
+                         "El Área de Cumplimiento Normativo.",
+                         "El Comité de Ética y Cumplimiento.",
+                         "El Consejo de Administración de Adif.",
+                         "La Dirección de Auditoría Interna."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El Código Ético y de Conducta establece que el Comité de Ética y Cumplimiento será el máximo responsable de valorar las notificaciones recibidas sobre presuntos incumplimientos del Código, especialmente las relacionadas con corrupción y fraude."
+    },
+    {
+        "id":  6109,
+        "bloque":  "Canal Ético Adif",
+        "pregunta":  "Cuando el Comité de Ética y Cumplimiento considera necesario investigar una notificación de presunto incumplimiento, ¿a quién puede derivar dicha investigación?",
+        "opciones":  [
+                         "Únicamente al propio Comité, que investigará en todos los casos sin poder delegar.",
+                         "A la Dirección de Auditoría Interna o a un tercero.",
+                         "Exclusivamente a la autoridad judicial penal.",
+                         "Al superior jerárquico directo de la persona investigada."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El Código Ético y de Conducta señala que el Comité, en su caso, derivará las notificaciones a la Dirección de Auditoría Interna, o a un tercero, para su investigación."
+    },
+    {
+        "id":  6110,
+        "bloque":  "Canal Ético Adif",
+        "pregunta":  "¿Qué implica el principio de contradicción como garantía del Canal Ético de Adif?",
+        "opciones":  [
+                         "La posibilidad de que cualquier empleado impugne públicamente las conclusiones del Comité.",
+                         "La presunción de inocencia de las personas investigadas y su derecho al honor, a la intimidad y a la defensa.",
+                         "El derecho del denunciante a recibir una compensación económica por su comunicación.",
+                         "La obligación de publicar en la intranet el resultado de todas las investigaciones."
+                     ],
+        "correcta":  1,
+        "explicacion":  "Adif garantiza mediante el principio de contradicción la presunción de inocencia de las personas investigadas en el curso de la investigación, así como su derecho al honor, a la intimidad, a la defensa y a la presunción de inocencia."
+    },
+    {
+        "id":  6111,
+        "bloque":  "Canal Ético Adif",
+        "pregunta":  "¿En qué fecha se implementó originalmente la Política Corporativa de Lucha contra el Fraude, la Corrupción y el Soborno de Adif y Adif Alta Velocidad?",
+        "opciones":  [
+                         "28 de octubre de 2024. (según regulación vigente).",
+                         "20 de febrero de 2023. (según regulación vigente).",
+                         "27 de septiembre de 2018.",
+                         "31 de octubre de 2003. (según regulación vigente)."
+                     ],
+        "correcta":  2,
+        "explicacion":  "El texto indica que en fecha 27 de septiembre de 2018 se implementó la Política Corporativa de lucha contra el fraude, tras su aprobación por acuerdo del Consejo de Administración de ambas entidades."
+    },
+    {
+        "id":  6112,
+        "bloque":  "Canal Ético Adif",
+        "pregunta":  "¿Qué estándar internacional motivó la actualización de la Política Corporativa de Lucha contra el Fraude, la Corrupción y el Soborno de Adif?",
+        "opciones":  [
+                         "UNE-ISO 37001, Sistema de Gestión Antisoborno.",
+                         "ISO 9001, Sistema de Gestión de la Calidad.",
+                         "UNE-ISO 26000, sobre Responsabilidad Social.",
+                         "ISO 45001, sobre Seguridad y Salud en el Trabajo."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El documento señala que fue necesario actualizar la Política Corporativa para adecuarla a los cambios operados en la organización, así como al estándar internacional UNE-ISO 37001, Sistema de Gestión Antisoborno."
+    },
+    {
+        "id":  6113,
+        "bloque":  "Canal Ético Adif",
+        "pregunta":  "¿Cómo define la Política Corporativa de Lucha contra el Fraude, la Corrupción y el Soborno el fraude interno?",
+        "opciones":  [
+                         "El realizado por un tercero, como un cliente o proveedor, contra la entidad.",
+                         "El llevado a cabo por un miembro de la Entidad.",
+                         "Cualquier acto fraudulento cometido fuera del territorio español.",
+                         "Toda irregularidad que sea detectada por la Dirección de Auditoría Interna."
+                     ],
+        "correcta":  1,
+        "explicacion":  "La Política distingue entre fraude interno, llevado a cabo por un miembro de la Entidad, y fraude externo, realizado por un tercero contra la entidad o con la colaboración del personal de Adif."
+    },
+    {
+        "id":  6114,
+        "bloque":  "Canal Ético Adif",
+        "pregunta":  "Conforme al Código Penal español, ¿cómo se denomina el soborno cuando la persona que lo solicita o recibe ostenta un cargo o desarrolla una función pública?",
+        "opciones":  [
+                         "Corrupción en los negocios.",
+                         "Cohecho.",
+                         "Prevaricación.",
+                         "Malversación de caudales públicos."
+                     ],
+        "correcta":  1,
+        "explicacion":  "La Política Corporativa explica que el soborno será público cuando la persona que lo solicite o reciba ostente un cargo o desarrolle una función pública, denominándose en el ordenamiento jurídico español cohecho, delito tipificado en los artículos 419 a 427 bis del Código Penal."
+    },
+    {
+        "id":  6115,
+        "bloque":  "Canal Ético Adif",
+        "pregunta":  "¿Qué delito tipifican los artículos 286 bis a 286 quater del Código Penal en relación con el soborno privado?",
+        "opciones":  [
+                         "Cohecho.",
+                         "Corrupción en los negocios.",
+                         "Tráfico de influencias.",
+                         "Delito fiscal."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El texto indica que el soborno será privado cuando quien lo solicite o reciba sea directivo, administrador, empleado o colaborador de una empresa mercantil, constituyendo un delito de corrupción en los negocios recogido en los artículos 286 bis a 286 quater del Código Penal."
+    },
+    {
+        "id":  6116,
+        "bloque":  "Canal Ético Adif",
+        "pregunta":  "Según la Política Corporativa de Lucha contra el Fraude, ¿qué diferencia al soborno activo del soborno pasivo?",
+        "opciones":  [
+                         "El soborno activo es siempre de naturaleza pública y el pasivo siempre de naturaleza privada.",
+                         "El soborno activo consiste en la promesa, ofrecimiento o entrega del beneficio, mientras que el pasivo consiste en su solicitud o aceptación.",
+                         "El soborno activo solo puede cometerlo un funcionario público en el ejercicio de su cargo.",
+                         "No existe diferencia jurídica alguna entre ambos términos."
+                     ],
+        "correcta":  1,
+        "explicacion":  "La Política define el soborno activo como la promesa, el ofrecimiento, la entrega o puesta a disposición de un beneficio no justificado, y el soborno pasivo como la solicitud, aceptación o recepción de dicho beneficio a cambio de una actuación contraria a los deberes de quien se beneficia."
+    },
+    {
+        "id":  6117,
+        "bloque":  "Canal Ético Adif",
+        "pregunta":  "¿Qué documentos cita expresamente la Política Corporativa de Lucha contra el Fraude como relacionados con ella, además del propio Código Ético y de Conducta?",
+        "opciones":  [
+                         "Solo el Reglamento del Consejo de Administración de Adif.",
+                         "El Procedimient, la Política sobre Prevención, el Procedimient, irregularidades.",
+                         "Únicamente el Manual del Sistema de Gestión de Cumplimiento Normativo.",
+                         "El Estatuto de los Trabajadores y el Convenio Colectivo de Adif."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El apartado sobre políticas y procedimientos relacionados enumera el Código Ético y de Conducta, el Procedimiento de Gestión del Riesgo de Fraude, la Política sobre Prevención y Gestión de Conflicto de Interés, el Procedimiento de Gestión del Canal Ético y la Política de protección al informante de irregularidades."
+    },
+    {
+        "id":  6118,
+        "bloque":  "Canal Ético Adif",
+        "pregunta":  "¿Cuáles son los tres valores corporativos de Adif recogidos en el Código Ético y de Conducta?",
+        "opciones":  [
+                         "Profesionalidad, Integridad y Servicio.",
+                         "Innovación, Sostenibilidad y Liderazgo.",
+                         "Eficiencia, Calidad y Puntualidad.",
+                         "Transparencia, Seguridad y Competitividad."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El Código Ético y de Conducta identifica como valores de Adif la Profesionalidad, la Integridad y el Servicio, definiéndolos como el compromiso, rigor y vocación de servicio a la sociedad que deben orientar la actuación de las personas de la organización."
+    },
+    {
+        "id":  6119,
+        "bloque":  "Canal Ético Adif",
+        "pregunta":  "¿Cuál de los siguientes es uno de los once compromisos de conducta recogidos en el Código Ético y de Conducta de Adif?",
+        "opciones":  [
+                         "Fidelización de clientes mediante programas comerciales de puntos.",
+                         "Lucha contra el fraude.",
+                         "Maximización del beneficio económico anual de la entidad.",
+                         "Expansión internacional de la red ferroviaria de alta velocidad."
+                     ],
+        "correcta":  1,
+        "explicacion":  "Entre los once compromisos de conducta del Código Ético y de Conducta figura la Lucha contra el fraude, mediante el cual las personas sujetas se comprometen a oponerse a todo tipo de fraude y corrupción y a comunicar cualquier indicio de fraude por las vías habilitadas."
+    },
+    {
+        "id":  6120,
+        "bloque":  "Canal Ético Adif",
+        "pregunta":  "Si un empleado de Adif recibe instrucciones de un superior jerárquico para incumplir el Código Ético y de Conducta, ¿qué establece el propio Código al respecto?",
+        "opciones":  [
+                         "Que dichas instrucciones deben cumplirse siempre que procedan de un superior jerárquico.",
+                         "Que actuar por instrucciones de un superior no justificará nunca el incumplimiento del Código.",
+                         "Que el empleado queda automáticamente exento de cualquier responsabilidad.",
+                         "Que el asunto debe resolverse exclusivamente por vía judicial, sin intervención del Comité de Ética."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El Código Ético y de Conducta señala expresamente que actuar por instrucciones de un superior, o en potencial beneficio de Adif, no justificará nunca el incumplimiento del Código, y que ningún empleado está autorizado a solicitar a otro que lo incumpla."
+    },
+    {
+        "id":  6201,
+        "bloque":  "Ley 19/2013 (Transparencia y Buen Gobierno)",
+        "pregunta":  "Según el artículo 1 de la Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno, ¿cuál es su objeto?",
+        "opciones":  [
+                         "Ampliar, regular y garantizar el derecho de acceso a la información y establecer las obligaciones de buen gobierno de los responsables públicos.",
+                         "Regular exclusivamente el régimen sancionador de los altos cargos de la Administración General del Estado.",
+                         "Crear un registro único de asociaciones y fundaciones sin ánimo de lucro.",
+                         "Establecer el procedimiento administrativo común aplicable a todas las Administraciones Públicas."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 1 define el objeto de la ley: ampliar y reforzar la transparencia, garantizar el acceso a la información y establecer las obligaciones de buen gobierno de los responsables públicos."
+    },
+    {
+        "id":  6202,
+        "bloque":  "Ley 19/2013 (Transparencia y Buen Gobierno)",
+        "pregunta":  "De acuerdo con el artículo 2 de la Ley 19/2013, ¿a partir de qué porcentaje de participación directa o indirecta en su capital social quedan sujetas las sociedades mercantiles al ámbito de aplicación del título I de la ley?",
+        "opciones":  [
+                         "Superior al 50 por 100.",
+                         "Superior al 25 por 100.",
+                         "Igual o superior al 33 por 100.",
+                         "Superior al 75 por 100."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 2.1.g) incluye en el ámbito de aplicación a las sociedades mercantiles en cuyo capital social la participación directa o indirecta de las entidades previstas en dicho artículo sea superior al 50 por 100."
+    },
+    {
+        "id":  6203,
+        "bloque":  "Ley 19/2013 (Transparencia y Buen Gobierno)",
+        "pregunta":  "Según el artículo 3 de la Ley 19/2013, las disposiciones sobre publicidad activa (capítulo II del título I) son también aplicables a:",
+        "opciones":  [
+                         "Los partidos políticos, organizaciones sindicales y organizaciones empresariales.",
+                         "Únicamente a los medios de comunicación de titularidad privada.",
+                         "A las personas físicas que ejerzan una profesión liberal sin ánimo de lucro.",
+                         "A los sindicatos únicamente cuando reciban subvención superior a 1.000.000 de euros."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 3.a) extiende las obligaciones de publicidad activa a los partidos políticos, organizaciones sindicales y organizaciones empresariales."
+    },
+    {
+        "id":  6204,
+        "bloque":  "Ley 19/2013 (Transparencia y Buen Gobierno)",
+        "pregunta":  "Conforme al artículo 5 de la Ley 19/2013, cuando la información sujeta a publicidad activa contuviera datos especialmente protegidos:",
+        "opciones":  [
+                         "La publicidad solo se llevará a cabo previa disociación de dichos datos.",
+                         "Deberá publicarse íntegra sin excepción alguna.",
+                         "No podrá publicarse ninguna información relacionada con el órgano afectado.",
+                         "Se requerirá siempre autorización previa del Congreso de los Diputados."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 5.3 establece que cuando la información contuviera datos especialmente protegidos, la publicidad solo se llevará a cabo previa disociación de los mismos."
+    },
+    {
+        "id":  6205,
+        "bloque":  "Ley 19/2013 (Transparencia y Buen Gobierno)",
+        "pregunta":  "Según el artículo 6 de la Ley 19/2013, dentro de la información institucional, organizativa y de planificación, los sujetos obligados deben publicar, entre otros elementos:",
+        "opciones":  [
+                         "Un organigrama actualizado que identifique a los responsables de los distintos órganos y su perfil y trayectoria profesional.",
+                         "El listado nominal de todos los empleados públicos con su domicilio particular.",
+                         "Las actas íntegras de todas las reuniones internas del órgano, sin excepción.",
+                         "Los datos bancarios personales de los altos cargos."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 6.1 exige incluir un organigrama actualizado que identifique a los responsables de los diferentes órganos y su perfil y trayectoria profesional."
+    },
+    {
+        "id":  6206,
+        "bloque":  "Ley 19/2013 (Transparencia y Buen Gobierno)",
+        "pregunta":  "Conforme al artículo 8 de la Ley 19/2013, respecto de la información económica, presupuestaria y estadística, los sujetos obligados deben publicar, entre otra información:",
+        "opciones":  [
+                         "Todos los contratos, con indicación del objeto, duración, importe de licitación, procedimiento utilizado e identidad del adjudicatario.",
+                         "Únicamente los contratos cuyo importe supere los diez millones de euros.",
+                         "Los contratos, pero sin indicar la identidad del adjudicatario, por motivos de protección de datos.",
+                         "Solo los contratos financiados con fondos propios, excluyendo los financiados con fondos europeos."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 8.1.a) obliga a publicar todos los contratos, con su objeto, duración, importe de licitación y adjudicación, procedimiento e identidad del adjudicatario, entre otros datos."
+    },
+    {
+        "id":  6207,
+        "bloque":  "Ley 19/2013 (Transparencia y Buen Gobierno)",
+        "pregunta":  "Según el artículo 9 de la Ley 19/2013, ¿qué órgano controla el cumplimiento por la Administración General del Estado de las obligaciones de publicidad activa?",
+        "opciones":  [
+                         "El Consejo de Transparencia y Buen Gobierno.",
+                         "El Tribunal de Cuentas exclusivamente.",
+                         "La Agencia Española de Protección de Datos.",
+                         "El Defensor del Pueblo con carácter vinculante."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 9.1 atribuye al Consejo de Transparencia y Buen Gobierno el control del cumplimiento por la Administración General del Estado de las obligaciones de publicidad activa."
+    },
+    {
+        "id":  6208,
+        "bloque":  "Ley 19/2013 (Transparencia y Buen Gobierno)",
+        "pregunta":  "De acuerdo con los artículos 12 y 13 de la Ley 19/2013, se entiende por «información pública»:",
+        "opciones":  [
+                         "Los contenidos, cualquiera que sea su format, que obren en poder de los sujetos incluidos en el ámbit, funciones.",
+                         "Únicamente los documentos que hayan sido objeto de publicación oficial en el Boletín Oficial del Estado.",
+                         "Exclusivamente los expedientes administrativos ya finalizados y archivados.",
+                         "Solo la información que las Administraciones Públicas decidan voluntariamente hacer pública."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 13 define la información pública como los contenidos o documentos que obren en poder de los sujetos obligados y hayan sido elaborados o adquiridos en el ejercicio de sus funciones."
+    },
+    {
+        "id":  6209,
+        "bloque":  "Ley 19/2013 (Transparencia y Buen Gobierno)",
+        "pregunta":  "Según el artículo 14 de la Ley 19/2013, el derecho de acceso a la información pública podrá ser limitado, entre otros supuestos, cuando acceder a la información suponga un perjuicio para:",
+        "opciones":  [
+                         "La seguridad nacional, la defensa o la seguridad pública, entre otros bienes jurídicos protegidos.",
+                         "Los intereses puramente personales del funcionario que tramita la solicitud.",
+                         "La comodidad administrativa del órgano requerido.",
+                         "La reputación de un partido político determinado."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 14.1 enumera límites al derecho de acceso, entre ellos la seguridad nacional, la defensa y la seguridad pública."
+    },
+    {
+        "id":  6210,
+        "bloque":  "Ley 19/2013 (Transparencia y Buen Gobierno)",
+        "pregunta":  "Conforme al artículo 15 de la Ley 19/2013, si la información solicitada contuviera datos personales que revelen la ideología, afiliación sindical, religión o creencias, el acceso:",
+        "opciones":  [
+                         "Sol, salv, anterioridad.",
+                         "Se concederá siempre automáticamente al tratarse de información pública.",
+                         "Se denegará en todo caso sin excepción posible.",
+                         "Corresponde autorizarlo únicamente al Consejo de Ministros."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 15.1 exige el consentimiento expreso y por escrito del afectado para acceder a este tipo de datos especialmente protegidos, salvo que ya los hubiera hecho manifiestamente públicos."
+    },
+    {
+        "id":  6211,
+        "bloque":  "Ley 19/2013 (Transparencia y Buen Gobierno)",
+        "pregunta":  "Según el artículo 16 de la Ley 19/2013, cuando la aplicación de alguno de los límites al derecho de acceso no afecte a la totalidad de la información solicitada:",
+        "opciones":  [
+                         "Se concederá el acceso parcial, previa omisión de la información afectada por el límite, salvo que ello resulte en una información distorsionada o carente de sentido.",
+                         "Se denegará la totalidad de la solicitud sin posibilidad de acceso parcial.",
+                         "Se remitirá el expediente completo sin ningún tipo de disociación de datos.",
+                         "Se exigirá al solicitante que renuncie a la parte de la información afectada por el límite antes de tramitar la solicitud."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 16 regula el acceso parcial, concediéndolo previa omisión de la información afectada por el límite, salvo que resulte una información distorsionada o carente de sentido."
+    },
+    {
+        "id":  6212,
+        "bloque":  "Ley 19/2013 (Transparencia y Buen Gobierno)",
+        "pregunta":  "De acuerdo con el artículo 17 de la Ley 19/2013, respecto de la solicitud de acceso a la información pública:",
+        "opciones":  [
+                         "El solicitante no está obligado a motivar su solicitud, aunque puede exponer los motivos que serán tenidos en cuenta al resolver.",
+                         "Es obligatorio motivar la solicitud, so pena de inadmisión automática.",
+                         "Solo pueden presentar solicitudes las personas con nacionalidad española.",
+                         "La solicitud debe presentarse necesariamente en papel, no siendo válida la vía electrónica."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 17.3 dispone que el solicitante no está obligado a motivar su solicitud, si bien puede exponer los motivos que podrán tenerse en cuenta al resolver."
+    },
+    {
+        "id":  6213,
+        "bloque":  "Ley 19/2013 (Transparencia y Buen Gobierno)",
+        "pregunta":  "Según el artículo 18 de la Ley 19/2013, es causa de inadmisión de una solicitud de acceso a la información pública:",
+        "opciones":  [
+                         "Que se refiera a información que esté en curso de elaboración o de publicación general.",
+                         "Que la solicitud haya sido presentada por una persona jurídica.",
+                         "Que la información solicitada tenga más de un año de antigüedad.",
+                         "Que el solicitante no resida en el municipio donde se ubica el órgano competente."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 18.1.a) prevé la inadmisión de solicitudes referidas a información en curso de elaboración o de publicación general."
+    },
+    {
+        "id":  6214,
+        "bloque":  "Ley 19/2013 (Transparencia y Buen Gobierno)",
+        "pregunta":  "Conforme al artículo 20 de la Ley 19/2013, la resolución que conceda o deniegue el acceso a la información deberá notificarse en el plazo máximo de:",
+        "opciones":  [
+                         "Un mes desde la recepción de la solicitud por el órgan, ampliable por otr, complejidad.",
+                         "Quince días naturales, sin posibilidad de ampliación.",
+                         "Tres meses, prorrogables por otros tres.",
+                         "Seis meses desde la presentación de la solicitud."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 20.1 fija el plazo máximo de un mes, ampliable por otro mes cuando el volumen o complejidad de la información lo hagan necesario."
+    },
+    {
+        "id":  6215,
+        "bloque":  "Ley 19/2013 (Transparencia y Buen Gobierno)",
+        "pregunta":  "Según los artículos 23 y 24 de la Ley 19/2013, frente a una resolución en materia de acceso a la información pública, el interesado puede:",
+        "opciones":  [
+                         "Interponer una reclamación potestativa ante el Consejo de Transparencia y Buen Gobierno, previa a la vía contencioso-administrativa.",
+                         "Únicamente acudir directamente a la vía penal.",
+                         "Recurrir exclusivamente ante el Defensor del Pueblo, sin posibilidad de acudir a los tribunales.",
+                         "Presentar una queja ante la Comisión Europea como único cauce de impugnación."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 24.1 configura la reclamación ante el Consejo de Transparencia y Buen Gobierno como potestativa y previa a la vía contencioso-administrativa, en sustitución de los recursos administrativos ordinarios."
+    },
+    {
+        "id":  6216,
+        "bloque":  "Ley 19/2013 (Transparencia y Buen Gobierno)",
+        "pregunta":  "Entre los principios generales de buen gobierno que enumera el artículo 26 de la Ley 19/2013 se encuentra:",
+        "opciones":  [
+                         "Actuar con transparencia en la gestión de los asuntos públicos, de acuerdo con los principios de eficacia, economía y eficiencia.",
+                         "Priorizar el interés del partido político sobre el interés general en toda decisión.",
+                         "Mantener en secreto frente a la ciudadanía las decisiones que afecten a los presupuestos públicos.",
+                         "Aceptar regalos de cualquier cuantía siempre que no superen el valor de mercado."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 26.2.a).1º establece que los responsables públicos actuarán con transparencia en la gestión de los asuntos públicos, conforme a eficacia, economía y eficiencia."
+    },
+    {
+        "id":  6217,
+        "bloque":  "Ley 19/2013 (Transparencia y Buen Gobierno)",
+        "pregunta":  "Según el artículo 28 de la Ley 19/2013, constituye infracción muy grave en materia de gestión económico-presupuestaria:",
+        "opciones":  [
+                         "Comprometer gastos, reconocer obligaciones, General Presupuestaria, o de la normativa presupuestaria aplicable.",
+                         "Convocar una rueda de prensa sin autorización del Ministerio de Hacienda.",
+                         "Retrasar en un día la publicación de un anuncio de licitación.",
+                         "No asistir a un acto institucional de carácter protocolario."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 28.c) tipifica como infracción muy grave comprometer gastos, reconocer obligaciones y ordenar pagos sin crédito suficiente o con infracción de la normativa presupuestaria."
+    },
+    {
+        "id":  6218,
+        "bloque":  "Ley 19/2013 (Transparencia y Buen Gobierno)",
+        "pregunta":  "Conforme al artículo 30 de la Ley 19/2013, la comisión de una infracción muy grave por un alto cargo conllevará, entre otras consecuencias:",
+        "opciones":  [
+                         "La destitución del carg, salv, y la imposibilidad de ser nombrad, años.",
+                         "Una simple amonestación privada sin publicidad.",
+                         "La imposición automática de pena de prisión sin necesidad de proceso penal.",
+                         "La obligación de dimitir de su partido político."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 30.4 establece que los sancionados por infracción muy grave serán destituidos del cargo, salvo que ya hubiesen cesado, y no podrán ser nombrados para ningún alto cargo durante un periodo de entre cinco y diez años."
+    },
+    {
+        "id":  6219,
+        "bloque":  "Ley 19/2013 (Transparencia y Buen Gobierno)",
+        "pregunta":  "Según los artículos 33 y 34 de la Ley 19/2013, el Consejo de Transparencia y Buen Gobierno tiene por finalidad:",
+        "opciones":  [
+                         "Promover la transparencia de la actividad pública, velar por el cumplimient, salvaguardar el derech, gobierno.",
+                         "Sustituir al Tribunal de Cuentas en la fiscalización de las cuentas públicas.",
+                         "Ejercer la potestad legislativa en materia de transparencia.",
+                         "Gestionar directamente los presupuestos de todas las Administraciones Públicas."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 34 fija los fines del Consejo: promover la transparencia, velar por la publicidad activa, salvaguardar el derecho de acceso y garantizar la observancia del buen gobierno."
+    },
+    {
+        "id":  6220,
+        "bloque":  "Ley 19/2013 (Transparencia y Buen Gobierno)",
+        "pregunta":  "De acuerdo con el artículo 37 de la Ley 19/2013, el Presidente del Consejo de Transparencia y Buen Gobierno es nombrado:",
+        "opciones":  [
+                         "Por un períod, a propuesta del titular del Ministeri, tras su comparecencia ante la Comisión correspondiente del Congres.",
+                         "Por elección directa de los ciudadanos mediante referéndum.",
+                         "Por un período renovable indefinidamente de dos años, sin necesidad de comparecencia parlamentaria.",
+                         "Por el Consejo General del Poder Judicial, a propuesta del Tribunal Supremo."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 37.1 regula el nombramiento del Presidente del Consejo por un período no renovable de cinco años mediante Real Decreto, previa comparecencia ante la Comisión correspondiente del Congreso de los Diputados."
+    },
+    {
+        "id":  6301,
+        "bloque":  "Ley 21/2013 (Evaluación Ambiental)",
+        "pregunta":  "Según el artículo 1 de la Ley 21/2013, de evaluación ambiental, ¿cuál es su finalidad principal?",
+        "opciones":  [
+                         "Establecer las bases que deben regir la evaluación ambiental de los planes, programas, un elevado nivel de protección ambiental.",
+                         "Regular exclusivamente el régimen jurídico de los parques nacionales españoles.",
+                         "Establecer el procedimiento de concesión de licencias urbanísticas municipales.",
+                         "Fijar el régimen tributario aplicable a las actividades contaminantes."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 1.1 establece que la ley fija las bases que deben regir la evaluación ambiental de los planes, programas y proyectos con posibles efectos significativos sobre el medio ambiente."
+    },
+    {
+        "id":  6302,
+        "bloque":  "Ley 21/2013 (Evaluación Ambiental)",
+        "pregunta":  "Entre los principios a los que se sujetan los procedimientos de evaluación ambiental conforme al artículo 2 de la Ley 21/2013 se encuentra:",
+        "opciones":  [
+                         "El principio de «quien contamina paga».",
+                         "El principio de silencio administrativo positivo generalizado.",
+                         "El principio de reserva absoluta de la información ambiental.",
+                         "El principio de exclusión de la participación pública."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 2.d) incluye expresamente entre los principios de la evaluación ambiental el de «quien contamina paga»."
+    },
+    {
+        "id":  6303,
+        "bloque":  "Ley 21/2013 (Evaluación Ambiental)",
+        "pregunta":  "Según las definiciones del artículo 5 de la Ley 21/2013, la evaluación ambiental es:",
+        "opciones":  [
+                         "El proces, programas, antes de su adopción, aprobación o autorización.",
+                         "Un trámite meramente informativo sin ninguna consecuencia jurídica sobre la autorización del proyecto.",
+                         "Un procedimiento exclusivamente aplicable a los proyectos de titularidad pública.",
+                         "Un informe facultativo que el promotor puede solicitar tras la ejecución del proyecto."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 5.1.a) define la evaluación ambiental como el proceso de análisis de los efectos significativos de planes, programas y proyectos sobre el medio ambiente, previo a su adopción, aprobación o autorización."
+    },
+    {
+        "id":  6304,
+        "bloque":  "Ley 21/2013 (Evaluación Ambiental)",
+        "pregunta":  "De acuerdo con el artículo 7 de la Ley 21/2013, serán objeto de evaluación de impacto ambiental ordinaria, entre otros supuestos:",
+        "opciones":  [
+                         "Los proyectos comprendidos en el anexo I de la ley.",
+                         "Únicamente los proyectos de titularidad privada, quedando excluidos los públicos.",
+                         "Los proyectos que el promotor decida voluntariamente someter a evaluación simplificada.",
+                         "Exclusivamente los proyectos situados fuera del territorio nacional."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 7.1.a) somete a evaluación de impacto ambiental ordinaria, entre otros, a los proyectos comprendidos en el anexo I de la ley."
+    },
+    {
+        "id":  6305,
+        "bloque":  "Ley 21/2013 (Evaluación Ambiental)",
+        "pregunta":  "Según el artículo 9 de la Ley 21/2013, los actos de adopción, aprobación o autorización de planes, programas y proyectos que, estando incluidos en el ámbito de aplicación de la ley, no se hayan sometido a evaluación ambiental:",
+        "opciones":  [
+                         "Carecerán de validez, sin perjuicio de las sanciones que, en su caso, puedan corresponder.",
+                         "Serán plenamente válidos si se subsana la omisión en el plazo de un año.",
+                         "Solo serán impugnables por el Ministerio Fiscal.",
+                         "Quedarán automáticamente convalidados transcurridos seis meses."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 9.1 dispone que carecerán de validez los actos que, debiendo someterse a evaluación ambiental, no lo hayan hecho, sin perjuicio de las sanciones procedentes."
+    },
+    {
+        "id":  6306,
+        "bloque":  "Ley 21/2013 (Evaluación Ambiental)",
+        "pregunta":  "Conforme a los artículos 17 y 18 de la Ley 21/2013, el procedimiento de evaluación ambiental estratégica ordinaria se inicia mediante:",
+        "opciones":  [
+                         "La presentación por el promotor, ante el órgan, de una solicitud de inici, estratégico.",
+                         "La publicación directa del plan o programa en el Boletín Oficial del Estado sin trámite previo.",
+                         "Una consulta popular vinculante previa a cualquier otro trámite.",
+                         "La aprobación provisional del plan por el Consejo de Ministros."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 18.1 exige que el promotor presente ante el órgano sustantivo la solicitud de inicio, junto con el borrador del plan o programa y el documento inicial estratégico."
+    },
+    {
+        "id":  6307,
+        "bloque":  "Ley 21/2013 (Evaluación Ambiental)",
+        "pregunta":  "Según el artículo 20 de la Ley 21/2013, el estudio ambiental estratégico es un documento que:",
+        "opciones":  [
+                         "Identifica, describe, así como alternativas razonables técnica y ambientalmente viables.",
+                         "Sustituye por completo a la declaración ambiental estratégica, que queda suprimida.",
+                         "Solo es exigible en los planes de ámbito municipal.",
+                         "Debe ser elaborado exclusivamente por el órgano ambiental, sin intervención del promotor."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 20.1 define el estudio ambiental estratégico como el documento elaborado por el promotor que identifica, describe y evalúa los efectos significativos y las alternativas razonables del plan o programa."
+    },
+    {
+        "id":  6308,
+        "bloque":  "Ley 21/2013 (Evaluación Ambiental)",
+        "pregunta":  "De acuerdo con el artículo 25 de la Ley 21/2013, la declaración ambiental estratégica:",
+        "opciones":  [
+                         "Tiene la naturaleza de informe preceptivo, n, correspondiente.",
+                         "Es un acto meramente orientativo que el órgano sustantivo puede ignorar libremente.",
+                         "Debe ser aprobada mediante ley formal por las Cortes Generales.",
+                         "Tiene una vigencia indefinida, sin posibilidad de caducidad."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 25.2 y 25.3 atribuyen a la declaración ambiental estratégica la naturaleza de informe preceptivo y determinante, no recurrible, sujeto a publicación oficial."
+    },
+    {
+        "id":  6309,
+        "bloque":  "Ley 21/2013 (Evaluación Ambiental)",
+        "pregunta":  "Según el artículo 29 de la Ley 21/2013, la solicitud de inicio de la evaluación ambiental estratégica simplificada debe acompañarse de:",
+        "opciones":  [
+                         "Un document, entre otros, los objetivos de la planificación y las alternativas razonables consideradas.",
+                         "Un aval bancario equivalente al presupuesto total del plan o programa.",
+                         "La declaración de impacto ambiental de un proyecto análogo previamente aprobado.",
+                         "El certificado de eficiencia energética del edificio administrativo promotor."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 29.1 exige acompañar la solicitud de un documento ambiental estratégico que incluya, entre otros contenidos, los objetivos de la planificación y las alternativas razonables consideradas."
+    },
+    {
+        "id":  6310,
+        "bloque":  "Ley 21/2013 (Evaluación Ambiental)",
+        "pregunta":  "Conforme al artículo 31 de la Ley 21/2013, el informe ambiental estratégico, con el que finaliza la evaluación ambiental estratégica simplificada, puede determinar que:",
+        "opciones":  [
+                         "El plan o programa debe someterse a evaluación ambiental estratégica ordinaria por poder tener efectos significativos sobre el medio ambiente, o bien que no tiene dichos efectos.",
+                         "El plan o programa queda automáticamente aprobado sin más trámites.",
+                         "Se inicie de oficio un procedimiento penal contra el promotor.",
+                         "Se suspenda indefinidamente la tramitación del plan sin posibilidad de resolución."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 31.2 establece que el informe ambiental estratégico puede concluir que el plan debe someterse a evaluación ordinaria o que no tiene efectos significativos sobre el medio ambiente."
+    },
+    {
+        "id":  6311,
+        "bloque":  "Ley 21/2013 (Evaluación Ambiental)",
+        "pregunta":  "Según los artículos 33 y 34 de la Ley 21/2013, en el procedimiento de evaluación de impacto ambiental ordinaria, la solicitud del promotor para que el órgano ambiental elabore el documento de alcance del estudio de impacto ambiental tiene carácter:",
+        "opciones":  [
+                         "Potestativo.",
+                         "Obligatorio en todo caso.",
+                         "Judicial.",
+                         "Retroactivo."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 33.2 califica de potestativa la solicitud del promotor para que el órgano ambiental elabore el documento de alcance del estudio de impacto ambiental."
+    },
+    {
+        "id":  6312,
+        "bloque":  "Ley 21/2013 (Evaluación Ambiental)",
+        "pregunta":  "De acuerdo con el artículo 35 de la Ley 21/2013, el estudio de impacto ambiental debe incluir, entre otros contenidos:",
+        "opciones":  [
+                         "La descripción de las diversas alternativas razonables estudiadas, incluida la alternativa cero o de no realización del proyecto.",
+                         "Únicamente los planos arquitectónicos del proyecto, sin análisis de impactos.",
+                         "El presupuesto de ejecución material de la obra sin más consideraciones ambientales.",
+                         "La lista de accionistas de la empresa promotora."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 35.1.b) exige la descripción de las alternativas razonables estudiadas, incluida la alternativa cero o de no realización del proyecto."
+    },
+    {
+        "id":  6313,
+        "bloque":  "Ley 21/2013 (Evaluación Ambiental)",
+        "pregunta":  "Según los artículos 39 y 41 de la Ley 21/2013, la evaluación de impacto ambiental ordinaria finaliza con:",
+        "opciones":  [
+                         "La formulación de la declaración de impacto ambiental por el órgano ambiental, que tiene naturaleza de informe preceptivo y determinante.",
+                         "Un referéndum municipal vinculante.",
+                         "La firma de un convenio urbanístico entre el promotor y el Ayuntamiento.",
+                         "La emisión de un informe del Consejo de Estado con carácter de acto administrativo definitivo."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 41.1 y 41.2 disponen que la evaluación de impacto ambiental ordinaria finaliza con la declaración de impacto ambiental, informe preceptivo y determinante formulado por el órgano ambiental."
+    },
+    {
+        "id":  6314,
+        "bloque":  "Ley 21/2013 (Evaluación Ambiental)",
+        "pregunta":  "Conforme al artículo 43 de la Ley 21/2013, la declaración de impacto ambiental de un proyecto perderá su vigencia si, una vez publicada, no se hubiera comenzado la ejecución del proyecto en el plazo de:",
+        "opciones":  [
+                         "Cuatro años.",
+                         "Dos años.",
+                         "Seis años.",
+                         "Un año."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 43.1 establece que la declaración de impacto ambiental pierde su vigencia si no se ha comenzado la ejecución del proyecto en el plazo de cuatro años desde su publicación."
+    },
+    {
+        "id":  6315,
+        "bloque":  "Ley 21/2013 (Evaluación Ambiental)",
+        "pregunta":  "Según el artículo 45 de la Ley 21/2013, la solicitud de inicio de la evaluación de impacto ambiental simplificada debe acompañarse de:",
+        "opciones":  [
+                         "Un document, entre otros contenidos, la motivación de aplicar el procedimient, proyecto.",
+                         "Un estudio de impacto ambiental completo idéntico al exigido para la evaluación ordinaria.",
+                         "Un informe del Consejo de Seguridad Nuclear en todo caso, con independencia del tipo de proyecto.",
+                         "Una autorización previa del Parlamento Europeo."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 45.1 exige acompañar la solicitud de un documento ambiental que motive la aplicación del procedimiento simplificado y describa los posibles efectos significativos del proyecto."
+    },
+    {
+        "id":  6316,
+        "bloque":  "Ley 21/2013 (Evaluación Ambiental)",
+        "pregunta":  "De acuerdo con el artículo 47 de la Ley 21/2013, el informe de impacto ambiental, con el que finaliza la evaluación de impacto ambiental simplificada, puede determinar, entre otras posibilidades, que:",
+        "opciones":  [
+                         "El proyect, ambiente.",
+                         "El proyecto queda exento definitivamente de cualquier control ambiental futuro.",
+                         "Se archive el expediente sin posibilidad de resolución motivada.",
+                         "Se imponga automáticamente una sanción económica al promotor."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 47.2.a) prevé que el informe de impacto ambiental determine que el proyecto debe someterse a evaluación ordinaria por sus posibles efectos significativos."
+    },
+    {
+        "id":  6317,
+        "bloque":  "Ley 21/2013 (Evaluación Ambiental)",
+        "pregunta":  "Según el artículo 49 de la Ley 21/2013, cuando la ejecución en España de un proyecto pueda tener efectos significativos sobre el medio ambiente de otro Estado miembro de la Unión Europea:",
+        "opciones":  [
+                         "El Ministeri, otorgándole un plaz, participar.",
+                         "España queda eximida de cualquier obligación de notificación si el proyecto es de titularidad privada.",
+                         "La consulta transfronteriza solo procede si lo solicita expresamente la Comisión Europea.",
+                         "Basta con publicar el proyecto en el Boletín Oficial del Estado en español, sin más trámite."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 49.1 obliga al Ministerio de Asuntos Exteriores a notificar al Estado afectado la existencia del proyecto, otorgándole un plazo de treinta días para pronunciarse sobre su participación."
+    },
+    {
+        "id":  6318,
+        "bloque":  "Ley 21/2013 (Evaluación Ambiental)",
+        "pregunta":  "Conforme a los artículos 53 y 55 de la Ley 21/2013, es infracción muy grave en materia de evaluación de impacto ambiental:",
+        "opciones":  [
+                         "El inicio de la ejecución de un proyecto sometido a evaluación de impacto ambiental ordinaria sin haber obtenido previamente la correspondiente declaración de impacto ambiental.",
+                         "La presentación de alegaciones fuera de plazo en el trámite de información pública.",
+                         "El retraso de un día en la publicación de un anuncio en un diario oficial.",
+                         "No incluir el resumen no técnico en el estudio de impacto ambiental."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 55.2 tipifica como infracción muy grave iniciar la ejecución de un proyecto sujeto a evaluación ordinaria sin contar con la declaración de impacto ambiental."
+    },
+    {
+        "id":  6319,
+        "bloque":  "Ley 21/2013 (Evaluación Ambiental)",
+        "pregunta":  "Según el artículo 56 de la Ley 21/2013, la comisión de una infracción muy grave en materia de evaluación de impacto ambiental puede dar lugar a una multa de hasta:",
+        "opciones":  [
+                         "2.404.000 euros.",
+                         "240.400 euros. (según regulación vigente).",
+                         "24.000 euros. (según regulación vigente).",
+                         "600.000 euros. (según regulación vigente)."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 56.1.a) fija para las infracciones muy graves una multa que va desde 240.401 hasta 2.404.000 euros."
+    },
+    {
+        "id":  6320,
+        "bloque":  "Ley 21/2013 (Evaluación Ambiental)",
+        "pregunta":  "De acuerdo con el artículo 58 de la Ley 21/2013, los procedimientos sancionadores en materia de evaluación de impacto ambiental:",
+        "opciones":  [
+                         "Se iniciarán siempre de oficio, por acuerd, ya sea por propia iniciativa, orden superior.",
+                         "Solo pueden iniciarse a instancia de parte, mediante demanda del propio infractor.",
+                         "Requieren en todo caso una sentencia penal previa firme.",
+                         "Se inician automáticamente por el mero transcurso del plazo de resolución."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 58.1 establece que los procedimientos sancionadores se iniciarán siempre de oficio, por acuerdo del órgano competente, bien por propia iniciativa, orden superior, petición razonada de otros órganos o denuncia."
+    },
+    {
+        "id":  6401,
+        "bloque":  "RD 2387/2004 (Reglamento del Sector Ferroviario)",
+        "pregunta":  "¿Cuál es el objeto del Reglamento del Sector Ferroviario, aprobado por el Real Decreto 2387/2004, según su artículo 1?",
+        "opciones":  [
+                         "Desarrollar la Le, de 17 de noviembre, del Sector Ferroviario, en l, los servicios adicionales, complementarios.",
+                         "Establecer el régimen sancionador aplicable a las infracciones cometidas por las empresas ferroviarias en materia de seguridad en la circulación.",
+                         "Regular exclusivamente el régimen de acceso y adjudicación de capacidad de la Red Ferroviaria de Interés General a las empresas ferroviarias.",
+                         "Aprobar el estatuto orgánico del administrador de infraestructuras ferroviarias y determinar su régimen económico-financiero."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 1 del Reglamento del Sector Ferroviario establece que su objeto es el desarrollo de la Ley 39/2003, de 17 de noviembre, del Sector Ferroviario, en todo lo referente a las infraestructuras ferroviarias, a los servicios adicionales, complementarios y auxiliares, a los servicios de transporte ferroviario, al servicio de inspección, al Registro Especial Ferroviario y al régimen aplicable al Comité de Regulación Ferroviaria."
+    },
+    {
+        "id":  6402,
+        "bloque":  "RD 2387/2004 (Reglamento del Sector Ferroviario)",
+        "pregunta":  "Conforme al artículo 3.4 del Reglamento del Sector Ferroviario, ¿a partir de qué velocidad se consideran, con carácter general, líneas especialmente construidas para la alta velocidad?",
+        "opciones":  [
+                         "Velocidades iguales o superiores a 200 kilómetros por hora.",
+                         "Velocidades iguales o superiores a 250 kilómetros por hora.",
+                         "Velocidades iguales o superiores a 300 kilómetros por hora.",
+                         "Velocidades iguales o superiores a 220 kilómetros por hora."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 3.4.a) del Reglamento considera líneas de alta velocidad las especialmente construidas para ello, equipadas para velocidades, por lo general, iguales o superiores a 250 km/h, frente a las especialmente acondicionadas, equipadas para velocidades del orden de 200 km/h."
+    },
+    {
+        "id":  6403,
+        "bloque":  "RD 2387/2004 (Reglamento del Sector Ferroviario)",
+        "pregunta":  "Según el artículo 4 del Reglamento del Sector Ferroviario, ¿qué infraestructuras integran la Red Ferroviaria de Interés General?",
+        "opciones":  [
+                         "Únicamente las líneas de titularidad estatal que hayan sido construidas con posterioridad a la entrada en vigor de la Ley del Sector Ferroviario.",
+                         "Las infraestructuras esenciales para garantizar un sistema común de transporte ferroviari, , com, autónomas.",
+                         "Exclusivamente las líneas administradas directamente por RENFE-Operadora en el momento de aprobación del Reglamento.",
+                         "Todas las infraestructuras ferroviarias existentes en España, incluidas las de titularidad privada, sin excepción alguna."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 4.1 define la Red Ferroviaria de Interés General como la integrada por las infraestructuras esenciales para garantizar un sistema común de transporte ferroviario en todo el territorio del Estado o cuya administración conjunta sea necesaria para su correcto funcionamiento, incluyendo los itinerarios de tráfico internacional y las conexiones entre comunidades autónomas."
+    },
+    {
+        "id":  6404,
+        "bloque":  "RD 2387/2004 (Reglamento del Sector Ferroviario)",
+        "pregunta":  "De acuerdo con el artículo 5.1 del Reglamento del Sector Ferroviario, ¿en qué plazo deben las comunidades autónomas afectadas emitir el informe previo a la inclusión de nuevas infraestructuras en la Red Ferroviaria de Interés General?",
+        "opciones":  [
+                         "Quince días, transcurridos los cuales se entiende emitido en sentido desfavorable.",
+                         "Dos meses, transcurridos los cuales se archiva el expediente sin más trámite.",
+                         "Un mes, transcurrido el cual se entiende producida la conformidad de la comunidad autónoma con la inclusión.",
+                         "Tres meses, transcurridos los cuales es preceptivo reiterar la solicitud de informe."
+                     ],
+        "correcta":  2,
+        "explicacion":  "El artículo 5.1 dispone que el informe de las comunidades autónomas afectadas deberá evacuarse en el plazo de un mes, entendiéndose producida su conformidad con la inclusión si transcurre dicho plazo sin haberse emitido el informe."
+    },
+    {
+        "id":  6405,
+        "bloque":  "RD 2387/2004 (Reglamento del Sector Ferroviario)",
+        "pregunta":  "¿A quién corresponde acordar la clausura de una línea ferroviaria cuyo resultado económico de explotación sea altamente deficitario, conforme al artículo 6 del Reglamento del Sector Ferroviario?",
+        "opciones":  [
+                         "Al administrador de infraestructuras ferroviarias, por resolución motivada y sin necesidad de intervención de otros órganos.",
+                         "Al Consejo de Ministros, a propuesta del Ministro de Fomento.",
+                         "A la Dirección General de Ferrocarriles, previo informe vinculante de la comunidad autónoma afectada.",
+                         "Al Comité de Regulación Ferroviaria, mediante acuerdo adoptado por mayoría simple de sus miembros."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 6.1 establece que, cuando el resultado económico de la explotación de una línea ferroviaria sea altamente deficitario, el Consejo de Ministros, a propuesta del Ministro de Fomento, podrá acordar su clausura."
+    },
+    {
+        "id":  6406,
+        "bloque":  "RD 2387/2004 (Reglamento del Sector Ferroviario)",
+        "pregunta":  "Conforme al artículo 9.2 del Reglamento del Sector Ferroviario, ¿en cuál de los siguientes supuestos NO será preceptiva la redacción de un estudio informativo?",
+        "opciones":  [
+                         "En el establecimiento de una nueva línea ferroviaria de alta velocidad que conecte dos comunidades autónomas.",
+                         "En obras de reposición, conservación, acondicionamiento de trazado o ensanche de plataforma que no supongan una modificación sustancial del trazado existente.",
+                         "En la modificación sustancial del trazado de una línea ferroviaria ya integrada en la Red Ferroviaria de Interés General.",
+                         "En la inclusión de una infraestructura ferroviaria de nueva planta en la Red Ferroviaria de Interés General."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 9.2 exime de la redacción de estudio informativo a las obras de reposición, conservación, acondicionamiento de trazado, ensanches de plataforma o desdoblamientos de vía y, en general, a las actuaciones que no supongan una modificación sustancial del trazado de las infraestructuras ferroviarias existentes."
+    },
+    {
+        "id":  6407,
+        "bloque":  "RD 2387/2004 (Reglamento del Sector Ferroviario)",
+        "pregunta":  "Según el artículo 13.1 del Reglamento del Sector Ferroviario, la aprobación del proyecto básico o de construcción de una línea ferroviaria que requiera la utilización de nuevos terrenos conlleva:",
+        "opciones":  [
+                         "Únicamente la autorización para iniciar las obras, debiendo tramitarse la declaración de utilidad pública en expediente separado.",
+                         "La declaración de utilidad pública o interés social, la necesidad de ocupación y la declaración de urgencia a efectos de la expropiación forzosa de los terrenos afectados.",
+                         "La automática inclusión de la línea en el Registro Especial Ferroviario sin necesidad de otros trámites.",
+                         "La suspensión de las limitaciones a la propiedad en la zona de dominio público durante la ejecución de las obras."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 13.1 dispone que la aprobación del proyecto básico o de construcción que requiera la utilización de nuevos terrenos supone la declaración de utilidad pública o interés social, la necesidad de ocupación y la declaración de urgencia, a efectos de la expropiación forzosa."
+    },
+    {
+        "id":  6408,
+        "bloque":  "RD 2387/2004 (Reglamento del Sector Ferroviario)",
+        "pregunta":  "¿Qué anchura tiene, con carácter general, la franja de terreno que compone la zona de dominio público a cada lado de la plataforma ferroviaria, según el artículo 25.1 del Reglamento del Sector Ferroviario?",
+        "opciones":  [
+                         "Cinco metros, medidos desde la arista exterior de la explanación.",
+                         "Ocho metros, medidos en horizontal y perpendicularmente al eje de la vía desde la arista exterior de la explanación.",
+                         "Veinte metros, medidos desde el borde exterior de la plataforma.",
+                         "Setenta metros, medidos desde la arista exterior de la explanación."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 25.1 fija la zona de dominio público en los terrenos ocupados por la línea y una franja de ocho metros a cada lado de la plataforma, medida en horizontal y perpendicularmente al eje de la misma desde la arista exterior de la explanación."
+    },
+    {
+        "id":  6409,
+        "bloque":  "RD 2387/2004 (Reglamento del Sector Ferroviario)",
+        "pregunta":  "La zona de protección de las líneas ferroviarias, regulada en el artículo 26 del Reglamento del Sector Ferroviario, se extiende:",
+        "opciones":  [
+                         "Desde el límite exterior de la zona de dominio público hasta una línea situada a setenta metros de las aristas exteriores de la explanación.",
+                         "Desde el eje de la vía hasta una línea situada a cincuenta metros de la arista exterior de la plataforma.",
+                         "Desde la línea límite de edificación hasta una franja adicional de veinte metros.",
+                         "Desde la arista exterior de la explanación hasta una línea situada a treinta metros de ésta."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 26.1 delimita la zona de protección como una franja de terreno a cada lado de las líneas, limitada interiormente por la zona de dominio público y exteriormente por dos líneas paralelas situadas a setenta metros de las aristas exteriores de la explanación."
+    },
+    {
+        "id":  6410,
+        "bloque":  "RD 2387/2004 (Reglamento del Sector Ferroviario)",
+        "pregunta":  "En el suelo contiguo a las líneas ferroviarias clasificado como urbano consolidado, ¿qué distancias establece con carácter general el artículo 27.2 del Reglamento del Sector Ferroviario para la zona de dominio público y la de protección, respectivamente?",
+        "opciones":  [
+                         "Ocho metros y setenta metros, como en el suelo no urbano.",
+                         "Cinco metros y ocho metros, contados desde las aristas exteriores de la explanación.",
+                         "Dos metros y quince metros, contados desde el eje de la vía.",
+                         "Diez metros y veinticinco metros, contados desde la plataforma."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 27.2 reduce, en el suelo urbano consolidado colindante con la infraestructura ferroviaria, las distancias de protección a cinco metros para la zona de dominio público y ocho metros para la zona de protección, contadas desde las aristas exteriores de la explanación."
+    },
+    {
+        "id":  6411,
+        "bloque":  "RD 2387/2004 (Reglamento del Sector Ferroviario)",
+        "pregunta":  "¿A qué distancia de la arista exterior más próxima de la plataforma se sitúa, con carácter general, la línea límite de edificación fuera de zonas urbanas, conforme al artículo 34.2 del Reglamento del Sector Ferroviario?",
+        "opciones":  [
+                         "A treinta metros.",
+                         "A cincuenta metros.",
+                         "A ochenta metros.",
+                         "A cien metros."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 34.2 sitúa, con carácter general, la línea límite de edificación a cincuenta metros de la arista exterior más próxima de la plataforma, medidos horizontalmente, si bien el artículo 34.4 la reduce a veinte metros en las líneas que discurran por zonas urbanas cuando lo permita el planeamiento."
+    },
+    {
+        "id":  6412,
+        "bloque":  "RD 2387/2004 (Reglamento del Sector Ferroviario)",
+        "pregunta":  "Según el artículo 41 del Reglamento del Sector Ferroviario, la administración de las infraestructuras ferroviarias integradas en la Red Ferroviaria de Interés General tiene por objeto:",
+        "opciones":  [
+                         "Exclusivamente la construcción de nuevas líneas y la redacción de los correspondientes proyectos técnicos.",
+                         "Su mantenimiento y explotación, así como la gestión de sus sistemas de control, de circulación y de seguridad.",
+                         "La fijación de las tarifas que las empresas ferroviarias deben abonar a sus clientes por los servicios de transporte prestados.",
+                         "La investigación exclusiva de los accidentes ferroviarios ocurridos en la red y la elaboración de recomendaciones de seguridad."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 41.1 establece que la administración de las infraestructuras ferroviarias integradas en la Red Ferroviaria de Interés General tiene por objeto su mantenimiento y explotación, así como la gestión de sus sistemas de control, de circulación y de seguridad."
+    },
+    {
+        "id":  6413,
+        "bloque":  "RD 2387/2004 (Reglamento del Sector Ferroviario)",
+        "pregunta":  "¿Cómo define el artículo 47.1 del Reglamento del Sector Ferroviario la capacidad de infraestructura ferroviaria?",
+        "opciones":  [
+                         "El número de empresas ferroviarias que pueden obtener simultáneamente licencia para operar sobre una misma línea.",
+                         "El númer, en función de la tipología del tráfico.",
+                         "El volumen máximo de mercancías, expresado en toneladas, que puede transportarse anualmente por una línea ferroviaria.",
+                         "El número máximo de trenes que puede estacionar simultáneamente en las vías de apartado de una estación."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 47.1 define la capacidad de infraestructura ferroviaria como el número de franjas horarias que pueden disponerse en un tramo de la infraestructura durante un período determinado de tiempo y en función de la tipología del tráfico."
+    },
+    {
+        "id":  6414,
+        "bloque":  "RD 2387/2004 (Reglamento del Sector Ferroviario)",
+        "pregunta":  "De acuerdo con el artículo 53 del Reglamento del Sector Ferroviario, ¿cuál de las siguientes actividades tiene la consideración de servicio adicional?",
+        "opciones":  [
+                         "El suministro de la corriente de tracción a los trenes en circulación.",
+                         "El acceso desde la vía a las instalaciones de aprovisionamiento de combustible y a las de mantenimiento y otras instalaciones técnicas.",
+                         "El acceso a la red de telecomunicaciones del administrador de infraestructuras ferroviarias.",
+                         "El precalentamiento de los trenes de viajeros previamente a su puesta en servicio."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 53 califica como servicios adicionales los de acceso desde la vía a las instalaciones de mantenimiento, reparación y suministro, entre ellas las de aprovisionamiento de combustible y las de mantenimiento y otras instalaciones técnicas, a diferencia de la corriente de tracción y el precalentamiento (complementarios, art. 54) o el acceso a telecomunicaciones (auxiliar, art. 55)."
+    },
+    {
+        "id":  6415,
+        "bloque":  "RD 2387/2004 (Reglamento del Sector Ferroviario)",
+        "pregunta":  "Según el artículo 58.2 del Reglamento del Sector Ferroviario, ¿qué obligación es consustancial a la condición de empresa ferroviaria?",
+        "opciones":  [
+                         "Ser titular de una habilitación específica otorgada por el administrador de infraestructuras ferroviarias, distinta de la licencia de empresa ferroviaria.",
+                         "Aportar, en todo caso, la tracción, entendiéndose que se aporta cuando se tiene la propiedad de los medios que la permiten o su plena disponibilidad por cualquier título admitido en Derecho.",
+                         "Disponer de material rodante propio destinado exclusivamente al transporte de mercancías peligrosas.",
+                         "Prestar simultáneamente servicios de transporte de viajeros y de mercancías en toda la Red Ferroviaria de Interés General."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 58.2 dispone que las empresas ferroviarias deberán, en todo caso, aportar la tracción, entendiéndose que la aportan cuando tienen la propiedad de los medios que la permiten o cuentan con ellos por cualquier título admitido en Derecho que les otorgue su plena disponibilidad."
+    },
+    {
+        "id":  6416,
+        "bloque":  "RD 2387/2004 (Reglamento del Sector Ferroviario)",
+        "pregunta":  "¿Qué características tiene la licencia de empresa ferroviaria conforme al artículo 59 del Reglamento del Sector Ferroviario?",
+        "opciones":  [
+                         "Se otorga por el administrador de infraestructuras ferroviarias y es válida únicamente para el tramo de red solicitado.",
+                         "La otorga el Ministro de Fomento, es única para toda la Red Ferroviaria de Interés General y tiene carácter intransmisible.",
+                         "La otorga la Dirección General de Ferrocarriles con una vigencia máxima de cinco años, renovable por igual período.",
+                         "Se otorga automáticamente a toda sociedad mercantil que solicite capacidad de infraestructura para transporte de mercancías."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 59 establece que la licencia de empresa ferroviaria se otorgará por el Ministro de Fomento, será única para toda la Red Ferroviaria de Interés General y tendrá carácter intransmisible."
+    },
+    {
+        "id":  6417,
+        "bloque":  "RD 2387/2004 (Reglamento del Sector Ferroviario)",
+        "pregunta":  "Entre los requisitos generales exigidos por el artículo 62 del Reglamento del Sector Ferroviario para el otorgamiento de la licencia de empresa ferroviaria NO se encuentra:",
+        "opciones":  [
+                         "Revestir la forma de sociedad anónima constituida por tiempo indefinido y con acciones nominativas.",
+                         "Contar con capacidad financiera suficiente para hacer frente a sus obligaciones presentes y futuras.",
+                         "Disponer de un capital social íntegramente desembolsado y suscrito exclusivamente por accionistas de nacionalidad española.",
+                         "Garantizar la competencia profesional de su personal directivo y técnico y tener cubiertas las responsabilidades civiles exigibles."
+                     ],
+        "correcta":  2,
+        "explicacion":  "El artículo 62.1 exige revestir forma de sociedad anónima de duración indefinida y acciones nominativas, capacidad financiera, competencia profesional del personal directivo y técnico, y cobertura de las responsabilidades civiles; no exige, en cambio, que el accionariado sea exclusivamente de nacionalidad española."
+    },
+    {
+        "id":  6418,
+        "bloque":  "RD 2387/2004 (Reglamento del Sector Ferroviario)",
+        "pregunta":  "¿Qué entidades tienen la consideración de \"otros candidatos\" distintos de las empresas ferroviarias a efectos de la adjudicación de capacidad de infraestructura, según el artículo 79 del Reglamento del Sector Ferroviario?",
+        "opciones":  [
+                         "Los cargadores, los agentes de transporte, los operadores de transporte combinad, transporte.",
+                         "Únicamente las Administraciones Públicas que ostenten la titularidad de infraestructuras ferroviarias de ancho métrico.",
+                         "Exclusivamente los centros de formación homologados para la habilitación del personal ferroviario.",
+                         "Los propietarios de material rodante que lo cedan en arrendamiento a las empresas ferroviarias."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 79 clasifica como candidatos distintos de las empresas ferroviarias a los cargadores, a los agentes de transporte de viajeros o mercancías, a los operadores de transporte combinado y a las Administraciones Públicas con atribuciones en materia de prestación de servicios de transporte."
+    },
+    {
+        "id":  6419,
+        "bloque":  "RD 2387/2004 (Reglamento del Sector Ferroviario)",
+        "pregunta":  "Según el artículo 89.2.c) del Reglamento del Sector Ferroviario, ¿a qué indemnización tiene derecho el viajero cuando el retraso en la llegada a destino supera la hora y treinta minutos?",
+        "opciones":  [
+                         "A una indemnización equivalente al veinticinco por ciento del precio del título de transporte.",
+                         "A una indemnización equivalente al cincuenta por ciento del precio del título de transporte.",
+                         "A una indemnización equivalente al cien por cien del precio del título de transporte utilizado.",
+                         "A la devolución del importe del billete más una indemnización adicional equivalente al doble de su precio."
+                     ],
+        "correcta":  2,
+        "explicacion":  "El artículo 89.2.c) reconoce al viajero, en caso de retraso superior a una hora, una indemnización del cincuenta por ciento del precio del título de transporte, que se eleva al cien por cien de dicho precio cuando el retraso supera la hora y treinta minutos."
+    },
+    {
+        "id":  6420,
+        "bloque":  "RD 2387/2004 (Reglamento del Sector Ferroviario)",
+        "pregunta":  "¿Cuántas Secciones integran el Registro Especial Ferroviario y qué órgano es responsable de su llevanza, conforme al artículo 129 del Reglamento del Sector Ferroviario?",
+        "opciones":  [
+                         "Cinco Secciones, llevadas por el Comité de Regulación Ferroviaria.",
+                         "Ocho Secciones, llevadas por la Dirección General de Ferrocarriles.",
+                         "Seis Secciones, llevadas por el administrador de infraestructuras ferroviarias.",
+                         "Diez Secciones, llevadas conjuntamente por el Ministerio de Fomento y las comunidades autónomas."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 129 dispone que el Registro Especial Ferroviario se llevará por la Dirección General de Ferrocarriles y consta de ocho Secciones: licencias de empresa ferroviaria, candidatos distintos de empresas ferroviarias, Administraciones Públicas, personal ferroviario, material rodante, centros de formación, centros médicos y centros de mantenimiento de material rodante."
+    },
+    {
+        "id":  6501,
+        "bloque":  "Estatuto de los Trabajadores (Título I)",
+        "pregunta":  "¿Cuál de las siguientes actividades queda excluida del ámbito de aplicación del Estatuto de los Trabajadores conforme a su artículo 1.3?",
+        "opciones":  [
+                         "El trabajo realizado en régimen de subcontratación entre empresas del mismo sector.",
+                         "Los trabajos realizados a título de amistad, benevolencia o buena vecindad.",
+                         "El trabajo a distancia prestado mediante medios telemáticos.",
+                         "El trabajo desarrollado por menores de dieciocho años con autorización paterna."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 1.3.d) excluye expresamente del ámbito laboral los trabajos realizados a título de amistad, benevolencia o buena vecindad."
+    },
+    {
+        "id":  6502,
+        "bloque":  "Estatuto de los Trabajadores (Título I)",
+        "pregunta":  "Según el artículo 3 del Estatuto de los Trabajadores, ¿por cuál de las siguientes fuentes NO se regulan los derechos y obligaciones de la relación laboral?",
+        "opciones":  [
+                         "Las disposiciones legales y reglamentarias del Estado.",
+                         "Los convenios colectivos.",
+                         "Los reglamentos internos de régimen disciplinari, negociación.",
+                         "Los usos y costumbres locales y profesionales."
+                     ],
+        "correcta":  2,
+        "explicacion":  "El artículo 3.1 enumera como fuentes las disposiciones legales y reglamentarias, los convenios colectivos, la voluntad de las partes plasmada en el contrato y los usos y costumbres; no menciona reglamentos unilaterales de la patronal."
+    },
+    {
+        "id":  6503,
+        "bloque":  "Estatuto de los Trabajadores (Título I)",
+        "pregunta":  "De acuerdo con el artículo 6 del Estatuto de los Trabajadores, ¿a partir de qué edad se prohíbe la admisión al trabajo?",
+        "opciones":  [
+                         "Menores de catorce años., en todos los casos posibles.",
+                         "Menores de dieciséis años.",
+                         "Menores de dieciocho años, salvo autorización expresa de la autoridad laboral.",
+                         "Menores de quince años, salvo contrato formativo."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 6.1 dispone que se prohíbe la admisión al trabajo a los menores de dieciséis años."
+    },
+    {
+        "id":  6504,
+        "bloque":  "Estatuto de los Trabajadores (Título I)",
+        "pregunta":  "Conforme al artículo 8.2 del Estatuto de los Trabajadores, si no se observa la exigencia de forma escrita en un contrato que legalmente debiera constar por escrito, ¿qué se presumirá, salvo prueba en contrario?",
+        "opciones":  [
+                         "Que el contrato es nulo de pleno derecho.",
+                         "Que el contrato se ha celebrado por tiempo indefinido y a jornada completa.",
+                         "Que el contrato tiene una duración máxima de un año.",
+                         "Que el trabajador puede rescindir el contrato sin preaviso."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 8.2 establece que, de no observarse la exigencia de forma escrita, el contrato se presumirá celebrado por tiempo indefinido y a jornada completa, salvo prueba en contrario."
+    },
+    {
+        "id":  6505,
+        "bloque":  "Estatuto de los Trabajadores (Título I)",
+        "pregunta":  "Según el artículo 11.2.g) del Estatuto de los Trabajadores, ¿cuál es la duración máxima del contrato de formación en alternancia?",
+        "opciones":  [
+                         "Un año, prorrogable excepcionalmente a dieciocho meses.",
+                         "Dos años.",
+                         "Tres años, coincidiendo con la duración del ciclo formativo.",
+                         "Seis meses, sin posibilidad de prórroga."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 11.2.g) fija una duración mínima de tres meses y máxima de dos años para el contrato de formación en alternancia."
+    },
+    {
+        "id":  6506,
+        "bloque":  "Estatuto de los Trabajadores (Título I)",
+        "pregunta":  "Según el artículo 12.5.c) del Estatuto de los Trabajadores, ¿qué porcentaje máximo de horas complementarias sobre las horas ordinarias puede pactarse, salvo que el convenio colectivo establezca otro distinto dentro de los límites legales?",
+        "opciones":  [
+                         "El quince por ciento.",
+                         "El treinta por ciento.",
+                         "El cincuenta por ciento.",
+                         "El sesenta por ciento en todo caso."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 12.5.c) establece que el número de horas complementarias pactadas no podrá exceder del treinta por ciento de las horas ordinarias, límite que el convenio colectivo puede modular entre el treinta y el sesenta por ciento."
+    },
+    {
+        "id":  6507,
+        "bloque":  "Estatuto de los Trabajadores (Título I)",
+        "pregunta":  "Conforme al artículo 14.1 del Estatuto de los Trabajadores, en defecto de pacto en convenio colectivo, ¿cuál es la duración máxima del periodo de prueba para los técnicos titulados?",
+        "opciones":  [
+                         "Dos meses.",
+                         "Tres meses.",
+                         "Seis meses.",
+                         "Un año."
+                     ],
+        "correcta":  2,
+        "explicacion":  "El artículo 14.1 dispone que, en defecto de pacto en convenio, la duración del periodo de prueba no podrá exceder de seis meses para los técnicos titulados ni de dos meses para los demás trabajadores."
+    },
+    {
+        "id":  6508,
+        "bloque":  "Estatuto de los Trabajadores (Título I)",
+        "pregunta":  "Según el artículo 15.2 del Estatuto de los Trabajadores, cuando el contrato de duración determinada obedezca a circunstancias de la producción, ¿cuál es, con carácter general, su duración máxima, salvo ampliación por convenio colectivo sectorial?",
+        "opciones":  [
+                         "Tres meses.",
+                         "Seis meses.",
+                         "Un año.",
+                         "Dieciocho meses."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 15.2 establece que la duración del contrato por circunstancias de la producción no podrá ser superior a seis meses, ampliable hasta un año por convenio colectivo de ámbito sectorial."
+    },
+    {
+        "id":  6509,
+        "bloque":  "Estatuto de los Trabajadores (Título I)",
+        "pregunta":  "De acuerdo con el artículo 16.1 del Estatuto de los Trabajadores, el contrato fijo-discontinuo se concierta para trabajos de naturaleza:",
+        "opciones":  [
+                         "Exclusivamente estacional, quedando excluidos los vinculados a contratas mercantiles.",
+                         "Estacional, , determinados o indeterminados.",
+                         "Temporal por circunstancias de la producción, con duración máxima de un año.",
+                         "Sustitutoria de un trabajador con derecho a reserva de puesto de trabajo."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 16.1 define el contrato fijo-discontinuo para trabajos de naturaleza estacional o de temporada, o de prestación intermitente con periodos de ejecución ciertos, determinados o indeterminados."
+    },
+    {
+        "id":  6510,
+        "bloque":  "Estatuto de los Trabajadores (Título I)",
+        "pregunta":  "Según el artículo 58.3 del Estatuto de los Trabajadores, ¿qué tipo de sanciones no podrán imponerse a los trabajadores?",
+        "opciones":  [
+                         "La suspensión de empleo y sueldo por un periodo determinado.",
+                         "La reducción de la duración de las vacaciones u otra minoración de los derechos al descans, , haber.",
+                         "El apercibimiento por escrito.",
+                         "El traslado temporal de puesto de trabajo dentro del mismo centro."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 58.3 prohíbe expresamente imponer sanciones consistentes en la reducción de las vacaciones u otra minoración de los derechos al descanso, así como la multa de haber."
+    },
+    {
+        "id":  6511,
+        "bloque":  "Estatuto de los Trabajadores (Título I)",
+        "pregunta":  "Conforme al artículo 59.1 del Estatuto de los Trabajadores, las acciones derivadas del contrato de trabajo que no tengan señalado plazo especial prescriben:",
+        "opciones":  [
+                         "A los seis meses de su terminación.",
+                         "Al año de su terminación.",
+                         "A los dos años de su terminación.",
+                         "A los cuatro años de su terminación."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 59.1 establece que las acciones derivadas del contrato de trabajo sin plazo especial prescribirán al año de su terminación."
+    },
+    {
+        "id":  6512,
+        "bloque":  "Estatuto de los Trabajadores (Título I)",
+        "pregunta":  "El Fondo de Garantía Salarial, regulado en el artículo 33 del Estatuto de los Trabajadores, abona los salarios pendientes de pago con un límite máximo de:",
+        "opciones":  [
+                         "Sesenta días.",
+                         "Noventa días., en todos los casos posibles.",
+                         "Ciento veinte días.",
+                         "Ciento ochenta días."
+                     ],
+        "correcta":  2,
+        "explicacion":  "El artículo 33.1 fija el límite máximo de ciento veinte días de salario pendiente de pago para el abono a cargo del Fondo de Garantía Salarial."
+    },
+    {
+        "id":  6513,
+        "bloque":  "Estatuto de los Trabajadores (Título I)",
+        "pregunta":  "Según el artículo 34.3 del Estatuto de los Trabajadores, ¿cuántas horas mínimas deben mediar entre el final de una jornada y el comienzo de la siguiente?",
+        "opciones":  [
+                         "Diez horas.",
+                         "Once horas.",
+                         "Doce horas.",
+                         "Catorce horas."
+                     ],
+        "correcta":  2,
+        "explicacion":  "El artículo 34.3 establece que entre el final de una jornada y el comienzo de la siguiente mediarán, como mínimo, doce horas."
+    },
+    {
+        "id":  6514,
+        "bloque":  "Estatuto de los Trabajadores (Título I)",
+        "pregunta":  "De acuerdo con el artículo 37.2 del Estatuto de los Trabajadores, ¿cuál es el número máximo de fiestas laborales al año, de las cuales dos serán locales?",
+        "opciones":  [
+                         "Doce.",
+                         "Catorce.",
+                         "Quince.",
+                         "Dieciséis."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 37.2 dispone que las fiestas laborales no podrán exceder de catorce al año, de las cuales dos serán locales."
+    },
+    {
+        "id":  6515,
+        "bloque":  "Estatuto de los Trabajadores (Título I)",
+        "pregunta":  "Según el artículo 40.1 del Estatuto de los Trabajadores, si el trabajador opta por la extinción del contrato ante un traslado que exige cambio de residencia, ¿qué indemnización le corresponde?",
+        "opciones":  [
+                         "Doce días de salario por año de servicio, con un máximo de seis mensualidades.",
+                         "Veinte días de salario por año de servicio, con un máximo de doce mensualidades.",
+                         "Treinta y tres días de salario por año de servicio, con un máximo de veinticuatro mensualidades.",
+                         "Cuarenta y cinco días de salario por año de servicio, sin límite de mensualidades."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 40.1 reconoce al trabajador que opta por la extinción una indemnización de veinte días de salario por año de servicio, con un máximo de doce mensualidades."
+    },
+    {
+        "id":  6516,
+        "bloque":  "Estatuto de los Trabajadores (Título I)",
+        "pregunta":  "Conforme al artículo 41.3 del Estatuto de los Trabajadores, cuando el trabajador resulte perjudicado por una modificación sustancial de las condiciones de trabajo de las letras a), b), c), d) o f) del apartado 1, ¿qué indemnización tiene derecho a percibir si rescinde su contrato?",
+        "opciones":  [
+                         "Doce días de salario por año de servicio, con un máximo de seis mensualidades.",
+                         "Veinte días de salario por año de servicio, con un máximo de nueve mensualidades.",
+                         "Treinta y tres días de salario por año de servicio, con un máximo de veinticuatro mensualidades.",
+                         "Cuarenta y cinco días de salario por año de servicio, sin límite."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 41.3 reconoce el derecho a rescindir el contrato con una indemnización de veinte días de salario por año de servicio, prorrateándose por meses los periodos inferiores a un año, con un máximo de nueve mensualidades."
+    },
+    {
+        "id":  6517,
+        "bloque":  "Estatuto de los Trabajadores (Título I)",
+        "pregunta":  "Según el artículo 44.1 del Estatuto de los Trabajadores, el cambio de titularidad de una empresa, centro de trabajo o unidad productiva autónoma:",
+        "opciones":  [
+                         "Extingue automáticamente todos los contratos de trabajo vigentes.",
+                         "N, quedand, anterior.",
+                         "Obliga a formalizar nuevos contratos de trabajo con los empleados afectados.",
+                         "Solo mantiene vigentes los contratos indefinidos, extinguiendo los temporales."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 44.1 establece que el cambio de titularidad no extingue por sí mismo la relación laboral, subrogándose el nuevo empresario en los derechos y obligaciones laborales y de Seguridad Social del anterior."
+    },
+    {
+        "id":  6518,
+        "bloque":  "Estatuto de los Trabajadores (Título I)",
+        "pregunta":  "De acuerdo con el artículo 51.1 del Estatuto de los Trabajadores, en una empresa que ocupe entre cien y trescientos trabajadores, se considerará despido colectivo la extinción de contratos, en un periodo de noventa días, que afecte a:",
+        "opciones":  [
+                         "Diez trabajadores.",
+                         "El diez por ciento del número de trabajadores de la empresa.",
+                         "Treinta trabajadores.",
+                         "El veinte por ciento del número de trabajadores de la empresa."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 51.1.b) establece que, en empresas de entre cien y trescientos trabajadores, el umbral es el diez por ciento del número de trabajadores de la empresa."
+    },
+    {
+        "id":  6519,
+        "bloque":  "Estatuto de los Trabajadores (Título I)",
+        "pregunta":  "Según el artículo 55.1 del Estatuto de los Trabajadores, cuando el trabajador despedido sea representante legal de los trabajadores o delegado sindical, ¿qué trámite adicional exige la ley?",
+        "opciones":  [
+                         "La autorización previa de la autoridad laboral.",
+                         "La apertura de expediente contradictori, perteneciere.",
+                         "El informe preceptivo de la Inspección de Trabajo.",
+                         "La celebración de un acto de conciliación previo obligatorio ante el órgano de mediación."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 55.1 exige la apertura de expediente contradictorio con audiencia del interesado y de los restantes miembros de la representación a la que perteneciere, cuando el despedido ostente dicha condición."
+    },
+    {
+        "id":  6520,
+        "bloque":  "Estatuto de los Trabajadores (Título I)",
+        "pregunta":  "Conforme al artículo 56.1 del Estatuto de los Trabajadores, en caso de despido declarado improcedente, si el empresario opta por la indemnización, esta equivale a:",
+        "opciones":  [
+                         "Veinte días de salario por año de servicio, con un máximo de doce mensualidades.",
+                         "Treinta y tres días de salario por año de servicio, con un máximo de veinticuatro mensualidades.",
+                         "Cuarenta y cinco días de salario por año de servicio, sin límite de mensualidades.",
+                         "Cuarenta y cinco días de salario por año de servicio, con un máximo de cuarenta y dos mensualidades."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 56.1 fija la indemnización por despido improcedente en treinta y tres días de salario por año de servicio, prorrateándose por meses los periodos inferiores a un año, con un máximo de veinticuatro mensualidades."
+    },
+    {
+        "id":  6601,
+        "bloque":  "RDLeg 8/2015 (Ley General de la Seguridad Social)",
+        "pregunta":  "Según la disposición final única del Real Decreto Legislativo 8/2015, ¿en qué fecha entraron en vigor dicho real decreto legislativo y el texto refundido que aprueba?",
+        "opciones":  [
+                         "El 1 de enero de 2016.",
+                         "El 2 de enero de 2016.",
+                         "El 31 de octubre de 2015.",
+                         "El 1 de julio de 2016."
+                     ],
+        "correcta":  1,
+        "explicacion":  "La disposición final única establece que el real decreto legislativo y el texto refundido entrarán en vigor el 2 de enero de 2016."
+    },
+    {
+        "id":  6602,
+        "bloque":  "RDLeg 8/2015 (Ley General de la Seguridad Social)",
+        "pregunta":  "Según el artículo 2.1 del texto refundido de la Ley General de la Seguridad Social, el sistema de la Seguridad Social se fundamenta en los principios de:",
+        "opciones":  [
+                         "Universalidad, unidad, solidaridad e igualdad.",
+                         "Contributividad, proporcionalidad y suficiencia económica.",
+                         "Descentralización, eficacia y economía de costes.",
+                         "Igualdad, capitalización individual y libre elección."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 2.1 dispone que el sistema de la Seguridad Social se fundamenta en los principios de universalidad, unidad, solidaridad e igualdad."
+    },
+    {
+        "id":  6603,
+        "bloque":  "RDLeg 8/2015 (Ley General de la Seguridad Social)",
+        "pregunta":  "Conforme al artículo 4.1 del texto refundido de la Ley General de la Seguridad Social, ¿a quién corresponde la ordenación, jurisdicción e inspección de la Seguridad Social?",
+        "opciones":  [
+                         "A las comunidades autónomas., en todos los casos posibles.",
+                         "Al Estado.",
+                         "A las entidades gestoras exclusivamente.",
+                         "A las mutuas colaboradoras con la Seguridad Social."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 4.1 atribuye al Estado la ordenación, jurisdicción e inspección de la Seguridad Social."
+    },
+    {
+        "id":  6604,
+        "bloque":  "RDLeg 8/2015 (Ley General de la Seguridad Social)",
+        "pregunta":  "Según el artículo 7.1.b) del texto refundido de la Ley General de la Seguridad Social, para estar comprendidos en el sistema a efectos de prestaciones contributivas, los trabajadores por cuenta propia o autónomos deben ser, entre otros requisitos, mayores de:",
+        "opciones":  [
+                         "Dieciséis años.",
+                         "Dieciocho años.",
+                         "Veintiún años.",
+                         "No se exige edad mínima distinta de la general de la capacidad de obrar."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 7.1.b) exige que los trabajadores por cuenta propia o autónomos sean mayores de dieciocho años para quedar comprendidos en el sistema a efectos de prestaciones contributivas."
+    },
+    {
+        "id":  6605,
+        "bloque":  "RDLeg 8/2015 (Ley General de la Seguridad Social)",
+        "pregunta":  "De acuerdo con el artículo 10.2 del texto refundido de la Ley General de la Seguridad Social, ¿cuál de los siguientes grupos NO se considera expresamente colectivo con régimen especial en dicho precepto?",
+        "opciones":  [
+                         "Trabajadores por cuenta propia o autónomos.",
+                         "Trabajadores del mar.",
+                         "Funcionarios públicos, civiles y militares.",
+                         "Trabajadores fijos-discontinuos del Régimen General."
+                     ],
+        "correcta":  3,
+        "explicacion":  "El artículo 10.2 enumera como regímenes especiales a los trabajadores por cuenta propia, del mar, funcionarios y estudiantes; los trabajadores fijos-discontinuos quedan encuadrados en el Régimen General."
+    },
+    {
+        "id":  6606,
+        "bloque":  "RDLeg 8/2015 (Ley General de la Seguridad Social)",
+        "pregunta":  "Según el artículo 15 del texto refundido de la Ley General de la Seguridad Social, la afiliación a la Seguridad Social es:",
+        "opciones":  [
+                         "Voluntaria y renovable cada cinco años.",
+                         "Obligatoria y única para toda la vida del trabajador y para todo el sistema.",
+                         "Obligatoria solo para los trabajadores por cuenta ajena.",
+                         "Distinta para cada régimen en que se preste servicios."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 15 establece que la afiliación es obligatoria y única para toda la vida y para todo el sistema, sin perjuicio de las altas y bajas en los distintos regímenes."
+    },
+    {
+        "id":  6607,
+        "bloque":  "RDLeg 8/2015 (Ley General de la Seguridad Social)",
+        "pregunta":  "Conforme al artículo 19.2 del texto refundido de la Ley General de la Seguridad Social, el tope mínimo de las bases de cotización, salvo disposición expresa en contrario, se corresponde con:",
+        "opciones":  [
+                         "El salario mínimo interprofesional vigente sin incremento alguno.",
+                         "Las cuantías del salario mínimo interprofesional vigente incrementadas en un sexto.",
+                         "El doble del salario mínimo interprofesional vigente.",
+                         "El indicador público de renta de efectos múltiples (IPREM)."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 19.2 fija el tope mínimo de las bases de cotización en las cuantías del salario mínimo interprofesional vigente, incrementadas en un sexto."
+    },
+    {
+        "id":  6608,
+        "bloque":  "RDLeg 8/2015 (Ley General de la Seguridad Social)",
+        "pregunta":  "Según el artículo 30.1.a) del texto refundido de la Ley General de la Seguridad Social, si los sujetos responsables cumplieron dentro de plazo sus obligaciones de liquidación pero abonan las cuotas debidas dentro del primer mes natural siguiente al vencimiento del plazo de ingreso, el recargo aplicable es del:",
+        "opciones":  [
+                         "Cinco por ciento.",
+                         "Diez por ciento.",
+                         "Veinte por ciento.",
+                         "Treinta y cinco por ciento."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 30.1.a).1º establece un recargo del diez por ciento de la deuda si las cuotas se abonan dentro del primer mes natural siguiente al vencimiento del plazo de ingreso."
+    },
+    {
+        "id":  6609,
+        "bloque":  "RDLeg 8/2015 (Ley General de la Seguridad Social)",
+        "pregunta":  "Conforme al artículo 38.2 del texto refundido de la Ley General de la Seguridad Social, notificada la providencia de apremio, ¿de qué plazo dispone el sujeto responsable para ingresar la deuda antes de que se proceda al embargo de sus bienes?",
+        "opciones":  [
+                         "Diez días.",
+                         "Quince días.",
+                         "Veinte días.",
+                         "Treinta días."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 38.2 advierte que si la deuda no se ingresa dentro de los quince días siguientes a la recepción o publicación de la providencia de apremio, serán exigibles los intereses de demora y se procederá al embargo de bienes."
+    },
+    {
+        "id":  6610,
+        "bloque":  "RDLeg 8/2015 (Ley General de la Seguridad Social)",
+        "pregunta":  "Según el artículo 42.1.a) del texto refundido de la Ley General de la Seguridad Social, la acción protectora del sistema comprende, entre otros conceptos:",
+        "opciones":  [
+                         "La asistencia sanitaria en los casos de maternidad, enfermedad común o profesional, sea o no de trabajo.",
+                         "Exclusivamente las prestaciones económicas por jubilación.",
+                         "Únicamente la protección por desempleo.",
+                         "Solo la asistencia social complementaria."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 42.1.a) incluye dentro de la acción protectora la asistencia sanitaria en los casos de maternidad, enfermedad común o profesional y accidente, sea o no de trabajo."
+    },
+    {
+        "id":  6611,
+        "bloque":  "RDLeg 8/2015 (Ley General de la Seguridad Social)",
+        "pregunta":  "De acuerdo con el artículo 53.1 del texto refundido de la Ley General de la Seguridad Social, el derecho al reconocimiento de las prestaciones prescribe, con carácter general, a los:",
+        "opciones":  [
+                         "Dos años.",
+                         "Cuatro años.",
+                         "Cinco años.",
+                         "Diez años."
+                     ],
+        "correcta":  2,
+        "explicacion":  "El artículo 53.1 establece que el derecho al reconocimiento de las prestaciones prescribirá a los cinco años, contados desde el día siguiente al hecho causante."
+    },
+    {
+        "id":  6612,
+        "bloque":  "RDLeg 8/2015 (Ley General de la Seguridad Social)",
+        "pregunta":  "Conforme al artículo 58.2 del texto refundido de la Ley General de la Seguridad Social, las pensiones contributivas se revalorizan al comienzo de cada año en un porcentaje equivalente a:",
+        "opciones":  [
+                         "El valor medi, anterior.",
+                         "El crecimiento del Producto Interior Bruto del ejercicio anterior.",
+                         "Un porcentaje fijo del dos por ciento anual.",
+                         "El incremento medio salarial pactado en la negociación colectiva."
+                     ],
+        "correcta":  0,
+        "explicacion":  "El artículo 58.2 vincula la revalorización anual de las pensiones contributivas al valor medio de las tasas de variación interanual del IPC de los doce meses previos a diciembre del año anterior."
+    },
+    {
+        "id":  6613,
+        "bloque":  "RDLeg 8/2015 (Ley General de la Seguridad Social)",
+        "pregunta":  "Según el artículo 136.1 del texto refundido de la Ley General de la Seguridad Social, estarán obligatoriamente incluidos en el campo de aplicación del Régimen General:",
+        "opciones":  [
+                         "Únicamente los trabajadores por cuenta propia agrarios.",
+                         "Los trabajadores por cuenta ajena y los asimilados a que se refiere el artículo 7.1.a), salv, especial.",
+                         "Exclusivamente los funcionarios civiles del Estado.",
+                         "Solo los trabajadores del mar y de la minería del carbón."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 136.1 incluye obligatoriamente en el Régimen General a los trabajadores por cuenta ajena y asimilados del artículo 7.1.a), salvo que por razón de su actividad correspondan a un régimen especial."
+    },
+    {
+        "id":  6614,
+        "bloque":  "RDLeg 8/2015 (Ley General de la Seguridad Social)",
+        "pregunta":  "Conforme al artículo 147.1 del texto refundido de la Ley General de la Seguridad Social, la base de cotización en el Régimen General está constituida por:",
+        "opciones":  [
+                         "Únicamente el salario base pactado en convenio colectivo.",
+                         "La remuneración total, en metálic, que con carácter mensual tenga derech, , superior.",
+                         "El salario mínimo interprofesional vigente en cada momento.",
+                         "La media aritmética de las retribuciones de los últimos doce meses."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 147.1 define la base de cotización como la remuneración total, cualquiera que sea su forma, que con carácter mensual tenga derecho a percibir el trabajador, o la que efectivamente perciba si fuese superior."
+    },
+    {
+        "id":  6615,
+        "bloque":  "RDLeg 8/2015 (Ley General de la Seguridad Social)",
+        "pregunta":  "Según el artículo 156.2.a) del texto refundido de la Ley General de la Seguridad Social, tendrán la consideración de accidentes de trabajo:",
+        "opciones":  [
+                         "Los sufridos exclusivamente dentro del centro de trabajo y durante la jornada laboral.",
+                         "Los que sufra el trabajador al ir o al volver del lugar de trabajo (accidente in itinere).",
+                         "Únicamente los derivados del uso de maquinaria industrial.",
+                         "Los ocurridos durante el disfrute de las vacaciones anuales."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 156.2.a) reconoce expresamente como accidente de trabajo el sufrido por el trabajador al ir o volver del lugar de trabajo, conocido como accidente in itinere."
+    },
+    {
+        "id":  6616,
+        "bloque":  "RDLeg 8/2015 (Ley General de la Seguridad Social)",
+        "pregunta":  "De acuerdo con el artículo 169.1.a) del texto refundido de la Ley General de la Seguridad Social, la situación de incapacidad temporal derivada de enfermedad común tiene una duración máxima de trescientos sesenta y cinco días, prorrogables por:",
+        "opciones":  [
+                         "Otros noventa días., en todos los casos posibles.",
+                         "Otros ciento ochenta días, cuando se presuma que el trabajador puede ser dado de alta por curación.",
+                         "Otros trescientos sesenta y cinco días adicionales.",
+                         "No cabe prórroga alguna una vez agotado dicho plazo."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 169.1.a) prevé una duración máxima de trescientos sesenta y cinco días, prorrogables por otros ciento ochenta cuando se presuma que el trabajador puede ser dado de alta por curación."
+    },
+    {
+        "id":  6617,
+        "bloque":  "RDLeg 8/2015 (Ley General de la Seguridad Social)",
+        "pregunta":  "Según el artículo 178.1.a) del texto refundido de la Ley General de la Seguridad Social, si la persona trabajadora tiene menos de veintiún años en la fecha del nacimiento, ¿qué período mínimo de cotización se le exige para acceder al subsidio por nacimiento y cuidado de menor?",
+        "opciones":  [
+                         "Noventa días dentro de los siete años anteriores.",
+                         "Ciento ochenta días dentro de los siete años anteriores.",
+                         "No se exige período mínimo de cotización.",
+                         "Trescientos sesenta días a lo largo de su vida laboral."
+                     ],
+        "correcta":  2,
+        "explicacion":  "El artículo 178.1.a) dispensa de período mínimo de cotización a las personas trabajadoras menores de veintiún años en la fecha del nacimiento."
+    },
+    {
+        "id":  6618,
+        "bloque":  "RDLeg 8/2015 (Ley General de la Seguridad Social)",
+        "pregunta":  "Conforme al artículo 186 del texto refundido de la Ley General de la Seguridad Social, ¿qué naturaleza tiene la prestación económica por riesgo durante el embarazo?",
+        "opciones":  [
+                         "Prestación derivada de contingencias comunes.",
+                         "Prestación no contributiva., en todos los casos posibles.",
+                         "Prestación derivada de contingencias profesionales.",
+                         "Prestación asistencial de nivel no contributivo, incompatible con cotización previa."
+                     ],
+        "correcta":  2,
+        "explicacion":  "El artículo 186, párrafo segundo, establece que la prestación correspondiente a la situación de riesgo durante el embarazo tendrá la naturaleza de prestación derivada de contingencias profesionales."
+    },
+    {
+        "id":  6619,
+        "bloque":  "RDLeg 8/2015 (Ley General de la Seguridad Social)",
+        "pregunta":  "Según el artículo 194.1 del texto refundido de la Ley General de la Seguridad Social, la incapacidad permanente se clasifica, en función del porcentaje de reducción de la capacidad de trabajo, en los siguientes grados:",
+        "opciones":  [
+                         "Incapacidad temporal, incapacidad permanente parcial e incapacidad permanente total.",
+                         "Incapacidad permanente parcial, incapacidad permanente total, incapacidad permanente absoluta y gran incapacidad.",
+                         "Incapacidad leve, moderada y grave.",
+                         "Incapacidad permanente total y gran incapacidad únicamente."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 194.1 clasifica la incapacidad permanente en los grados de parcial, total, absoluta y gran incapacidad."
+    },
+    {
+        "id":  6620,
+        "bloque":  "RDLeg 8/2015 (Ley General de la Seguridad Social)",
+        "pregunta":  "De acuerdo con el artículo 205.1.b) del texto refundido de la Ley General de la Seguridad Social, para causar derecho a la pensión de jubilación se exige tener cubierto un periodo mínimo de cotización de:",
+        "opciones":  [
+                         "Diez años, sin exigencia de proximidad al hecho causante.",
+                         "Quince años, de los cuales al menos dos deben estar comprendidos dentr, causante.",
+                         "Veinte años, sin cómputo de pagas extraordinarias.",
+                         "Veinticinco años en cualquier régimen del sistema."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El artículo 205.1.b) exige un periodo mínimo de cotización de quince años, dos de los cuales deben estar comprendidos dentro de los quince años inmediatamente anteriores al hecho causante."
+    }
+]

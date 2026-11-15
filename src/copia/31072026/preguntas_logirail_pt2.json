@@ -1,0 +1,236 @@
+﻿[
+    {
+        "id":  1221,
+        "bloque":  "SAT - Servicios Logísticos en Tierra",
+        "pregunta":  "¿Qué significa el acrónimo SAT en el ámbito de los servicios ferroviarios?",
+        "opciones":  [
+                         "Sistema Automatizado de Tráfico., conforme a la normativa interna de la empresa.",
+                         "Servicios Auxiliares/Logísticos en Tierra.",
+                         "Sociedad Anónima de Trenes., conforme a la normativa interna de la empresa.",
+                         "Servicios de Acceso al Tren., conforme a la normativa interna de la empresa."
+                     ],
+        "correcta":  1,
+        "explicacion":  "SAT corresponde a Servicios Auxiliares (o Logísticos) en Tierra: el conjunto de tareas que se realizan en estaciones y zonas técnicas para preparar, limpiar, formar y revisar los trenes antes y después de su circulación comercial."
+    },
+    {
+        "id":  1222,
+        "bloque":  "SAT - Servicios Logísticos en Tierra",
+        "pregunta":  "¿Cuál es una de las principales funciones de LogiRAIL en el ámbito SAT?",
+        "opciones":  [
+                         "Vender billetes en taquilla., conforme a la normativa interna de la empresa.",
+                         "Realizar maniobras, formación de trenes, abastecimiento y servicios auxiliares en tierra.",
+                         "Conducir trenes comerciales de Larga Distancia.",
+                         "Inspeccionar la red de vías de Adif., conforme a la normativa interna de la empresa."
+                     ],
+        "correcta":  1,
+        "explicacion":  "LogiRAIL, como empresa del grupo Renfe, presta servicios auxiliares y logísticos en tierra: maniobras, formación de trenes, limpieza, abastecimiento, revisiones técnicas básicas y otras tareas en bases técnicas y estaciones."
+    },
+    {
+        "id":  1223,
+        "bloque":  "SAT - Servicios Logísticos en Tierra",
+        "pregunta":  "¿Qué se entiende por \u0027maniobras\u0027 dentro del SAT?",
+        "opciones":  [
+                         "La conducción comercial entre estaciones.",
+                         "Los movimientos de tren, estaciones, estacionamiento o cambio de vía.",
+                         "El control automático del tráfico., conforme a la normativa interna de la empresa.",
+                         "La venta de billetes en máquinas., conforme a la normativa interna de la empresa."
+                     ],
+        "correcta":  1,
+        "explicacion":  "Las maniobras son los desplazamientos controlados de material rodante dentro de instalaciones ferroviarias para formar trenes, estacionarlos, cambiarlos de vía o prepararlos para su circulación."
+    },
+    {
+        "id":  1224,
+        "bloque":  "SAT - Servicios Logísticos en Tierra",
+        "pregunta":  "¿Quién es responsable de garantizar la seguridad durante las maniobras SAT?",
+        "opciones":  [
+                         "Únicamente el maquinista., conforme a la normativa interna de la empresa.",
+                         "El equip, baj, designado.",
+                         "Solo Adif., conforme a la normativa interna de la empresa.",
+                         "El cliente., conforme a la normativa interna de la empresa."
+                     ],
+        "correcta":  1,
+        "explicacion":  "La seguridad en las maniobras es responsabilidad colectiva del equipo, dirigido por el responsable/jefe de maniobras, que coordina movimientos, comunicaciones y verificación de las condiciones de circulación."
+    },
+    {
+        "id":  1225,
+        "bloque":  "SAT - Servicios Logísticos en Tierra",
+        "pregunta":  "¿Qué equipo de protección individual (EPI) es básico en las operaciones SAT en vía?",
+        "opciones":  [
+                         "Solo casco., conforme a la normativa interna de la empresa.",
+                         "Chalec, calzad, casc, guantes y, en su caso, protección auditiva.",
+                         "Únicamente guantes., conforme a la normativa interna de la empresa.",
+                         "Ningún equipo es obligatorio., conforme a la normativa interna de la empresa."
+                     ],
+        "correcta":  1,
+        "explicacion":  "En las operaciones SAT en zonas de vía se exige chaleco de alta visibilidad, calzado de seguridad, casco si hay riesgo de caída de objetos, guantes y protección auditiva en entornos ruidosos, conforme a la PRL."
+    },
+    {
+        "id":  1226,
+        "bloque":  "SAT - Servicios Logísticos en Tierra",
+        "pregunta":  "Dentro de los servicios SAT, ¿qué es la \u0027formación\u0027 de un tren?",
+        "opciones":  [
+                         "Curso académico para los maquinistas., conforme a la normativa interna de la empresa.",
+                         "La composición física del tren: acoplar locomotoras, coches, comercialmente.",
+                         "La inspección técnica anual., conforme a la normativa interna de la empresa.",
+                         "El protocolo de evacuación., conforme a la normativa interna de la empresa."
+                     ],
+        "correcta":  1,
+        "explicacion":  "La \u0027formación\u0027 del tren es la operación logística de componerlo: enganchar locomotora, coches o vagones, comprobar acoples, frenos, iluminación y dejarlo listo para iniciar su servicio comercial."
+    },
+    {
+        "id":  1227,
+        "bloque":  "SAT - Servicios Logísticos en Tierra",
+        "pregunta":  "¿Qué actividades comprende típicamente el SAT?",
+        "opciones":  [
+                         "Solo limpieza interior., conforme a la normativa interna de la empresa.",
+                         "Maniobras, formación de trenes, abastecimient, combustible), limpieza, revisiones básicas y custodia del material rodante.",
+                         "Únicamente revisión técnica., conforme a la normativa interna de la empresa.",
+                         "Tareas administrativas., conforme a la normativa interna de la empresa."
+                     ],
+        "correcta":  1,
+        "explicacion":  "El SAT engloba múltiples actividades: maniobras, formación, abastecimiento, limpieza, revisiones rutinarias, custodia y preparación de los trenes para el servicio comercial."
+    },
+    {
+        "id":  1228,
+        "bloque":  "SAT - Servicios Logísticos en Tierra",
+        "pregunta":  "Las comunicaciones radiotelefónicas durante las maniobras SAT deben:",
+        "opciones":  [
+                         "Realizarse con lenguaje informal., conforme a la normativa interna de la empresa.",
+                         "Seguir un protocol, errores.",
+                         "Hacerse por móvil personal., conforme a la normativa interna de la empresa.",
+                         "Solo cuando lo decida el maquinista., conforme a la normativa interna de la empresa."
+                     ],
+        "correcta":  1,
+        "explicacion":  "Las comunicaciones en maniobras se rigen por un protocolo normalizado con repetición/confirmación de las órdenes (read-back) para garantizar la correcta interpretación de cada instrucción y evitar errores de seguridad."
+    },
+    {
+        "id":  1229,
+        "bloque":  "SAT - Servicios Logísticos en Tierra",
+        "pregunta":  "¿Qué documento autoriza la realización de las maniobras en una instalación?",
+        "opciones":  [
+                         "El billete comercial., conforme a la normativa interna de la empresa.",
+                         "La autorización/permis, conforme a la normativa interna y las consignas de la instalación.",
+                         "Ningún documento., conforme a la normativa interna de la empresa.",
+                         "La factura del cliente., conforme a la normativa interna de la empresa."
+                     ],
+        "correcta":  1,
+        "explicacion":  "Las maniobras se realizan bajo autorización del responsable competente y conforme a las consignas específicas de cada instalación, que regulan vías permitidas, velocidades y procedimientos."
+    },
+    {
+        "id":  1230,
+        "bloque":  "SAT - Servicios Logísticos en Tierra",
+        "pregunta":  "¿En qué tipo de instalaciones se desarrollan principalmente las actividades SAT?",
+        "opciones":  [
+                         "Solo en oficinas centrales., conforme a la normativa interna de la empresa.",
+                         "Bases técnicas, talleres, estaciones de origen/destino, vías de apartad, mantenimiento.",
+                         "Solo a bordo del tren en circulación., conforme a la normativa interna de la empresa.",
+                         "En la calle, fuera del recinto ferroviario."
+                     ],
+        "correcta":  1,
+        "explicacion":  "Las actividades SAT se desarrollan en bases técnicas, talleres, vías de apartado y estaciones (especialmente de origen y destino) donde se prepara, limpia y forma el material rodante."
+    },
+    {
+        "id":  1231,
+        "bloque":  "SAT - Servicios Logísticos en Tierra",
+        "pregunta":  "¿Qué velocidad máxima general se aplica en maniobras dentro de una instalación, salvo indicación distinta?",
+        "opciones":  [
+                         "120 km/h. (según protocolos establecidos).",
+                         "80 km/h. (según protocolos establecidos).",
+                         "30 km/h en circulación libre y aún menor en proximidad a obstáculos o señales restrictivas.",
+                         "100 km/h. (según protocolos establecidos)."
+                     ],
+        "correcta":  2,
+        "explicacion":  "Las velocidades de maniobra son sensiblemente inferiores a la circulación comercial: típicamente hasta 30 km/h en libre y limitaciones más restrictivas a partir de señales, agujas o personal en vía. La normativa concreta lo fija cada consigna."
+    },
+    {
+        "id":  1232,
+        "bloque":  "SAT - Servicios Logísticos en Tierra",
+        "pregunta":  "Si durante una maniobra SAT se observa un riesgo inminente, ¿qué se debe hacer?",
+        "opciones":  [
+                         "Continuar la operación., conforme a la normativa interna de la empresa.",
+                         "Detener inmediatamente la maniobra y avisar al responsable. La seguridad es prioritaria sobre la productividad.",
+                         "Ignorarlo si la pieza siguiente es urgente.",
+                         "Esperar al final del turno para informar."
+                     ],
+        "correcta":  1,
+        "explicacion":  "Ante cualquier riesgo inminente se detiene la maniobra y se avisa al responsable. Conforme a la cultura de seguridad operacional, la seguridad prevalece sobre la productividad."
+    },
+    {
+        "id":  1233,
+        "bloque":  "SAT - Servicios Logísticos en Tierra",
+        "pregunta":  "¿Quién puede impartir las órdenes de movimiento al maquinista en una maniobra SAT?",
+        "opciones":  [
+                         "Cualquier trabajador presente., conforme a la normativa interna de la empresa.",
+                         "Únicamente el agente facultad, conforme al protocolo.",
+                         "El viajero., conforme a la normativa interna de la empresa.",
+                         "Adif siempre., conforme a la normativa interna de la empresa."
+                     ],
+        "correcta":  1,
+        "explicacion":  "Las órdenes al maquinista en maniobras solo las imparte el agente facultado (responsable o jefe de maniobras, o el agente designado), conforme al protocolo de comunicaciones."
+    },
+    {
+        "id":  1234,
+        "bloque":  "SAT - Servicios Logísticos en Tierra",
+        "pregunta":  "¿Qué se exige antes de iniciar una maniobra SAT?",
+        "opciones":  [
+                         "Nada, basta la voluntad del maquinista., conforme a la normativa interna de la empresa.",
+                         "Comprobar la autorización, composición correcta del tren, frenos, comunicaciones y la ausencia de personal en zona de riesgo.",
+                         "Solo arrancar el motor., conforme a la normativa interna de la empresa.",
+                         "Llamar al cliente., conforme a la normativa interna de la empresa."
+                     ],
+        "correcta":  1,
+        "explicacion":  "Antes de iniciar una maniobra se comprueba la autorización, la composición del tren, los frenos, las comunicaciones radiotelefónicas y que no hay personas u obstáculos en la zona de movimiento."
+    },
+    {
+        "id":  1235,
+        "bloque":  "SAT - Servicios Logísticos en Tierra",
+        "pregunta":  "¿Es LogiRAIL una empresa independiente o pertenece al Grupo Renfe?",
+        "opciones":  [
+                         "Es una empresa privada sin relación con Renfe.",
+                         "Es empresa filial del Grup, especializada en servicios logísticos y auxiliares en tierra.",
+                         "Pertenece a Adif., conforme a la normativa interna de la empresa.",
+                         "Es una administración pública estatal., conforme a la normativa interna de la empresa."
+                     ],
+        "correcta":  1,
+        "explicacion":  "LogiRAIL es una empresa del Grupo Renfe especializada en servicios logísticos, auxiliares y de mantenimiento, prestando entre otros los servicios SAT."
+    },
+    {
+        "id":  1236,
+        "bloque":  "SAT - Servicios Logísticos en Tierra",
+        "pregunta":  "Si durante una maniobra SAT hay un cambio de turno, ¿qué procede?",
+        "opciones":  [
+                         "Continuar sin comunicar nada., conforme a la normativa interna de la empresa.",
+                         "Realizar el relev, riesgos detectados, órdenes pendientes).",
+                         "Abandonar la operación., conforme a la normativa interna de la empresa.",
+                         "Esperar a la próxima maniobra., conforme a la normativa interna de la empresa."
+                     ],
+        "correcta":  1,
+        "explicacion":  "Todo relevo en operaciones SAT exige un traspaso formal de información: estado de la maniobra, situación del material, órdenes pendientes y riesgos detectados, para garantizar la continuidad segura."
+    },
+    {
+        "id":  1237,
+        "bloque":  "SAT - Servicios Logísticos en Tierra",
+        "pregunta":  "Las consignas locales de una instalación SAT:",
+        "opciones":  [
+                         "No son vinculantes., en cualquier situación operativa.",
+                         "Son de obligad, instalación.",
+                         "Pueden cumplirse o no según el responsable.",
+                         "Solo aplican a Adif., conforme a la normativa interna de la empresa."
+                     ],
+        "correcta":  1,
+        "explicacion":  "Las consignas locales de cada instalación son de obligado cumplimiento y regulan los aspectos específicos: vías habilitadas, velocidades, procedimientos y limitaciones particulares."
+    },
+    {
+        "id":  1238,
+        "bloque":  "SAT - Servicios Logísticos en Tierra",
+        "pregunta":  "¿Qué se entiende por \u0027composición\u0027 del tren en SAT?",
+        "opciones":  [
+                         "El número de vagones que se venden., conforme a la normativa interna de la empresa.",
+                         "La disposición física de locomotora(s) y vehículos remolcados que conforman el tren.",
+                         "El horario., conforme a la normativa interna de la empresa.",
+                         "El precio del billete., conforme a la normativa interna de la empresa."
+                     ],
+        "correcta":  1,
+        "explicacion":  "La composición es la disposición física del tren (locomotora más vehículos remolcados o automotor) que se forma específicamente para una circulación. Esta composición debe constar correctamente en la documentación."
+    }
+]
