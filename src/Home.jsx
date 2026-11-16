@@ -108,6 +108,9 @@ function AdStrip({ slot = 0 }) {
 // ─────────────────────────────────────────────────────────────────────────────
 
 // ── Planes y precios ──────────────────────────────────────────────────────────
+// Ponlo en true cuando los pagos (RevenueCat / Play Store) estén configurados.
+const SHOW_PLANS = false;
+
 const PLANS = [
   {
     id: 'basico',
@@ -433,7 +436,8 @@ export default function Home({ onGoToLogin, onGoToRegister }) {
         </div>
       </motion.div>
 
-      {/* PLANES Y PRECIOS */}
+      {/* PLANES Y PRECIOS (oculto hasta tener los pagos configurados: SHOW_PLANS) */}
+      {SHOW_PLANS && (
       <motion.div
         initial="hidden"
         whileInView="visible"
@@ -495,6 +499,7 @@ export default function Home({ onGoToLogin, onGoToRegister }) {
           Todos los planes incluyen cancelación flexible. Sin contratos de larga duración.
         </p>
       </motion.div>
+      )}
 
       {/* CTA FINAL */}
       <motion.div
