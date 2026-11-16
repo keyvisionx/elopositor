@@ -107,6 +107,55 @@ function AdStrip({ slot = 0 }) {
 }
 // ─────────────────────────────────────────────────────────────────────────────
 
+// ── Planes y precios ──────────────────────────────────────────────────────────
+const PLANS = [
+  {
+    id: 'basico',
+    name: 'PLAN BÁSICO',
+    price: '2,99€',
+    unit: 'al mes',
+    intro: 'Incluye:',
+    items: ['Tests de práctica por bloques', 'Repaso de preguntas falladas', 'Flashcards y favoritas'],
+    card: { background: 'rgba(57,73,171,0.3)', border: '1.5px solid rgba(121,134,203,0.3)' },
+    head: { background: 'linear-gradient(135deg, rgba(80,100,200,0.5) 0%, rgba(57,73,171,0.3) 100%)', borderBottom: '1px solid rgba(121,134,203,0.2)' },
+    nameColor: '#7986CB', priceColor: 'white', unitColor: 'rgba(255,255,255,0.4)',
+    check: '#4ade80', itemColor: 'rgba(255,255,255,0.7)',
+    btnClass: 'home-btn-outline', btnStyle: {},
+  },
+  {
+    id: 'estandar',
+    name: 'PLAN ESTÁNDAR',
+    price: '7,99€',
+    unit: 'al mes',
+    badge: 'MÁS POPULAR',
+    intro: 'Todo lo del plan básico, más:',
+    items: ['Simulacro Examen Oficial cronometrado', 'Estadísticas avanzadas de rendimiento', 'Actualizaciones del banco de preguntas'],
+    card: {
+      background: 'linear-gradient(135deg, rgba(255,179,0,0.15) 0%, rgba(255,179,0,0.08) 100%)',
+      border: '2px solid rgba(255,179,0,0.4)', position: 'relative', scale: 1.05,
+    },
+    head: { background: 'linear-gradient(135deg, #FFB300 0%, rgba(255,179,0,0.8) 100%)', borderBottom: '1px solid rgba(255,179,0,0.2)' },
+    nameColor: '#1a1200', priceColor: '#1a1200', unitColor: 'rgba(26,18,0,0.6)',
+    check: '#FFB300', itemColor: 'rgba(255,255,255,0.8)',
+    btnClass: 'home-btn-gold', btnStyle: {},
+  },
+  {
+    id: 'anual',
+    name: 'PLAN ANUAL',
+    price: '24,99€',
+    unit: 'al año',
+    save: 'Ahorra 20%',
+    intro: 'Acceso completo:',
+    items: ['Tests de práctica ilimitados', 'Simulacro Examen Oficial cronometrado', 'Estadísticas avanzadas', 'Todas las funciones premium', 'Actualizaciones continuas'],
+    card: { background: 'rgba(74,222,128,0.1)', border: '1.5px solid rgba(74,222,128,0.3)' },
+    head: { background: 'linear-gradient(135deg, rgba(74,222,128,0.3) 0%, rgba(34,197,94,0.2) 100%)', borderBottom: '1px solid rgba(74,222,128,0.2)' },
+    nameColor: '#4ade80', priceColor: 'white', unitColor: 'rgba(255,255,255,0.4)',
+    check: '#4ade80', itemColor: 'rgba(255,255,255,0.7)',
+    btnClass: 'home-btn-outline', btnStyle: { borderColor: 'rgba(74,222,128,0.4)', color: '#4ade80' },
+  },
+];
+// ─────────────────────────────────────────────────────────────────────────────
+
 export default function Home({ onGoToLogin, onGoToRegister }) {
   const [legalView, setLegalView] = useState(null);
 
@@ -382,8 +431,71 @@ export default function Home({ onGoToLogin, onGoToRegister }) {
         </div>
       </motion.div>
 
+      {/* PLANES Y PRECIOS */}
+      <motion.div
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, margin: "-50px" }}
+        variants={staggerContainer}
+        style={{ padding:'3rem 1.25rem', maxWidth:'1000px', margin:'0 auto' }}
+      >
+        <motion.h2 variants={fadeInUp} style={{ fontFamily:"'Sora',system-ui", fontSize:'2rem', fontWeight:800, color:'white', textAlign:'center', marginBottom:'1rem', letterSpacing:'-0.02em' }}>
+          Planes y precios
+        </motion.h2>
+        <motion.p variants={fadeInUp} style={{ color:'rgba(255,255,255,0.45)', fontSize:'0.95rem', textAlign:'center', maxWidth:'500px', margin:'0 auto 2.5rem' }}>
+          Elige el plan que mejor se adapte a tu preparación. Todos incluyen acceso inmediato.
+        </motion.p>
+        <div style={{ display:'grid', gridTemplateColumns:'repeat(auto-fit, minmax(280px, 1fr))', gap:'1.5rem', maxWidth:'1000px', margin:'0 auto' }}>
+          {PLANS.map((plan) => (
+            <motion.div
+              key={plan.id}
+              variants={fadeInUp}
+              style={{ ...plan.card, borderRadius:'16px', overflow:'hidden', display:'flex', flexDirection:'column' }}
+            >
+              {plan.badge && (
+                <div style={{ position:'absolute', top:0, right:0, background:'#FFB300', color:'#1a1200', padding:'0.4rem 0.8rem', fontSize:'0.7rem', fontWeight:700, letterSpacing:'0.05em' }}>
+                  {plan.badge}
+                </div>
+              )}
+              <div style={{ ...plan.head, padding:'1.5rem' }}>
+                <div style={{ fontFamily:"'Sora',system-ui", fontSize:'1.1rem', fontWeight:700, color:plan.nameColor, marginBottom:'0.5rem' }}>{plan.name}</div>
+                <div style={{ fontFamily:"'Sora',system-ui", fontSize:'2.5rem', fontWeight:800, color:plan.priceColor, lineHeight:1 }}>{plan.price}</div>
+                <div style={{ color:plan.unitColor, fontSize:'0.85rem', marginTop:'0.3rem' }}>{plan.unit}</div>
+                {plan.save && (
+                  <div style={{ background:'rgba(74,222,128,0.2)', color:'#4ade80', padding:'0.4rem 0.8rem', borderRadius:'6px', fontSize:'0.75rem', fontWeight:700, marginTop:'0.8rem', textAlign:'center' }}>
+                    {plan.save}
+                  </div>
+                )}
+              </div>
+              <div style={{ padding:'1.5rem', flex:1, display:'flex', flexDirection:'column' }}>
+                <div style={{ marginBottom:'1.5rem' }}>
+                  <div style={{ fontWeight:600, color:'white', fontSize:'0.9rem', marginBottom:'0.75rem' }}>{plan.intro}</div>
+                  {plan.items.map((item) => (
+                    <div key={item} style={{ display:'flex', alignItems:'flex-start', gap:'0.6rem', marginBottom:'0.6rem' }}>
+                      <CheckCircle2 size={16} color={plan.check} style={{ marginTop:'0.2rem', flexShrink:0 }} />
+                      <span style={{ color:plan.itemColor, fontSize:'0.85rem' }}>{item}</span>
+                    </div>
+                  ))}
+                </div>
+                <motion.button
+                  whileTap={{ scale: 0.95 }}
+                  className={plan.btnClass}
+                  onClick={onGoToRegister}
+                  style={{ width:'100%', padding:'0.8rem 1rem', fontSize:'0.9rem', marginTop:'auto', borderRadius:'10px', ...plan.btnStyle }}
+                >
+                  Comenzar
+                </motion.button>
+              </div>
+            </motion.div>
+          ))}
+        </div>
+        <p style={{ color:'rgba(255,255,255,0.3)', fontSize:'0.8rem', textAlign:'center', marginTop:'2rem' }}>
+          Todos los planes incluyen cancelación flexible. Sin contratos de larga duración.
+        </p>
+      </motion.div>
+
       {/* CTA FINAL */}
-      <motion.div 
+      <motion.div
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, margin: "-50px" }}
