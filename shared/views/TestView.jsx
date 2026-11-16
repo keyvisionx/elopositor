@@ -42,7 +42,6 @@ const playSound = (type) => {
       }
     }
   } catch (e) {
-    console.log('Audio not available');
   }
 };
 

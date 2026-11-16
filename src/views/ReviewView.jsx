@@ -22,7 +22,6 @@ export default function ReviewView({
           setQuestions(parsed);
         }
       } catch (e) {
-        console.log('Error cargando preguntas');
       }
     }
   }, [currentQuestions]);

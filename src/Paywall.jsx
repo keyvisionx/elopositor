@@ -91,26 +91,21 @@ function NativePaywall({ user, onPaymentSuccess, onClose, initialPlan = 'anual' 
         return;
       }
       try {
-        console.log('🔄 Inicializando RevenueCat...');
         await Purchases.setLogLevel({ level: LOG_LEVEL.DEBUG });
 
         // 1. Conectamos con tu cuenta usando tu API Key
         await Purchases.configure({ apiKey: rcKey });
-        console.log('✅ RevenueCat API configurada');
 
         // 2. Le decimos a RevenueCat quién es el usuario (su UID de Firebase)
         if (user?.uid) {
           await Purchases.logIn({ appUserID: user.uid });
-          console.log('🔗 Usuario identificado en RevenueCat:', user.uid);
         }
 
         // 3. Descargamos el "Escaparate" (Offerings) que creaste en el panel
         const offerings = await Purchases.getOfferings();
-        console.log('💰 Offerings obtenidos:', offerings);
 
         if (offerings.current && offerings.current.availablePackages.length > 0) {
           setPackages(offerings.current.availablePackages);
-          console.log('✅ Planes disponibles:', offerings.current.availablePackages.length);
         } else {
           setErrorMsg('No se encontraron precios. Revisa el Dashboard de RevenueCat.');
           console.error('❌ No hay planes disponibles');
@@ -132,7 +127,6 @@ function NativePaywall({ user, onPaymentSuccess, onClose, initialPlan = 'anual' 
 
     setErrorMsg('');
     setStep('processing');
-    console.log('🛒 Iniciando compra de plan:', selectedPlan);
 
     try {
       // Buscamos el paquete exacto (RevenueCat los llama $rc_annual y $rc_monthly por defecto)
@@ -147,17 +141,13 @@ function NativePaywall({ user, onPaymentSuccess, onClose, initialPlan = 'anual' 
         return;
       }
 
-      console.log('📦 Paquete a comprar:', packageToBuy.identifier);
 
       // 4. Se abre la ventana blanca de Google Play (¡La que llevamos buscando días!)
-      console.log('🎯 Abriendo Google Play Store...');
       const { customerInfo } = await Purchases.purchasePackage({ aPackage: packageToBuy });
 
-      console.log('💳 Compra procesada. Customer info:', customerInfo);
 
       // 5. Verificamos si Google confirmó que el Entitlement "premium" está activo
       if (typeof customerInfo.entitlements.active['premium'] !== "undefined") {
-        console.log('🎉 Acceso premium confirmado en RevenueCat');
         onPaymentSuccess();
       } else {
         setErrorMsg('Pago realizado, pero no se validó el acceso premium.');
@@ -168,7 +158,6 @@ function NativePaywall({ user, onPaymentSuccess, onClose, initialPlan = 'anual' 
     } catch (error) {
       // Si el usuario simplemente canceló la compra cerrando la pestaña
       if (error.userCancelled) {
-        console.log('⚠️ Usuario canceló la compra');
         setStep('cta');
       } else {
         setErrorMsg(error.message || 'Error al procesar el pago.');

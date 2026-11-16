@@ -6,7 +6,14 @@ import {
 
 import { motion, AnimatePresence } from 'framer-motion';
 import { App as CapacitorApp } from '@capacitor/app';
-// PUBLICIDAD DESACTIVADA: import { AdMob, BannerAdPosition, BannerAdSize } from '@capacitor-community/admob';
+import { AdMob } from '@capacitor-community/admob';
+import { Capacitor } from '@capacitor/core';
+
+// ── Publicidad (solo usuarios free, solo en Android/iOS) ──
+// Pon aquí los IDs de TU cuenta de AdMob y AD_IS_TESTING = false en producción.
+const AD_INTERSTITIAL_ID = 'ca-app-pub-4486272812500475/4534138692'; // Bloque "Tras test" de AdMob
+const AD_IS_TESTING = false;
+const AD_INTERSTITIAL_EVERY = 3; // anuncio tras cada 3 tests terminados
 
 import {
   signInWithEmailAndPassword,
@@ -349,23 +356,21 @@ export default function App() {
   // INICIALIZACIÓN DE ADMOB (Motor)
   // ==========================================
 
-  // PUBLICIDAD DESACTIVADA (se reactivará con la cuenta propia de AdMob)
-  /*
   useEffect(() => {
-  const initAdMob = async () => {
-    try {
-      await AdMob.initialize({
-        requestTrackingAuthorization: true,
-        initializeForTesting: true
-      });
-      setAdMobReady(true);
-    } catch (error) {
-      logError('AdMob initialization', error);
-    }
-  };
-  initAdMob();
-}, []);
-  */
+    if (!Capacitor.isNativePlatform()) return;
+    const initAdMob = async () => {
+      try {
+        await AdMob.initialize({
+          requestTrackingAuthorization: true,
+          initializeForTesting: AD_IS_TESTING
+        });
+        setAdMobReady(true);
+      } catch (error) {
+        logError('AdMob initialization', error);
+      }
+    };
+    initAdMob();
+  }, []);
 
  // ==========================================
   // GESTOR DE BANNER ADMOB (SIMPLE Y DIRECTO)
@@ -549,7 +554,6 @@ export default function App() {
       try {
         localStorage.setItem('currentTestQuestions', JSON.stringify(currentQuestions));
       } catch (e) {
-        console.log('No se pudo guardar en localStorage');
       }
     }
   }, [currentQuestions]);
@@ -1194,21 +1198,22 @@ export default function App() {
     // ==========================================
     // GATILLO ADMOB: ANUNCIO INTERSTICIAL
     // ==========================================
-    // PUBLICIDAD DESACTIVADA
-    /*
-    if (!isPremium) {
+    if (!isPremium && Capacitor.isNativePlatform()) {
+      let showAd = false;
       try {
-        // ID Oficial de Pruebas de Google (Intersticial Android)
-        await AdMob.prepareInterstitial({
-          adId: 'ca-app-pub-3940256099942544/1033173712',
-          isTesting: true // Medida de seguridad extra
-        });
-        await AdMob.showInterstitial();
-      } catch (adError) {
-        logError('AdMob interstitial ad', adError);
+        const testsDone = (parseInt(localStorage.getItem('adTestCounter') || '0', 10) || 0) + 1;
+        localStorage.setItem('adTestCounter', String(testsDone));
+        showAd = testsDone % AD_INTERSTITIAL_EVERY === 0;
+      } catch (e) { /* sin localStorage: no mostramos anuncio */ }
+      if (showAd) {
+        try {
+          await AdMob.prepareInterstitial({ adId: AD_INTERSTITIAL_ID, isTesting: AD_IS_TESTING });
+          await AdMob.showInterstitial();
+        } catch (adError) {
+          logError('AdMob interstitial ad', adError);
+        }
       }
     }
-    */
     // ==========================================
 
     setCurrentView('results');
