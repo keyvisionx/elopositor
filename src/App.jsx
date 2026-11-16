@@ -14,6 +14,8 @@ import { Capacitor } from '@capacitor/core';
 const AD_INTERSTITIAL_ID = 'ca-app-pub-4486272812500475/4534138692'; // Bloque "Tras test" de AdMob
 const AD_IS_TESTING = false;
 const AD_INTERSTITIAL_EVERY = 3; // anuncio tras cada 3 tests terminados
+// false = app gratuita con anuncios (sin paywall). Poner true al activar el cobro del premium.
+const PREMIUM_ENABLED = false;
 
 import {
   signInWithEmailAndPassword,
@@ -82,6 +84,8 @@ export default function App() {
   // Estados de Autenticación y Premium
   const [user, setUser] = useState(null);
   const [isPremium, setIsPremium] = useState(false);
+  // Acceso a contenido: todos mientras PREMIUM_ENABLED sea false. Los anuncios siguen usando isPremium.
+  const hasAccess = !PREMIUM_ENABLED || isPremium;
   const [convocatoria, setConvocatoria] = useState(null); 
   const [authLoading, setAuthLoading] = useState(true);
   const [isLoginView, setIsLoginView] = useState(true); 
@@ -454,11 +458,11 @@ export default function App() {
             setCurrentView('selector');
           } else {
             setIsPremium(false);
-            setCurrentView('paywall');
+            setCurrentView(hasAccess ? 'selector' : 'paywall');
           }
         } else {
           setIsPremium(false);
-          setCurrentView('paywall');
+          setCurrentView(hasAccess ? 'selector' : 'paywall');
         }
       } else {
         setIsPremium(false);
@@ -631,7 +635,7 @@ export default function App() {
           setCurrentView('selector');
         } else {
           setIsPremium(false);
-          setCurrentView('paywall');
+          setCurrentView(hasAccess ? 'selector' : 'paywall');
         }
         // ----------------------------------------------
 
@@ -913,7 +917,7 @@ export default function App() {
   };
 
   const startOfficialTest = () => {
-    if (!isPremium) { setCurrentView('paywall'); return; }
+    if (!hasAccess) { setCurrentView('paywall'); return; }
     updateStreak();
     const minQ = convocatoria === 'logirail' ? 20 : isAdifPuesto ? 30 : 60;
     if (!allQuestions || allQuestions.length < minQ) { showAlert('Banco insuficiente', `Se necesitan al menos ${minQ} preguntas para el simulacro oficial.`, 'error'); return; }
@@ -1417,7 +1421,7 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
   onSelect={(id) => { if (id === 'adif') { setCurrentView('adif-selector'); } else { setConvocatoria(id); initializeGameLevels(id); setCurrentView('menu'); } }}
   onGoToProfile={() => setCurrentView('profile')} nombre={userProfileData?.nombre}
   onLogout={handleLogout}
-  isPremium={isPremium}
+  isPremium={hasAccess}
 />
         <BottomNav
           currentView={currentView}
@@ -1544,7 +1548,7 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
           onGoToProfile={() => setCurrentView('profile')}
           onLogout={handleLogout}
           nombre={userProfileData?.nombre}
-          isPremium={isPremium}
+          isPremium={hasAccess}
         />
         <BottomNav
           currentView={currentView}
@@ -1669,7 +1673,7 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
         availableBlocks={availableBlocks}
         convocatoria={convocatoria}
         isAdifPuesto={isAdifPuesto}
-        isPremium={isPremium}
+        isPremium={hasAccess}
         userProfileData={userProfileData}
         user={user}
         streak={streak}
@@ -1770,7 +1774,7 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
         globalStyles={globalStyles}
         user={user}
         userProfileData={userProfileData}
-        isPremium={isPremium}
+        isPremium={hasAccess}
         testHistory={testHistory}
         failedQuestions={failedQuestions}
         favoriteQuestions={favoriteQuestions}
