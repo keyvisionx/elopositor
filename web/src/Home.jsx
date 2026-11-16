@@ -160,8 +160,10 @@ export default function Home({ onGoToLogin, onGoToRegister }) {
   const [legalView, setLegalView] = useState(null);
 
   // Cuando abrimos una página legal, añadimos una entrada al historial del navegador
-  const openLegal = (view) => {
-    window.history.pushState({ legalView: view }, '');
+  // `url` es la dirección pública de la página (/privacidad, /terminos...), para que
+  // se vea y se pueda compartir en la web.
+  const openLegal = (view, url) => {
+    window.history.pushState({ legalView: view }, '', url);
     setLegalView(view);
   };
 
@@ -729,21 +731,27 @@ export default function Home({ onGoToLogin, onGoToRegister }) {
         {/* ENLACES LEGALES */}
         <div style={{ display:'flex', flexWrap:'wrap', justifyContent:'center', gap:'0.4rem 1.25rem', marginBottom:'1rem' }}>
           {[
-            { label: 'Soporte', view: 'soporte' },
-            { label: 'Política de Privacidad', view: 'privacidad' },
-            { label: 'Términos y Condiciones', view: 'terminos' },
-            { label: 'Aviso Legal', view: 'aviso' },
+            { label: 'Soporte', view: 'soporte', href: '/soporte' },
+            { label: 'Política de Privacidad', view: 'privacidad', href: '/privacidad' },
+            { label: 'Términos y Condiciones', view: 'terminos', href: '/terminos' },
+            { label: 'Aviso Legal', view: 'aviso', href: '/aviso' },
           ].map(link => (
-            <motion.button 
+            <motion.a
               whileTap={{ scale: 0.9 }}
-              key={link.view} 
-              onClick={() => openLegal(link.view)}
+              key={link.view}
+              href={link.href}
+              onClick={(e) => {
+                // Clic normal: se abre dentro de la app. Con ctrl/cmd/clic central se abre la URL real.
+                if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
+                e.preventDefault();
+                openLegal(link.view, link.href);
+              }}
               style={{ background:'none', border:'none', color:'rgba(255,255,255,0.35)', fontSize:'0.75rem', cursor:'pointer', fontFamily:"'Nunito',system-ui", padding:'0.15rem 0', transition:'color 0.2s', textDecoration:'underline', textDecorationColor:'transparent' }}
               onMouseOver={e => e.target.style.color='rgba(255,255,255,0.7)'}
               onMouseOut={e => e.target.style.color='rgba(255,255,255,0.35)'}
             >
               {link.label}
-            </motion.button>
+            </motion.a>
           ))}
         </div>
 

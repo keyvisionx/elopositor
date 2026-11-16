@@ -107,7 +107,7 @@ Marca TODAS que aplican:
 
 - Disponible dentro de la app (menú)
 - Disponible en web: [TU DOMINIO]/privacidad
-- URL a proporcionar: `https://TU-DOMINIO/privacidad` (o donde alojes)
+- URL a proporcionar: `https://elopositor-leo.web.app/privacidad` (o donde alojes)
 
 ---
 
@@ -137,7 +137,7 @@ Los datos se comparten con:
 - Google AdMob (publicidad, versión free solo)
 - Revolut (procesamiento de pagos)
 
-Todos los datos están cifrados. Los usuarios pueden eliminar su cuenta en cualquier momento desde Ajustes. Política de Privacidad completa disponible en la app y en TU-DOMINIO/privacidad"
+Todos los datos están cifrados. Los usuarios pueden eliminar su cuenta en cualquier momento desde Ajustes. Política de Privacidad completa disponible en la app y en elopositor-leo.web.app/privacidad"
 ```
 
 ---

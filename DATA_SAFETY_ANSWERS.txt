@@ -128,7 +128,7 @@ estándares de industria (PCI-DSS por Revolut)."
 
 8. Política de privacidad
 ────────────────────────────────────────────────────────────────────────────────
-URL: https://TU-DOMINIO/privacidad
+URL: https://elopositor-leo.web.app/privacidad
 (O donde alojes tu política - asegúrate que sea accesible públicamente)
 
 "La política está disponible en la app y en línea. Proporciona información completa
