@@ -1,9 +1,27 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
+import { getStorage, ref as storageRef, uploadBytes, getDownloadURL } from 'firebase/storage';
+import { getFirestore, doc as fsDoc, setDoc } from 'firebase/firestore';
 import { UserCircle, Home as HomeIcon, CreditCard, BarChart3, KeyRound, Mail, Trash2, Loader2, Check, Lock, Smartphone, LogOut, Power } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { calculateBlockStats } from '../utils/testHelpers';
 import { BottomNav } from '../components/BottomNav';
 import { OpoModal } from '../components/OpoModal';
+
+// Recorta al centro y reduce la imagen a un cuadrado de "size" px (JPEG).
+async function resizeToSquare(file, size = 256) {
+  const bitmap = await createImageBitmap(file);
+  const side = Math.min(bitmap.width, bitmap.height);
+  const sx = (bitmap.width - side) / 2;
+  const sy = (bitmap.height - side) / 2;
+  const canvas = document.createElement('canvas');
+  canvas.width = size;
+  canvas.height = size;
+  canvas.getContext('2d').drawImage(bitmap, sx, sy, side, side, 0, 0, size, size);
+  bitmap.close?.();
+  return new Promise((resolve, reject) =>
+    canvas.toBlob(blob => (blob ? resolve(blob) : reject(new Error('toBlob'))), 'image/jpeg', 0.85)
+  );
+}
 
 export default function ProfileView({
   currentView, showSearch, setShowSearch, searchQuery, setSearchQuery, globalStyles, user, userProfileData, isPremium, premiumEnabled = false,
@@ -13,6 +31,32 @@ export default function ProfileView({
   isResetting, deleteAccount, setCurrentView, setPaywallDefaultPlan, paywallDefaultPlan,
   fetchUserProfileData, streakToast, modal, doubtQuestions, allQuestions, handleLogout
 }) {
+  const [photoUrl, setPhotoUrl] = useState(null);
+  const [photoBusy, setPhotoBusy] = useState(false);
+  const [photoError, setPhotoError] = useState('');
+
+  const handlePhotoChange = async (e) => {
+    const file = e.target.files && e.target.files[0];
+    e.target.value = '';
+    if (!file) return;
+    setPhotoError('');
+    if (!file.type.startsWith('image/')) { setPhotoError('Elige un archivo de imagen.'); return; }
+    if (!user?.uid) { setPhotoError('Inicia sesión para cambiar la foto.'); return; }
+    setPhotoBusy(true);
+    try {
+      const blob = await resizeToSquare(file, 256);
+      const fileRef = storageRef(getStorage(), 'avatars/' + user.uid + '.jpg');
+      await uploadBytes(fileRef, blob, { contentType: 'image/jpeg' });
+      const url = await getDownloadURL(fileRef);
+      await setDoc(fsDoc(getFirestore(), 'users', user.uid), { photoURL: url }, { merge: true });
+      setPhotoUrl(url);
+    } catch (err) {
+      setPhotoError('No se pudo guardar la foto. Inténtalo de nuevo.');
+    } finally {
+      setPhotoBusy(false);
+    }
+  };
+
   useEffect(() => {
     if (!userProfileData) {
       fetchUserProfileData();
@@ -137,12 +181,27 @@ export default function ProfileView({
             )}
           </AnimatePresence>
 
+          {/* Cambiar foto de perfil */}
+          <div className="opo-card" style={{ padding: '1rem 1.25rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.75rem', flexWrap: 'wrap' }}>
+            <div>
+              <div style={{ color: 'white', fontWeight: 700, fontSize: '0.92rem' }}>Foto de perfil</div>
+              <div style={{ color: 'rgba(255,255,255,0.4)', fontSize: '0.78rem' }}>JPG o PNG, se recorta a cuadrado.</div>
+            </div>
+            <label style={{ cursor: photoBusy ? 'wait' : 'pointer', background: 'rgba(255,179,0,0.15)', border: '1px solid rgba(255,179,0,0.4)', color: '#FFB300', padding: '0.5rem 0.9rem', borderRadius: '10px', fontWeight: 700, fontSize: '0.82rem' }}>
+              {photoBusy ? 'Subiendo…' : 'Cambiar foto'}
+              <input type="file" accept="image/*" onChange={handlePhotoChange} disabled={photoBusy} style={{ display: 'none' }} />
+            </label>
+            {photoError && <div style={{ width: '100%', color: '#f87171', fontSize: '0.78rem' }}>{photoError}</div>}
+          </div>
+
           {/* Avatar + email */}
           <div className="opo-card" style={{ padding: '1.5rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '1rem' }}>
             <div style={{ width: '52px', height: '52px', borderRadius: '50%', background: 'linear-gradient(135deg, #283593, #1a237e)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, border: '2px solid rgba(255,179,0,0.4)' }}>
-              <span style={{ fontFamily: "'Sora', system-ui", fontWeight: 800, fontSize: '1.2rem', color: '#FFB300' }}>
+              {(photoUrl || userProfileData?.photoURL) ? (
+                <img src={photoUrl || userProfileData?.photoURL} alt="Foto de perfil" style={{ width: '100%', height: '100%', borderRadius: '50%', objectFit: 'cover' }} />
+              ) : <span style={{ fontFamily: "'Sora', system-ui", fontWeight: 800, fontSize: '1.2rem', color: '#FFB300' }}>
                 {(userProfileData?.nombre?.[0] || user?.email?.[0])?.toUpperCase()}
-              </span>
+              </span>}
             </div>
             <div style={{ flex: 1, minWidth: 0 }}>
               {userProfileData?.nombre && <div style={{ color: 'white', fontWeight: 700, fontFamily: "'Sora', system-ui", fontSize: '0.95rem', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{userProfileData.nombre}</div>}
