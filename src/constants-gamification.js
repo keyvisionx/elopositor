@@ -49,7 +49,7 @@ export const BADGES = [
 
   // MODOS
   { id: 'flashcard_maestro', name: 'Flashcard Maestro', description: 'Completa 30 tests en modo Flashcard', icon: '🃏', rarity: 'uncommon', requirementType: 'flashcardCount', requirementValue: 30, color: '#0284c7' },
-  { id: 'oficial_conquistador', name: 'Conquistador Oficial', description: 'Completa 10 Simulacros Oficiales', icon: '🏅', rarity: 'rare', requirementType: 'officialCount', requirementValue: 10, color: '#FFB300' },
+  { id: 'oficial_conquistador', name: 'Conquistador', description: 'Completa 10 simulacros', icon: '🏅', rarity: 'rare', requirementType: 'officialCount', requirementValue: 10, color: '#FFB300' },
   { id: 'psico_experto', name: 'Experto Psicotécnico', description: 'Completa 20 tests psicotécnicos', icon: '🧩', rarity: 'uncommon', requirementType: 'psicoCount', requirementValue: 20, color: '#0284c7' },
 
   // CORRECCIONES
@@ -78,7 +78,7 @@ export const calculateTestXP = (testResult, testType, timeSpent, testDuration) =
 
   // Bonus por tipo de test
   let typeBonus = 0;
-  if (testType === 'official') typeBonus = 100; // Simulacro oficial da más
+  if (testType === 'official') typeBonus = 100; // Simulacro da más
   if (testType === 'psico') typeBonus = 75;
   if (testType === 'failed') typeBonus = 50; // Repaso de falladas
 

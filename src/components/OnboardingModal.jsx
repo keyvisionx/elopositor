@@ -19,8 +19,8 @@ export function OnboardingModal({ step, totalSteps, onNext, onSkip, onClose }) {
     {
       emoji: '⚡',
       title: 'Realiza tests inteligentes',
-      body: 'Test Aleatorio, por Bloques, Simulacro Oficial, Repaso de Falladas, Modo Flashcard... elige el que necesites en cada momento.',
-      highlight: 'El Simulacro Oficial tiene las mismas reglas del examen real.',
+      body: 'Test Aleatorio, por Bloques, Simulacro, Repaso de Falladas, Modo Flashcard... elige el que necesites en cada momento.',
+      highlight: 'El Simulacro tiene las mismas reglas del examen real.',
     },
     {
       emoji: '📊',

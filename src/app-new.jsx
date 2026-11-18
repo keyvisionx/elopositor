@@ -657,7 +657,7 @@ export default function App() {
     if (!isPremium) { setCurrentView('paywall'); return; }
     updateStreak();
     const minQ = convocatoria === 'logirail' ? 20 : isAdifPuesto ? 30 : 60;
-    if (!allQuestions || allQuestions.length < minQ) { showAlert('Banco insuficiente', `Se necesitan al menos ${minQ} preguntas para el simulacro oficial.`, 'error'); return; }
+    if (!allQuestions || allQuestions.length < minQ) { showAlert('Banco insuficiente', `Se necesitan al menos ${minQ} preguntas para el simulacro.`, 'error'); return; }
     prepareAndStartTest(allQuestions, 'official');
   };
 
@@ -829,7 +829,7 @@ export default function App() {
     const timeSpent = timeLimit - timeLeft; 
     
     let testTypeLabel = 'Test Aleatorio';
-    if (testTypeInfo === 'official') testTypeLabel = 'Simulacro Oficial';
+    if (testTypeInfo === 'official') testTypeLabel = 'Simulacro';
     else if (testTypeInfo === 'failed') testTypeLabel = 'Repaso Falladas';
     else if (testTypeInfo === 'favorites') testTypeLabel = 'Test Favoritas';
     else if (testTypeInfo === 'doubts') testTypeLabel = 'Repaso Dudosas';
@@ -2157,7 +2157,7 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
                     ))}
                     <div style={{ borderTop: '1px solid rgba(255,255,255,0.06)', marginTop: '0.75rem', paddingTop: '0.75rem' }}>
                       <div style={{ color: 'rgba(255,255,255,0.3)', fontWeight: 700, fontSize: '0.82rem', marginBottom: '0.4rem' }}>Solo con Premium:</div>
-                      {['Simulacro Examen Oficial cronometrado', 'Estadísticas avanzadas de rendimiento', 'Actualizaciones del banco de preguntas'].map((f, i) => (
+                      {['Simulacro de examen cronometrado', 'Estadísticas avanzadas de rendimiento', 'Actualizaciones del banco de preguntas'].map((f, i) => (
                         <div key={i} style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.4rem' }}>
                           <Lock size={13} color="rgba(255,179,0,0.4)" />
                           <span style={{ color: 'rgba(255,255,255,0.28)', fontSize: '0.82rem' }}>{f}</span>
@@ -2427,7 +2427,7 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
                     <div>
                       <div style={{ color: 'rgba(255,255,255,0.75)', fontSize: '0.82rem', marginBottom: '0.4rem', fontFamily: "'Nunito', system-ui" }}>{formatDate(record.date)}</div>
                       <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem', alignItems: 'center' }}>
-                        <span className={`opo-badge ${record.type === 'Simulacro Oficial' ? 'opo-badge-gold' : record.type === 'Repaso Falladas' ? 'opo-badge-red' : record.type === 'Test Favoritas' ? 'opo-badge-blue' : record.type === 'Test Psicotécnico' ? '' : 'opo-badge-blue'}`}
+                        <span className={`opo-badge ${record.type === 'Simulacro' ? 'opo-badge-gold' : record.type === 'Repaso Falladas' ? 'opo-badge-red' : record.type === 'Test Favoritas' ? 'opo-badge-blue' : record.type === 'Test Psicotécnico' ? '' : 'opo-badge-blue'}`}
                           style={record.type === 'Test Psicotécnico' ? { background: 'rgba(139,92,246,0.12)', color: '#a78bfa', border: '1px solid rgba(139,92,246,0.25)' } : {}}>
                           {record.type || 'Test Aleatorio'}
                         </span>

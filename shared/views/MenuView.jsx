@@ -383,7 +383,7 @@ export const MenuView = ({
               }}
             >
               <Award size={28} />
-              <span>Simulacro Oficial</span>
+              <span>Simulacro</span>
               {!isPremium && <span style={{ fontSize: '0.6rem', fontWeight: 600, opacity: 0.7 }}>🔒 Premium</span>}
             </motion.button>
 

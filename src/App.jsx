@@ -920,7 +920,7 @@ export default function App() {
     if (!hasAccess) { setCurrentView('paywall'); return; }
     updateStreak();
     const minQ = convocatoria === 'logirail' ? 20 : isAdifPuesto ? 30 : 60;
-    if (!allQuestions || allQuestions.length < minQ) { showAlert('Banco insuficiente', `Se necesitan al menos ${minQ} preguntas para el simulacro oficial.`, 'error'); return; }
+    if (!allQuestions || allQuestions.length < minQ) { showAlert('Banco insuficiente', `Se necesitan al menos ${minQ} preguntas para el simulacro.`, 'error'); return; }
     prepareAndStartTest(allQuestions, 'official');
   };
 
@@ -1102,7 +1102,7 @@ export default function App() {
     const timeSpent = timeLimit - timeLeft; 
     
     let testTypeLabel = 'Test Aleatorio';
-    if (testTypeInfo === 'official') testTypeLabel = 'Simulacro Oficial';
+    if (testTypeInfo === 'official') testTypeLabel = 'Simulacro';
     else if (testTypeInfo === 'failed') testTypeLabel = 'Repaso Falladas';
     else if (testTypeInfo === 'favorites') testTypeLabel = 'Test Favoritas';
     else if (testTypeInfo === 'doubts') testTypeLabel = 'Repaso Dudosas';
@@ -1722,7 +1722,7 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
               {[
                 { href: 'https://core.opentext.eu/pdfjs/web/viewer.html?shortLink=2a64b3189a8560b5be9f180fa05af5e8adfeb673041b62fb', icon: <FileText size={22} color="#f87171" />, bg: 'rgba(248,113,113,0.12)', title: 'Temario Completo OPE 2026 (PDF)', desc: 'Documento oficial con todos los bloques y normativa.' },
-                { href: 'https://empleo.renfe.com/COM/go/Comercio/8736102/', icon: <Train size={22} color="#7986CB" />, bg: 'rgba(121,134,203,0.12)', title: 'Portal Oficial Empleo Renfe', desc: 'Bases de la convocatoria, plazos y requisitos.' },
+                { href: 'https://empleo.renfe.com/COM/go/Comercio/8736102/', icon: <Train size={22} color="#7986CB" />, bg: 'rgba(121,134,203,0.12)', title: 'Portal de empleo de Renfe', desc: 'Bases de la convocatoria, plazos y requisitos.' },
                 { href: 'https://www.boe.es/', icon: <Globe size={22} color="#FFB300" />, bg: 'rgba(255,179,0,0.1)', title: 'BOE — Boletín Oficial del Estado', desc: 'Consulta normativa oficial y convocatorias publicadas.' },
                 { href: 'https://blog.comoserferroviario.es/2026/02/19/oep-renfe-2026-operador-comercial-convocatoria.html', icon: <Globe size={22} color="#86efac" />, bg: 'rgba(134,239,172,0.1)', title: 'Blog: Cómo ser Ferroviario', desc: 'Análisis detallado de la convocatoria 2026.' },
               ].map((r, i) => (

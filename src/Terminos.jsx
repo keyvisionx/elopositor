@@ -80,7 +80,7 @@ export default function Terminos({ onBack }) {
           <li>Usar el contenido con fines comerciales sin autorización escrita.</li>
           <li>Crear materiales derivados basados en el contenido de la app.</li>
         </ul>
-        <p className="lp-p">Las preguntas han sido elaboradas de forma original a partir de temarios oficiales de dominio público. Esta aplicación no usa ni reproduce contenido protegido de terceros.</p>
+        <p className="lp-p">Las preguntas han sido elaboradas de forma original a partir de temarios de dominio público. Esta aplicación no usa ni reproduce contenido protegido de terceros.</p>
       </div>
 
       <div className="lp-divider" />
@@ -123,7 +123,7 @@ export default function Terminos({ onBack }) {
         <p className="lp-p">El Opositor no se hace responsable de:</p>
         <ul className="lp-ul">
           <li>El resultado de ningún proceso selectivo u oposición.</li>
-          <li>Inexactitudes en el contenido derivadas de cambios en los temarios oficiales.</li>
+          <li>Inexactitudes en el contenido derivadas de cambios en los temarios.</li>
           <li>Daños derivados del uso inadecuado del servicio.</li>
           <li>Interrupciones del servicio por causas ajenas a nuestra voluntad.</li>
         </ul>

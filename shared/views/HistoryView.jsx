@@ -84,7 +84,7 @@ export default function HistoryView({
                   <div>
                     <div style={{ color: 'rgba(255,255,255,0.75)', fontSize: '0.82rem', marginBottom: '0.4rem', fontFamily: "'Nunito', system-ui" }}>{formatDate(record.date)}</div>
                     <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem', alignItems: 'center' }}>
-                      <span className={`opo-badge ${record.type === 'Simulacro Oficial' ? 'opo-badge-gold' : record.type === 'Repaso Falladas' ? 'opo-badge-red' : record.type === 'Test Favoritas' ? 'opo-badge-blue' : record.type === 'Test Psicotécnico' ? '' : 'opo-badge-blue'}`}
+                      <span className={`opo-badge ${(record.type === 'Simulacro' || record.type === 'Simulacro') ? 'opo-badge-gold' : record.type === 'Repaso Falladas' ? 'opo-badge-red' : record.type === 'Test Favoritas' ? 'opo-badge-blue' : record.type === 'Test Psicotécnico' ? '' : 'opo-badge-blue'}`}
                         style={record.type === 'Test Psicotécnico' ? { background: 'rgba(139,92,246,0.12)', color: '#a78bfa', border: '1px solid rgba(139,92,246,0.25)' } : {}}>
                         {record.type || 'Test Aleatorio'}
                       </span>
@@ -167,7 +167,7 @@ export default function HistoryView({
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
                           <div>
                             <div style={{ color: 'rgba(255,255,255,0.8)', fontSize: '0.85rem', margin: 0, lineHeight: 1.5, fontWeight: 700 }}>{formatDate(record.date)}</div>
-                            <div style={{ color: 'rgba(255,255,255,0.5)', fontSize: '0.78rem', margin: '0.3rem 0 0' }}>{record.type}</div>
+                            <div style={{ color: 'rgba(255,255,255,0.5)', fontSize: '0.78rem', margin: '0.3rem 0 0' }}>{record.type === 'Simulacro' ? 'Simulacro' : record.type}</div>
                           </div>
                           <div style={{ textAlign: 'right' }}>
                             <div style={{ color: record.percentage >= 50 ? '#86efac' : '#f87171', fontWeight: 800, fontSize: '0.95rem' }}>{record.percentage}%</div>

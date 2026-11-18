@@ -21,7 +21,7 @@ function WebDownloadScreen({ onClose }) {
     .wd-store-btn:hover { background: #ffc929; transform: translateY(-1px); box-shadow: 0 8px 24px rgba(255,179,0,0.3); }
     .wd-feature { display: flex; align-items: center; gap: 0.6rem; }
   `;
-  const features = ['Más de 440 preguntas oficiales por bloques', 'Simulacro con cronómetro y penalización real', 'Repaso inteligente de tus fallos', 'Estadísticas avanzadas para mejorar', 'Actualizaciones gratuitas hasta el examen'];
+  const features = ['Más de 440 preguntas de práctica por bloques', 'Simulacro con cronómetro y penalización real', 'Repaso inteligente de tus fallos', 'Estadísticas avanzadas para mejorar', 'Actualizaciones gratuitas hasta el examen'];
 
   return (
     <div style={{ minHeight: '100vh', background: '#0f1429', display: 'flex', alignItems: 'flex-start', justifyContent: 'center', padding: '2rem 1.5rem 3rem', fontFamily: "'Nunito', sans-serif" }}>
@@ -56,7 +56,7 @@ function WebDownloadScreen({ onClose }) {
           <div style={{ borderTop: '1px solid rgba(255,255,255,0.07)', marginBottom: '1.5rem' }} />
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.4rem', marginBottom: '1.5rem' }}>
             {[...Array(5)].map((_, i) => <Star key={i} size={16} fill="#FFB300" color="#FFB300" />)}
-            <span style={{ color: 'rgba(255,255,255,0.45)', fontSize: '0.8rem', marginLeft: '0.25rem' }}>Preparación oficial para la OPE Renfe 2026</span>
+            <span style={{ color: 'rgba(255,255,255,0.45)', fontSize: '0.8rem', marginLeft: '0.25rem' }}>Preparación para la OPE Renfe 2026</span>
           </div>
           <a href={GOOGLE_PLAY_URL} target="_blank" rel="noopener noreferrer" className="wd-store-btn">Descargar en Google Play</a>
           <p style={{ textAlign: 'center', color: 'rgba(255,255,255,0.2)', fontSize: '0.72rem', marginTop: '1rem', marginBottom: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.3rem' }}><ShieldCheck size={12} /> Descarga gratuita · Suscripción gestionada por Google Play</p>
@@ -225,7 +225,7 @@ function NativePaywall({ user, onPaymentSuccess, onClose, initialPlan = 'anual' 
               </div>
 
               <div style={{ marginBottom: '1.5rem', display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
-                {['Más de 440 preguntas oficiales', 'Simulacro con cronómetro', 'Estadísticas avanzadas', 'Actualizaciones gratis'].map((f, i) => (
+                {['Más de 440 preguntas de práctica', 'Simulacro con cronómetro', 'Estadísticas avanzadas', 'Actualizaciones gratis'].map((f, i) => (
                   <div key={i} style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
                     <Check size={14} color="#4ade80" style={{ marginTop: '3px' }} />
                     <span style={{ color: 'rgba(255,255,255,0.7)', fontSize: '0.85rem' }}>{f}</span>

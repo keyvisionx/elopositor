@@ -157,7 +157,7 @@ export function useTestLogic(allQuestions, state, showAlert) {
     const timeSpent = timeLimit - timeLeft;
 
     let testTypeLabel = 'Test Aleatorio';
-    if (testTypeInfo === 'official') testTypeLabel = 'Simulacro Oficial';
+    if (testTypeInfo === 'official') testTypeLabel = 'Simulacro';
     else if (testTypeInfo === 'failed') testTypeLabel = 'Repaso Falladas';
     else if (testTypeInfo === 'favorites') testTypeLabel = 'Test Favoritas';
     else if (testTypeInfo === 'doubts') testTypeLabel = 'Repaso Dudosas';

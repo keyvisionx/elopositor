@@ -132,7 +132,7 @@ const PLANS = [
     unit: 'al mes',
     badge: 'MÁS POPULAR',
     intro: 'Todo lo del plan básico, más:',
-    items: ['Simulacro Examen Oficial cronometrado', 'Estadísticas avanzadas de rendimiento', 'Actualizaciones del banco de preguntas'],
+    items: ['Simulacro de examen cronometrado', 'Estadísticas avanzadas de rendimiento', 'Actualizaciones del banco de preguntas'],
     card: {
       background: 'linear-gradient(135deg, rgba(255,179,0,0.15) 0%, rgba(255,179,0,0.08) 100%)',
       border: '2px solid rgba(255,179,0,0.4)', position: 'relative', scale: 1.05,
@@ -149,7 +149,7 @@ const PLANS = [
     unit: 'al año',
     save: 'Ahorra 20%',
     intro: 'Acceso completo:',
-    items: ['Tests de práctica ilimitados', 'Simulacro Examen Oficial cronometrado', 'Estadísticas avanzadas', 'Todas las funciones premium', 'Actualizaciones continuas'],
+    items: ['Tests de práctica ilimitados', 'Simulacro de examen cronometrado', 'Estadísticas avanzadas', 'Todas las funciones premium', 'Actualizaciones continuas'],
     card: { background: 'rgba(74,222,128,0.1)', border: '1.5px solid rgba(74,222,128,0.3)' },
     head: { background: 'linear-gradient(135deg, rgba(74,222,128,0.3) 0%, rgba(34,197,94,0.2) 100%)', borderBottom: '1px solid rgba(74,222,128,0.2)' },
     nameColor: '#4ade80', priceColor: 'white', unitColor: 'rgba(255,255,255,0.4)',
@@ -186,8 +186,8 @@ export default function Home({ onGoToLogin, onGoToRegister }) {
   if (legalView === 'soporte')    return <Soporte    onBack={() => { window.history.back(); }} />;
 
   const features = [
-    { icon: <BookOpen size={22} />, title: 'Más de 440 preguntas', desc: 'Banco completo estructurado por bloques temáticos oficiales.' },
-    { icon: <Award size={22} />, title: 'Simulacro oficial', desc: '60 preguntas · 90 min · penalización real como en el examen.' },
+    { icon: <BookOpen size={22} />, title: 'Más de 440 preguntas', desc: 'Banco completo estructurado por bloques temáticos.' },
+    { icon: <Award size={22} />, title: 'Simulacro de examen', desc: '60 preguntas · 90 min · penalización real como en el examen.' },
     { icon: <Target size={22} />, title: 'Repaso de fallos', desc: 'El sistema detecta tus errores y te los vuelve a preguntar.' },
     { icon: <Star size={22} />, title: 'Preguntas favoritas', desc: 'Marca las dudosas para repasar cuando quieras.' },
     { icon: <BarChart3 size={22} />, title: 'Estadísticas por bloque', desc: 'Descubre exactamente dónde necesitas mejorar.' },
@@ -373,7 +373,7 @@ export default function Home({ onGoToLogin, onGoToRegister }) {
       >
         <div style={{ display:'grid', gridTemplateColumns:'repeat(3, 1fr)', gap:'0.5rem', maxWidth:'500px', margin:'0 auto' }}>
           {[
-            { num: '+440', label: 'Preguntas oficiales' },
+            { num: '+440', label: 'Preguntas de práctica' },
             { num: '+500', label: 'Opositores activos' },
             { num: '4.9★', label: 'Valoración media' },
           ].map((s, i) => (
@@ -564,7 +564,7 @@ export default function Home({ onGoToLogin, onGoToRegister }) {
               letterSpacing:'0.06em', textTransform:'uppercase', marginBottom:'0.85rem',
             }}>
               <span style={{ width:'6px', height:'6px', borderRadius:'50%', background:'#4ade80', display:'inline-block' }} />
-              App oficial disponible
+              App disponible
             </div>
 
             <h2 style={{ fontFamily:"'Sora',system-ui", fontSize:'1.5rem', fontWeight:800, color:'white', margin:'0 0 0.5rem', lineHeight:1.2, letterSpacing:'-0.02em' }}>

@@ -185,7 +185,7 @@ export default function ProfileView({
                   ))}
                   <div style={{ borderTop: '1px solid rgba(255,255,255,0.06)', marginTop: '0.75rem', paddingTop: '0.75rem' }}>
                     <div style={{ color: 'rgba(255,255,255,0.3)', fontWeight: 700, fontSize: '0.82rem', marginBottom: '0.4rem' }}>Solo con Premium:</div>
-                    {['Simulacro Examen Oficial cronometrado', 'Estadísticas avanzadas de rendimiento', 'Actualizaciones del banco de preguntas'].map((f, i) => (
+                    {['Simulacro de examen cronometrado', 'Estadísticas avanzadas de rendimiento', 'Actualizaciones del banco de preguntas'].map((f, i) => (
                       <div key={i} style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.4rem' }}>
                         <Lock size={13} color="rgba(255,179,0,0.4)" />
                         <span style={{ color: 'rgba(255,255,255,0.28)', fontSize: '0.82rem' }}>{f}</span>

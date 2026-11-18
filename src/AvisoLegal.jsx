@@ -39,7 +39,7 @@ export default function AvisoLegal({ onBack }) {
 
       <div className="lp-section">
         <p className="lp-h2">4. Contenidos y exactitud de la información</p>
-        <p className="lp-p">El titular se esfuerza por mantener los contenidos actualizados y correctos. Sin embargo, el temario oficial de las oposiciones puede cambiar y El Opositor no garantiza que los contenidos reflejen en todo momento la normativa vigente más actualizada.</p>
+        <p className="lp-p">El titular se esfuerza por mantener los contenidos actualizados y correctos. Sin embargo, el temario de las oposiciones puede cambiar y El Opositor no garantiza que los contenidos reflejen en todo momento la normativa vigente más actualizada.</p>
         <p className="lp-p">Se recomienda contrastar siempre la información con las fuentes oficiales (BOE, organismos convocantes) y con la documentación oficial de cada convocatoria.</p>
         <p className="lp-p">Las preguntas del banco han sido elaboradas de forma original basándose en temarios de dominio público. Esta aplicación <strong>no está afiliada ni respaldada por Renfe Operadora, la Administración General del Estado ni ningún otro organismo público.</strong></p>
       </div>

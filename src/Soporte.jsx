@@ -24,19 +24,19 @@ const faqs = [
     a: 'En la pantalla de inicio de sesión pulsa "¿Olvidaste la contraseña?" y te enviaremos un enlace de recuperación a tu correo. Revisa también la carpeta de spam.',
   },
   {
-    q: '¿El contenido es oficial?',
-    a: 'Las preguntas son de elaboración propia, basadas en los temarios oficiales de dominio público de cada convocatoria. Esta app no está afiliada ni respaldada por Renfe, ADIF ni ningún organismo público.',
+    q: '¿De dónde sale el contenido?',
+    a: 'Las preguntas son de elaboración propia, basadas en temarios de dominio público de cada convocatoria. Esta app no está afiliada ni respaldada por Renfe, ADIF ni ningún organismo público.',
   },
   {
     q: '¿Cuándo se actualizan las preguntas?',
-    a: 'Actualizamos el banco de preguntas cuando se publican cambios en los temarios oficiales de las convocatorias activas. Las actualizaciones son gratuitas para todos los usuarios con acceso Premium activo.',
+    a: 'Actualizamos el banco de preguntas cuando se publican cambios en los temarios de las convocatorias activas. Las actualizaciones son gratuitas para todos los usuarios con acceso Premium activo.',
   },
   {
     q: '¿Puedo pedir un reembolso?',
     a: 'Los reembolsos se gestionan a través de Apple App Store o Google Play Store, conforme a sus respectivas políticas. Para casos excepcionales por error técnico o problema grave del servicio, escríbenos a perezperezleocadio@gmail.com y lo analizamos individualmente.',
   },
   {
-    q: '¿Cómo funciona el simulacro oficial?',
+    q: '¿Cómo funciona el simulacro?',
     a: '60 preguntas aleatorias del banco completo, 90 minutos de tiempo, y penalización de -0,33 puntos por respuesta incorrecta (igual que en el examen real). Las respuestas en blanco no penalizan.',
   },
   {

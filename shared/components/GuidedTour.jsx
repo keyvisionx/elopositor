@@ -16,7 +16,7 @@ export function GuidedTour({ step, totalSteps, onNext, onSkip, onClose }) {
     {
       target: '[data-tour="test-buttons"]',
       title: '⚡ Elige tu tipo de test',
-      description: 'Test aleatorio, oficial, por bloques... elige el que necesites en cada momento.',
+      description: 'Test aleatorio, por bloques... elige el que necesites en cada momento.',
       position: 'bottom',
     },
     {
