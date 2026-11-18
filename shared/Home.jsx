@@ -255,7 +255,7 @@ export default function Home({ onGoToLogin, onGoToRegister }) {
         transition={{ duration: 0.5 }}
         className="home-nav"
       >
-        <div style={{ display:'flex', alignItems:'center', gap:'0.6rem' }}>
+        <div onClick={() => window.location.reload()} title="Actualizar" style={{ display:'flex', alignItems:'center', gap:'0.6rem', cursor:'pointer' }}>
           <svg viewBox="0 0 48 48" width="34" height="34" xmlns="http://www.w3.org/2000/svg">
             <path d="M24 5 L40 5 Q45 5 45 10 L45 32 Q45 42 24 47 Q3 42 3 32 L3 10 Q3 5 8 5 Z" fill="#283593"/>
             <path d="M8 5 L40 5 L40 13 L24 19 L8 13 Z" fill="#FFB300"/>

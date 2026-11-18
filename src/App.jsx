@@ -195,6 +195,13 @@ export default function App() {
   const modalRef = React.useRef(null);
   const currentQuestionsRef = React.useRef([]);
   useEffect(() => { modalRef.current = modal; }, [modal]);
+  // Mi Perfil: al entrar se vuelven a cargar los datos del usuario
+  useEffect(() => {
+    if (currentView !== 'profile' || !user?.uid) return;
+    getDoc(doc(db, 'users', user.uid))
+      .then(snap => { if (snap.exists()) setUserProfileData(snap.data()); })
+      .catch(() => {});
+  }, [currentView, user?.uid]);
   useEffect(() => { currentQuestionsRef.current = currentQuestions; }, [currentQuestions]);
 
   const showAlert = (title, message, icon = 'info') =>
@@ -710,6 +717,26 @@ export default function App() {
 
   const handleLogout = async () => {
     await signOut(auth);
+  };
+
+  // Cambio de contraseña seguro: se envía un enlace al correo de la cuenta.
+  // La contraseña solo se cambia desde ese enlace, nunca desde la app.
+  const handleSendPasswordLink = async () => {
+    setPasswordMessage({ type: '', text: '' });
+    const providers = (user?.providerData || []).map(p => p.providerId);
+    if (!user?.email || !providers.includes('password')) {
+      setPasswordMessage({ type: 'error', text: 'Esta cuenta no usa contraseña. Gestiónala desde tu proveedor de inicio de sesión.' });
+      return;
+    }
+    setIsUpdatingPassword(true);
+    try {
+      await sendPasswordResetEmail(auth, user.email);
+      setPasswordMessage({ type: 'success', text: 'Te hemos enviado un enlace a tu correo. Ábrelo para crear la nueva contraseña.' });
+    } catch (error) {
+      setPasswordMessage({ type: 'error', text: 'No se pudo enviar el enlace. Inténtalo de nuevo en unos minutos.' });
+    } finally {
+      setIsUpdatingPassword(false);
+    }
   };
 
   const handleUpdatePassword = async (e) => {
@@ -1787,6 +1814,7 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
         passwordMessage={passwordMessage}
         isUpdatingPassword={isUpdatingPassword}
         handleUpdatePassword={handleUpdatePassword}
+        handleSendPasswordLink={handleSendPasswordLink}
         notifPermission={notifPermission}
         requestNotifications={requestNotifications}
         resetStatistics={resetStatistics}

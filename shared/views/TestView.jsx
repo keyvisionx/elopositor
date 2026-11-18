@@ -517,7 +517,7 @@ export default function TestView({
         </AnimatePresence>
 
         {/* BOTÓN SIGUIENTE GAMIFICADO */}
-        {(isOfficialMode || showExplanation) && (
+        {showExplanation && (
           <div style={{ width: '100%', maxWidth: '760px', display: 'flex', justifyContent: 'center', gap: '1rem' }}>
             {!isOfficialMode && showExplanation && userAnswers[currentQuestionIndex] === currentQ?.correcta && (
               <motion.div
@@ -598,6 +598,17 @@ export default function TestView({
         </motion.div>
         <AnimatePresence>{!isOfficialMode && showExplanation && (<motion.div style={{ width: '100%', maxWidth: '760px', marginBottom: '1.75rem' }} initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.3 }}><div style={{ background: userAnswers[currentQuestionIndex] === currentQ?.correcta ? 'rgba(74,222,128,0.08)' : 'rgba(248,113,113,0.08)', border: `1.5px solid ${userAnswers[currentQuestionIndex] === currentQ?.correcta ? 'rgba(74,222,128,0.3)' : 'rgba(248,113,113,0.3)'}`, borderRadius: '12px', padding: '1.25rem' }}><div style={{ color: userAnswers[currentQuestionIndex] === currentQ?.correcta ? '#86efac' : '#fca5a5', fontWeight: 800, fontSize: '0.95rem', marginBottom: '0.6rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>{userAnswers[currentQuestionIndex] === currentQ?.correcta ? '✓ Correcto' : '✕ Incorrecto'}</div><p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '0.9rem', margin: 0, lineHeight: 1.7 }}>{currentQ?.explicacion || 'Sin explicación disponible'}</p></div></motion.div>)}</AnimatePresence>
         {showExplanation && (<motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} style={{ width: '100%', maxWidth: '760px', display: 'flex', gap: '0.75rem', marginBottom: '1rem', justifyContent: 'center' }}><button onClick={() => toggleFavorite(currentQ?.id)} style={{ padding: '0.75rem 1.25rem', background: isCurrentFav ? 'rgba(255,179,0,0.2)' : 'rgba(255,179,0,0.1)', border: `1.5px solid ${isCurrentFav ? 'rgba(255,179,0,0.5)' : 'rgba(255,179,0,0.2)'}`, borderRadius: '10px', color: '#FFB300', cursor: 'pointer', fontWeight: 700, fontSize: '0.9rem', display: 'flex', alignItems: 'center', gap: '0.4rem', transition: 'all 0.2s' }}><Star size={16} fill={isCurrentFav ? '#FFB300' : 'none'} /> Favorita</button><button onClick={() => toggleDoubt(currentQ?.id)} style={{ padding: '0.75rem 1.25rem', background: doubtQuestions?.includes(currentQ?.id) ? 'rgba(255,179,0,0.2)' : 'rgba(255,179,0,0.1)', border: `1.5px solid ${doubtQuestions?.includes(currentQ?.id) ? 'rgba(255,179,0,0.5)' : 'rgba(255,179,0,0.2)'}`, borderRadius: '10px', color: '#FFB300', cursor: 'pointer', fontWeight: 700, fontSize: '0.9rem', display: 'flex', alignItems: 'center', gap: '0.4rem', transition: 'all 0.2s' }}><Zap size={16} fill={doubtQuestions?.includes(currentQ?.id) ? '#FFB300' : 'none'} /> Duda</button></motion.div>)}
+        {isOfficialMode && (
+          <>
+            <div style={{ height: '90px' }} />
+            <div style={{ position: 'fixed', left: 0, right: 0, bottom: 0, zIndex: 60, padding: '0.75rem 1rem', background: 'rgba(15,20,41,0.97)', borderTop: '1px solid rgba(121,134,203,0.25)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.75rem' }}>
+              <span style={{ color: 'rgba(255,255,255,0.6)', fontSize: '0.85rem', fontWeight: 700 }}>{currentQuestionIndex + 1} / {currentQuestions.length}</span>
+              <button onClick={handleNext} disabled={isSaving} style={{ padding: '0.8rem 1.6rem', borderRadius: '12px', border: 'none', background: 'linear-gradient(135deg, #FFB300 0%, #FFC933 100%)', color: '#0f1429', fontWeight: 800, fontSize: '0.95rem', cursor: 'pointer' }}>
+                {currentQuestionIndex < currentQuestions.length - 1 ? 'Siguiente →' : 'Finalizar'}
+              </button>
+            </div>
+          </>
+        )}
         {showExplanation && (<motion.button whileTap={{ scale: 0.95 }} onClick={handleNext} disabled={isSaving} style={{ padding: '1rem 2.5rem', display: 'flex', alignItems: 'center', gap: '0.75rem', fontSize: '1rem', fontWeight: 800, borderRadius: '12px', border: 'none', background: 'linear-gradient(135deg, #283593 0%, #1a237e 100%)', color: 'white', cursor: isSaving ? 'not-allowed' : 'pointer', fontFamily: "'Sora', system-ui", transition: 'all 0.3s ease', minWidth: '160px', justifyContent: 'center', opacity: isSaving ? 0.6 : 1 }}>{isSaving ? <><Loader2 size={18} className="opo-spin" /> Guardando...</> : currentQuestionIndex < currentQuestions.length - 1 ? <><span>Siguiente</span> <ArrowRight size={18} /></> : <><span>Terminar</span> <Award size={18} /></>}</motion.button>)}
       </div>
       <div style={{ position: 'fixed', bottom: 0, left: 0, right: 0, zIndex: 300 }}>

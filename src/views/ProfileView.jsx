@@ -27,12 +27,13 @@ export default function ProfileView({
   currentView, showSearch, setShowSearch, searchQuery, setSearchQuery, globalStyles, user, userProfileData, isPremium, premiumEnabled = false,
   testHistory, failedQuestions, favoriteQuestions, blockStats: initialBlockStats,
   availableBlocks, newPassword, setNewPassword, passwordMessage, isUpdatingPassword,
-  handleUpdatePassword, notifPermission, requestNotifications, resetStatistics,
+  handleUpdatePassword, handleSendPasswordLink, notifPermission, requestNotifications, resetStatistics,
   isResetting, deleteAccount, setCurrentView, setPaywallDefaultPlan, paywallDefaultPlan,
   fetchUserProfileData, streakToast, modal, doubtQuestions, allQuestions, handleLogout
 }) {
   const [photoUrl, setPhotoUrl] = useState(null);
   const [photoBusy, setPhotoBusy] = useState(false);
+  const [pwdConfirm, setPwdConfirm] = useState(false);
   const [photoError, setPhotoError] = useState('');
 
   const handlePhotoChange = async (e) => {
@@ -181,28 +182,16 @@ export default function ProfileView({
             )}
           </AnimatePresence>
 
-          {/* Cambiar foto de perfil */}
-          <div className="opo-card" style={{ padding: '1rem 1.25rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.75rem', flexWrap: 'wrap' }}>
-            <div>
-              <div style={{ color: 'white', fontWeight: 700, fontSize: '0.92rem' }}>Foto de perfil</div>
-              <div style={{ color: 'rgba(255,255,255,0.4)', fontSize: '0.78rem' }}>JPG o PNG, se recorta a cuadrado.</div>
-            </div>
-            <label style={{ cursor: photoBusy ? 'wait' : 'pointer', background: 'rgba(255,179,0,0.15)', border: '1px solid rgba(255,179,0,0.4)', color: '#FFB300', padding: '0.5rem 0.9rem', borderRadius: '10px', fontWeight: 700, fontSize: '0.82rem' }}>
-              {photoBusy ? 'Subiendo…' : 'Cambiar foto'}
-              <input type="file" accept="image/*" onChange={handlePhotoChange} disabled={photoBusy} style={{ display: 'none' }} />
-            </label>
-            {photoError && <div style={{ width: '100%', color: '#f87171', fontSize: '0.78rem' }}>{photoError}</div>}
-          </div>
-
+          {photoError && <div style={{ color: '#f87171', fontSize: '0.8rem', marginBottom: '0.75rem' }}>{photoError}</div>}
           {/* Avatar + email */}
           <div className="opo-card" style={{ padding: '1.5rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '1rem' }}>
-            <div style={{ width: '52px', height: '52px', borderRadius: '50%', background: 'linear-gradient(135deg, #283593, #1a237e)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, border: '2px solid rgba(255,179,0,0.4)' }}>
+            <label style={{ cursor: photoBusy ? 'wait' : 'pointer', opacity: photoBusy ? 0.5 : 1, width: '52px', height: '52px', borderRadius: '50%', flexShrink: 0, position: 'relative', overflow: 'hidden', display: 'block' }} title="Cambiar foto"><div style={{ width: '100%', height: '100%', borderRadius: '50%', background: 'linear-gradient(135deg, #283593, #1a237e)', display: 'flex', alignItems: 'center', justifyContent: 'center', border: '2px solid rgba(255,179,0,0.4)', boxSizing: 'border-box' }}>
               {(photoUrl || userProfileData?.photoURL) ? (
                 <img src={photoUrl || userProfileData?.photoURL} alt="Foto de perfil" style={{ width: '100%', height: '100%', borderRadius: '50%', objectFit: 'cover' }} />
               ) : <span style={{ fontFamily: "'Sora', system-ui", fontWeight: 800, fontSize: '1.2rem', color: '#FFB300' }}>
                 {(userProfileData?.nombre?.[0] || user?.email?.[0])?.toUpperCase()}
               </span>}
-            </div>
+            </div><input type="file" accept="image/*" onChange={handlePhotoChange} disabled={photoBusy} style={{ display: 'none' }} /></label>
             <div style={{ flex: 1, minWidth: 0 }}>
               {userProfileData?.nombre && <div style={{ color: 'white', fontWeight: 700, fontFamily: "'Sora', system-ui", fontSize: '0.95rem', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{userProfileData.nombre}</div>}
               <div style={{ color: 'rgba(255,255,255,0.45)', fontSize: '0.82rem', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{user?.email}</div>
@@ -214,66 +203,7 @@ export default function ProfileView({
           </div>
 
           {/* Suscripción */}
-          <Section icon={<CreditCard size={15} color="#FFB300" />} title="Suscripción y Acceso">
-            {!premiumEnabled ? (<div style={{ background: 'rgba(74,222,128,0.06)', border: '1px solid rgba(74,222,128,0.2)', borderRadius: '14px', padding: '1rem 1.25rem' }}><div style={{ color: '#4ade80', fontWeight: 800, fontSize: '0.95rem', marginBottom: '0.4rem' }}>Acceso completo y gratuito</div><p style={{ color: 'rgba(255,255,255,0.6)', fontSize: '0.82rem', lineHeight: 1.6, margin: 0 }}>Puedes usar todos los tests, simulacros y estadísticas sin pagar. La app es gratuita y muestra anuncios de forma ocasional. Más adelante ofreceremos una versión Premium.</p></div>) : isPremium ? (
-              <>
-                <div style={{ background: 'linear-gradient(135deg, rgba(255,179,0,0.1), rgba(255,179,0,0.04))', border: '1px solid rgba(255,179,0,0.2)', borderRadius: '14px', padding: '1rem 1.25rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '1rem', flexWrap: 'wrap' }}>
-                  <div>
-                    <div style={{ color: '#FFB300', fontFamily: "'Sora', system-ui", fontWeight: 800, fontSize: '0.95rem' }}>Plan Premium</div>
-                    <div style={{ color: 'rgba(255,255,255,0.45)', fontSize: '0.78rem', marginTop: '0.2rem' }}>Acceso completo · Plan Anual</div>
-                  </div>
-                  <span style={{ background: 'rgba(74,222,128,0.12)', border: '1px solid rgba(74,222,128,0.3)', color: '#4ade80', fontSize: '0.72rem', fontWeight: 700, padding: '0.25rem 0.65rem', borderRadius: '99px', whiteSpace: 'nowrap' }}>● Activo</span>
-                </div>
-                <Row label="Plan" value="Premium — Plan Anual" valueColor="#FFB300" />
-                <Row label="Estado" value="Activo" valueColor="#4ade80" />
-                {joinDate && <Row label="Fecha de acceso" value={joinDate} />}
-                <Row label="Próxima renovación" value={userProfileData?.createdAt ? new Date(new Date(userProfileData.createdAt).setFullYear(new Date(userProfileData.createdAt).getFullYear() + 1)).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' }) : 'Consultar en Google Play'} valueColor="white" />
-                <p style={{ color: 'rgba(255,255,255,0.28)', fontSize: '0.75rem', lineHeight: 1.6, marginTop: '1rem', marginBottom: 0 }}>
-                  Tu suscripción se renovará automáticamente al finalizar el periodo anual. Puedes gestionarla desde los ajustes de Google Play. Para cualquier incidencia escríbenos a <span style={{ color: '#FFB300' }}>perezperezleocadio@gmail.com</span>
-                </p>
-              </>
-            ) : (
-              <>
-                <div style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '14px', padding: '1rem 1.25rem', marginBottom: '1.25rem' }}>
-                  <div style={{ color: 'rgba(255,255,255,0.55)', fontWeight: 700, fontSize: '0.88rem', marginBottom: '0.75rem' }}>Con acceso limitado puedes:</div>
-                  {['Tests de práctica por bloques', 'Repaso de preguntas falladas', 'Flashcards y favoritas'].map((f, i) => (
-                    <div key={i} style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.4rem' }}>
-                      <Check size={13} color="#4ade80" />
-                      <span style={{ color: 'rgba(255,255,255,0.45)', fontSize: '0.82rem' }}>{f}</span>
-                    </div>
-                  ))}
-                  <div style={{ borderTop: '1px solid rgba(255,255,255,0.06)', marginTop: '0.75rem', paddingTop: '0.75rem' }}>
-                    <div style={{ color: 'rgba(255,255,255,0.3)', fontWeight: 700, fontSize: '0.82rem', marginBottom: '0.4rem' }}>Solo con Premium:</div>
-                    {['Simulacro de examen cronometrado', 'Estadísticas avanzadas de rendimiento', 'Actualizaciones del banco de preguntas'].map((f, i) => (
-                      <div key={i} style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.4rem' }}>
-                        <Lock size={13} color="rgba(255,179,0,0.4)" />
-                        <span style={{ color: 'rgba(255,255,255,0.28)', fontSize: '0.82rem' }}>{f}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-                <div style={{ display: 'flex', gap: '0.75rem', marginTop: '0.5rem', marginBottom: '1.25rem' }}>
-                  <div onClick={() => setPaywallDefaultPlan('mensual')} style={{ flex: 1, background: paywallDefaultPlan === 'mensual' ? 'rgba(255,179,0,0.1)' : 'rgba(255,255,255,0.03)', border: paywallDefaultPlan === 'mensual' ? '2px solid #FFB300' : '1.5px solid rgba(255,255,255,0.1)', borderRadius: '16px', padding: '1rem', cursor: 'pointer', textAlign: 'center', transition: 'all 0.2s' }}>
-                    <div style={{ color: paywallDefaultPlan === 'mensual' ? '#FFB300' : 'rgba(255,255,255,0.6)', fontWeight: 700, fontSize: '0.75rem', textTransform: 'uppercase' }}>Mensual</div>
-                    <div style={{ fontFamily: "'Sora', system-ui", fontSize: '1.5rem', fontWeight: 800, color: 'white', margin: '0.3rem 0' }}>2,99€</div>
-                    <div style={{ color: 'rgba(255,255,255,0.4)', fontSize: '0.7rem' }}>Pago Mensual</div>
-                  </div>
-                  <div onClick={() => setPaywallDefaultPlan('anual')} style={{ flex: 1, background: paywallDefaultPlan === 'anual' ? 'rgba(255,179,0,0.1)' : 'rgba(255,255,255,0.03)', border: paywallDefaultPlan === 'anual' ? '2px solid #FFB300' : '1.5px solid rgba(255,255,255,0.1)', borderRadius: '16px', padding: '1rem', cursor: 'pointer', textAlign: 'center', position: 'relative' }}>
-                    {paywallDefaultPlan === 'anual' && <div style={{ position: 'absolute', top: '-10px', left: '50%', transform: 'translateX(-50%)', background: '#FFB300', color: '#1a1200', fontSize: '0.6rem', fontWeight: 800, padding: '0.1rem 0.5rem', borderRadius: '99px' }}>RECOMENDADO</div>}
-                    <div style={{ color: paywallDefaultPlan === 'anual' ? '#FFB300' : 'rgba(255,255,255,0.6)', fontWeight: 700, fontSize: '0.75rem', textTransform: 'uppercase' }}>Anual</div>
-                    <div style={{ fontFamily: "'Sora', system-ui", fontSize: '1.5rem', fontWeight: 800, color: 'white', margin: '0.3rem 0' }}>14,99€</div>
-                    <div style={{ color: 'rgba(255,255,255,0.4)', fontSize: '0.7rem' }}>Pago Anual</div>
-                  </div>
-                </div>
-                <button onClick={() => setCurrentView('paywall')} style={{ width: '100%', background: '#FFB300', color: '#1a1200', border: 'none', borderRadius: '14px', padding: '1.1rem', fontFamily: "'Sora', system-ui", fontWeight: 800, fontSize: '1rem', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.6rem' }}>
-                  <Smartphone size={18} /> {paywallDefaultPlan === 'mensual' ? 'Suscribirme por 2,99€ / mes' : 'Suscribirme por 14,99€ / año'}
-                </button>
-                <p style={{ textAlign: 'center', color: 'rgba(255,255,255,0.2)', fontSize: '0.75rem', marginTop: '0.75rem', marginBottom: 0 }}>Pago seguro gestionado por Google Play</p>
-              </>
-            )}
-          </Section>
-
-          {/* Estadísticas */}
+                    {/* Estadísticas */}
           <Section icon={<BarChart3 size={15} color="#7986CB" />} title="Mis Estadísticas">
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '0.65rem', marginBottom: '1.25rem' }}>
               {[
@@ -351,21 +281,32 @@ export default function ProfileView({
           {/* Seguridad */}
           <Section icon={<KeyRound size={15} color="#7986CB" />} title="Seguridad">
             {passwordMessage.text && (
-              <div style={{ background: passwordMessage.type === 'error' ? 'rgba(226,75,74,0.12)' : 'rgba(74,222,128,0.1)', border: `1px solid ${passwordMessage.type === 'error' ? 'rgba(226,75,74,0.3)' : 'rgba(74,222,128,0.25)'}`, borderRadius: '10px', padding: '0.75rem', color: passwordMessage.type === 'error' ? '#f87171' : '#86efac', fontSize: '0.85rem', marginBottom: '1rem' }}>
+              <div style={{ background: passwordMessage.type === 'error' ? 'rgba(226,75,74,0.12)' : 'rgba(74,222,128,0.1)', border: '1px solid ' + (passwordMessage.type === 'error' ? 'rgba(226,75,74,0.3)' : 'rgba(74,222,128,0.3)'), borderRadius: '12px', padding: '0.75rem 1rem', marginBottom: '0.75rem', color: passwordMessage.type === 'error' ? '#f87171' : '#4ade80', fontSize: '0.85rem' }}>
                 {passwordMessage.text}
               </div>
             )}
-            <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
-              <div style={{ position: 'relative', flex: 1, minWidth: '200px' }}>
-                <Lock size={15} color="rgba(255,255,255,0.25)" style={{ position: 'absolute', left: '0.9rem', top: '50%', transform: 'translateY(-50%)' }} />
-                <input type="password" value={newPassword} onChange={e => setNewPassword(e.target.value)}
-                  className="opo-input" style={{ paddingLeft: '2.4rem' }} placeholder="Nueva contraseña (mín. 6)" minLength={6} />
-              </div>
-              <motion.button whileTap={{ scale: 0.95 }} onClick={handleUpdatePassword} disabled={isUpdatingPassword || newPassword.length < 6} className="opo-btn-primary"
-                style={{ padding: '0.75rem 1.25rem', display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.9rem', borderRadius: '12px' }}>
-                {isUpdatingPassword ? <Loader2 size={16} className="opo-spin" /> : 'Actualizar'}
+            {!pwdConfirm ? (
+              <motion.button whileTap={{ scale: 0.97 }} onClick={() => setPwdConfirm(true)} className="opo-btn-primary"
+                style={{ width: '100%', padding: '0.85rem', borderRadius: '12px', fontSize: '0.92rem' }}>
+                Cambiar contraseña
               </motion.button>
-            </div>
+            ) : (
+              <div style={{ background: 'rgba(121,134,203,0.08)', border: '1px solid rgba(121,134,203,0.25)', borderRadius: '14px', padding: '1rem 1.1rem' }}>
+                <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '0.85rem', lineHeight: 1.6, margin: '0 0 0.9rem' }}>
+                  Te enviaremos un enlace a <strong style={{ color: 'white' }}>{user?.email}</strong>. Ábrelo desde este dispositivo para crear una contraseña nueva. Tu contraseña actual seguirá funcionando hasta que la cambies.
+                </p>
+                <div style={{ display: 'flex', gap: '0.6rem' }}>
+                  <motion.button whileTap={{ scale: 0.97 }} disabled={isUpdatingPassword} onClick={async () => { await handleSendPasswordLink(); setPwdConfirm(false); }} className="opo-btn-primary"
+                    style={{ flex: 1, padding: '0.75rem', borderRadius: '12px', fontSize: '0.88rem' }}>
+                    {isUpdatingPassword ? <Loader2 size={16} className="opo-spin" /> : 'Enviar enlace'}
+                  </motion.button>
+                  <motion.button whileTap={{ scale: 0.97 }} onClick={() => setPwdConfirm(false)}
+                    style={{ flex: 1, padding: '0.75rem', borderRadius: '12px', fontSize: '0.88rem', background: 'none', border: '1px solid rgba(255,255,255,0.15)', color: 'rgba(255,255,255,0.6)', cursor: 'pointer' }}>
+                    Cancelar
+                  </motion.button>
+                </div>
+              </div>
+            )}
           </Section>
 
           {/* SOPORTE */}
