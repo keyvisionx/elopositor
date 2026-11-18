@@ -265,14 +265,14 @@ export default function Home({ onGoToLogin, onGoToRegister }) {
             El Opositor<span style={{ color:'#FFB300' }}>.</span>
           </span>
         </div>
-        <motion.button 
+        <div style={{ display:'flex', gap:'0.5rem' }}><motion.button whileTap={{ scale: 0.95 }} onClick={onGoToRegister} style={{ padding:'0.55rem 1.1rem', fontSize:'0.88rem', borderRadius:'10px', background:'transparent', border:'1px solid rgba(121,134,203,0.45)', color:'#7986CB', fontWeight:700, cursor:'pointer' }}>Registrarse</motion.button><motion.button 
           whileTap={{ scale: 0.95 }}
           className="home-btn-gold" 
           onClick={onGoToLogin}
           style={{ padding:'0.55rem 1.1rem', fontSize:'0.88rem', display:'flex', alignItems:'center', gap:'0.4rem', borderRadius:'10px' }}
         >
           Acceder <ArrowRight size={15} />
-        </motion.button>
+        </motion.button></div>
       </motion.nav>
 
       {/* HERO */}
@@ -302,34 +302,14 @@ export default function Home({ onGoToLogin, onGoToRegister }) {
             </h1>
 
             <p style={{ color:'rgba(255,255,255,0.55)', fontSize:'1rem', lineHeight:1.65, margin:'0 0 1.75rem', maxWidth:'380px' }}>
-              El simulador de oposiciones más completo de España. Tests reales, estadísticas avanzadas y todo lo que necesitas para{' '}
+              Simulador de oposiciones con tests, simulacros y estadísticas para{' '}
               <strong style={{ color:'rgba(255,255,255,0.85)' }}>conseguir tu plaza.</strong>
             </p>
 
             <div style={{ display:'flex', gap:'0.75rem', flexWrap:'wrap', marginBottom:'1.25rem' }} className="home-hero-btns">
-              <motion.button 
-                whileTap={{ scale: 0.95 }}
-                className="home-btn-gold" 
-                onClick={onGoToRegister}
-                style={{ padding:'0.9rem 1.75rem', fontSize:'0.95rem', display:'flex', alignItems:'center', gap:'0.5rem', borderRadius:'14px' }}
-              >
-                Empezar ahora <ArrowRight size={17} />
+              <motion.button whileTap={{ scale: 0.95 }} className="home-btn-gold" onClick={onGoToRegister} style={{ padding:'0.9rem 1.75rem', fontSize:'0.95rem', display:'flex', alignItems:'center', gap:'0.5rem', borderRadius:'14px' }}>
+                Empieza gratis <ArrowRight size={17} />
               </motion.button>
-              <motion.button 
-                whileTap={{ scale: 0.95 }}
-                className="home-btn-outline" 
-                onClick={onGoToLogin}
-                style={{ padding:'0.9rem 1.25rem', fontSize:'0.95rem', display:'flex', alignItems:'center', gap:'0.5rem', borderRadius:'14px' }}
-              >
-                Iniciar sesión
-              </motion.button>
-            </div>
-
-            <div style={{ display:'flex', alignItems:'center', gap:'0.5rem' }}>
-              <CheckCircle2 size={14} color="#4ade80" />
-              <span style={{ color:'rgba(255,255,255,0.38)', fontSize:'0.8rem' }}>Acceso completo por solo</span>
-              <span style={{ color:'#FFB300', fontFamily:"'Sora',system-ui", fontWeight:800, fontSize:'0.9rem' }}>14,99€</span>
-              <span style={{ color:'rgba(255,255,255,0.25)', fontSize:'0.78rem' }}>· pago único</span>
             </div>
           </motion.div>
 
@@ -360,173 +340,6 @@ export default function Home({ onGoToLogin, onGoToRegister }) {
             />
           </motion.div>
 
-        </div>
-      </motion.div>
-
-      {/* STATS (Aparece al hacer scroll) */}
-      <motion.div 
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: "-50px" }}
-        variants={fadeInUp}
-        style={{ background:'rgba(40,53,147,0.2)', borderTop:'1px solid rgba(121,134,203,0.1)', borderBottom:'1px solid rgba(121,134,203,0.1)', padding:'1.5rem 1.25rem', margin:'1rem 0' }}
-      >
-        <div style={{ display:'grid', gridTemplateColumns:'repeat(3, 1fr)', gap:'0.5rem', maxWidth:'500px', margin:'0 auto' }}>
-          {[
-            { num: '+440', label: 'Preguntas de práctica' },
-            { num: '+500', label: 'Opositores activos' },
-            { num: '4.9★', label: 'Valoración media' },
-          ].map((s, i) => (
-            <div key={i} className="home-stat">
-              <div className="home-stat-num">{s.num}</div>
-              <div className="home-stat-label">{s.label}</div>
-            </div>
-          ))}
-        </div>
-      </motion.div>
-
-      {/* BANNER PUBLICIDAD — entre stats y tipos de oposición */}
-      {/* PUBLICIDAD DESACTIVADA: <AdStrip slot={0} /> */}
-
-      {/* TIPOS DE OPOSICIÓN */}
-      <motion.div 
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: "-50px" }}
-        variants={staggerContainer}
-        style={{ padding:'2rem 1.25rem 1rem', maxWidth:'600px', margin:'0 auto' }}
-      >
-        <p style={{ color:'rgba(255,255,255,0.35)', fontSize:'0.72rem', fontWeight:700, textTransform:'uppercase', letterSpacing:'0.1em', textAlign:'center', marginBottom:'1rem' }}>
-          Oposiciones disponibles y próximamente
-        </p>
-        <div style={{ display:'flex', flexWrap:'wrap', gap:'0.5rem', justifyContent:'center' }}>
-          {oposTypes.map((o, i) => (
-            <motion.span 
-              variants={fadeInUp}
-              whileHover={{ scale: 1.05 }}
-              key={i} 
-              className={`home-opos-pill ${o.active ? 'home-opos-active' : 'home-opos-coming'}`}
-            >
-              {o.emoji} {o.name}
-              {!o.active && <span className="home-badge-soon">Pronto</span>}
-            </motion.span>
-          ))}
-        </div>
-      </motion.div>
-
-      {/* FEATURES */}
-      <motion.div 
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: "-50px" }}
-        variants={staggerContainer}
-        style={{ padding:'1.5rem 1.25rem 2rem', maxWidth:'600px', margin:'0 auto' }}
-      >
-        <motion.h2 variants={fadeInUp} style={{ fontFamily:"'Sora',system-ui", fontSize:'1.35rem', fontWeight:800, color:'white', textAlign:'center', marginBottom:'1.25rem', letterSpacing:'-0.02em' }}>
-          Todo lo que necesitas para aprobar
-        </motion.h2>
-        <div style={{ display:'grid', gridTemplateColumns:'repeat(2, 1fr)', gap:'0.75rem' }}>
-          {features.map((f, i) => (
-            <motion.div variants={fadeInUp} key={i} className="home-feature-card">
-              <div style={{ color:'#FFB300', marginBottom:'0.6rem' }}>{f.icon}</div>
-              <div style={{ fontFamily:"'Sora',system-ui", fontWeight:700, color:'white', fontSize:'0.88rem', marginBottom:'0.3rem' }}>{f.title}</div>
-              <div style={{ color:'rgba(255,255,255,0.45)', fontSize:'0.78rem', lineHeight:1.5 }}>{f.desc}</div>
-            </motion.div>
-          ))}
-        </div>
-      </motion.div>
-
-      {/* PLANES Y PRECIOS (oculto hasta tener los pagos configurados: SHOW_PLANS) */}
-      {SHOW_PLANS && (
-      <motion.div
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: "-50px" }}
-        variants={staggerContainer}
-        style={{ padding:'3rem 1.25rem', maxWidth:'1000px', margin:'0 auto' }}
-      >
-        <motion.h2 variants={fadeInUp} style={{ fontFamily:"'Sora',system-ui", fontSize:'2rem', fontWeight:800, color:'white', textAlign:'center', marginBottom:'1rem', letterSpacing:'-0.02em' }}>
-          Planes y precios
-        </motion.h2>
-        <motion.p variants={fadeInUp} style={{ color:'rgba(255,255,255,0.45)', fontSize:'0.95rem', textAlign:'center', maxWidth:'500px', margin:'0 auto 2.5rem' }}>
-          Elige el plan que mejor se adapte a tu preparación. Todos incluyen acceso inmediato.
-        </motion.p>
-        <div style={{ display:'grid', gridTemplateColumns:'repeat(auto-fit, minmax(280px, 1fr))', gap:'1.5rem', maxWidth:'1000px', margin:'0 auto' }}>
-          {PLANS.map((plan) => (
-            <motion.div
-              key={plan.id}
-              variants={fadeInUp}
-              style={{ ...plan.card, borderRadius:'16px', overflow:'hidden', display:'flex', flexDirection:'column' }}
-            >
-              {plan.badge && (
-                <div style={{ position:'absolute', top:0, right:0, background:'#FFB300', color:'#1a1200', padding:'0.4rem 0.8rem', fontSize:'0.7rem', fontWeight:700, letterSpacing:'0.05em' }}>
-                  {plan.badge}
-                </div>
-              )}
-              <div style={{ ...plan.head, padding:'1.5rem' }}>
-                <div style={{ fontFamily:"'Sora',system-ui", fontSize:'1.1rem', fontWeight:700, color:plan.nameColor, marginBottom:'0.5rem' }}>{plan.name}</div>
-                <div style={{ fontFamily:"'Sora',system-ui", fontSize:'2.5rem', fontWeight:800, color:plan.priceColor, lineHeight:1 }}>{plan.price}</div>
-                <div style={{ color:plan.unitColor, fontSize:'0.85rem', marginTop:'0.3rem' }}>{plan.unit}</div>
-                {plan.save && (
-                  <div style={{ background:'rgba(74,222,128,0.2)', color:'#4ade80', padding:'0.4rem 0.8rem', borderRadius:'6px', fontSize:'0.75rem', fontWeight:700, marginTop:'0.8rem', textAlign:'center' }}>
-                    {plan.save}
-                  </div>
-                )}
-              </div>
-              <div style={{ padding:'1.5rem', flex:1, display:'flex', flexDirection:'column' }}>
-                <div style={{ marginBottom:'1.5rem' }}>
-                  <div style={{ fontWeight:600, color:'white', fontSize:'0.9rem', marginBottom:'0.75rem' }}>{plan.intro}</div>
-                  {plan.items.map((item) => (
-                    <div key={item} style={{ display:'flex', alignItems:'flex-start', gap:'0.6rem', marginBottom:'0.6rem' }}>
-                      <CheckCircle2 size={16} color={plan.check} style={{ marginTop:'0.2rem', flexShrink:0 }} />
-                      <span style={{ color:plan.itemColor, fontSize:'0.85rem' }}>{item}</span>
-                    </div>
-                  ))}
-                </div>
-                <motion.button
-                  whileTap={{ scale: 0.95 }}
-                  className={plan.btnClass}
-                  onClick={onGoToRegister}
-                  style={{ width:'100%', padding:'0.8rem 1rem', fontSize:'0.9rem', marginTop:'auto', borderRadius:'10px', ...plan.btnStyle }}
-                >
-                  Comenzar
-                </motion.button>
-              </div>
-            </motion.div>
-          ))}
-        </div>
-        <p style={{ color:'rgba(255,255,255,0.3)', fontSize:'0.8rem', textAlign:'center', marginTop:'2rem' }}>
-          Todos los planes incluyen cancelación flexible. Sin contratos de larga duración.
-        </p>
-      </motion.div>
-      )}
-
-      {/* CTA FINAL */}
-      <motion.div
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: "-50px" }}
-        variants={fadeInUp}
-        style={{ padding:'2rem 1.25rem 3rem', textAlign:'center', maxWidth:'480px', margin:'0 auto' }}
-      >
-        <div style={{ background:'rgba(40,53,147,0.3)', border:'1px solid rgba(121,134,203,0.2)', borderRadius:'20px', padding:'2rem 1.5rem' }}>
-          <div style={{ fontFamily:"'Sora',system-ui", fontSize:'1.5rem', fontWeight:800, color:'white', marginBottom:'0.5rem', lineHeight:1.2 }}>
-            ¿Listo para conseguir<br /><span style={{ color:'#FFB300' }}>tu plaza?</span>
-          </div>
-          <p style={{ color:'rgba(255,255,255,0.45)', fontSize:'0.88rem', marginBottom:'1.5rem', lineHeight:1.6 }}>
-            Únete a más de 500 opositores que ya se preparan con El Opositor.
-          </p>
-          <motion.button 
-            whileTap={{ scale: 0.95 }}
-            className="home-btn-gold" 
-            onClick={onGoToRegister}
-            style={{ width:'100%', padding:'1rem', fontSize:'1rem', display:'flex', alignItems:'center', justifyContent:'center', gap:'0.5rem', borderRadius:'14px' }}
-          >
-            Acceder al Simulador <Zap size={18} />
-          </motion.button>
-          <p style={{ color:'rgba(255,255,255,0.25)', fontSize:'0.75rem', marginTop:'0.9rem' }}>
-            Pago único de 14,99€ · Sin suscripciones · Acceso de por vida
-          </p>
         </div>
       </motion.div>
 
@@ -713,6 +526,149 @@ export default function Home({ onGoToLogin, onGoToRegister }) {
 
           </div>
 
+        </div>
+      </motion.div>
+
+      {/* BANNER PUBLICIDAD — entre stats y tipos de oposición */}
+      {/* PUBLICIDAD DESACTIVADA: <AdStrip slot={0} /> */}
+
+      {/* FEATURES */}
+      <motion.div 
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, margin: "-50px" }}
+        variants={staggerContainer}
+        style={{ padding:'1.5rem 1.25rem 2rem', maxWidth:'600px', margin:'0 auto' }}
+      >
+        <motion.h2 variants={fadeInUp} style={{ fontFamily:"'Sora',system-ui", fontSize:'1.35rem', fontWeight:800, color:'white', textAlign:'center', marginBottom:'1.25rem', letterSpacing:'-0.02em' }}>
+          Todo lo que necesitas para aprobar
+        </motion.h2>
+        <div style={{ display:'grid', gridTemplateColumns:'repeat(2, 1fr)', gap:'0.75rem' }}>
+          {features.map((f, i) => (
+            <motion.div variants={fadeInUp} key={i} className="home-feature-card">
+              <div style={{ color:'#FFB300', marginBottom:'0.6rem' }}>{f.icon}</div>
+              <div style={{ fontFamily:"'Sora',system-ui", fontWeight:700, color:'white', fontSize:'0.88rem', marginBottom:'0.3rem' }}>{f.title}</div>
+              <div style={{ color:'rgba(255,255,255,0.45)', fontSize:'0.78rem', lineHeight:1.5 }}>{f.desc}</div>
+            </motion.div>
+          ))}
+        </div>
+      </motion.div>
+
+      {/* TIPOS DE OPOSICIÓN */}
+      <motion.div 
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, margin: "-50px" }}
+        variants={staggerContainer}
+        style={{ padding:'2rem 1.25rem 1rem', maxWidth:'600px', margin:'0 auto' }}
+      >
+        <p style={{ color:'rgba(255,255,255,0.35)', fontSize:'0.72rem', fontWeight:700, textTransform:'uppercase', letterSpacing:'0.1em', textAlign:'center', marginBottom:'1rem' }}>
+          Oposiciones disponibles y próximamente
+        </p>
+        <div style={{ display:'flex', flexWrap:'wrap', gap:'0.5rem', justifyContent:'center' }}>
+          {oposTypes.map((o, i) => (
+            <motion.span 
+              variants={fadeInUp}
+              whileHover={{ scale: 1.05 }}
+              key={i} 
+              className={`home-opos-pill ${o.active ? 'home-opos-active' : 'home-opos-coming'}`}
+            >
+              {o.emoji} {o.name}
+              {!o.active && <span className="home-badge-soon">Pronto</span>}
+            </motion.span>
+          ))}
+        </div>
+      </motion.div>
+
+      {/* PLANES Y PRECIOS (oculto hasta tener los pagos configurados: SHOW_PLANS) */}
+      {SHOW_PLANS && (
+      <motion.div
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, margin: "-50px" }}
+        variants={staggerContainer}
+        style={{ padding:'3rem 1.25rem', maxWidth:'1000px', margin:'0 auto' }}
+      >
+        <motion.h2 variants={fadeInUp} style={{ fontFamily:"'Sora',system-ui", fontSize:'2rem', fontWeight:800, color:'white', textAlign:'center', marginBottom:'1rem', letterSpacing:'-0.02em' }}>
+          Planes y precios
+        </motion.h2>
+        <motion.p variants={fadeInUp} style={{ color:'rgba(255,255,255,0.45)', fontSize:'0.95rem', textAlign:'center', maxWidth:'500px', margin:'0 auto 2.5rem' }}>
+          Elige el plan que mejor se adapte a tu preparación. Todos incluyen acceso inmediato.
+        </motion.p>
+        <div style={{ display:'grid', gridTemplateColumns:'repeat(auto-fit, minmax(280px, 1fr))', gap:'1.5rem', maxWidth:'1000px', margin:'0 auto' }}>
+          {PLANS.map((plan) => (
+            <motion.div
+              key={plan.id}
+              variants={fadeInUp}
+              style={{ ...plan.card, borderRadius:'16px', overflow:'hidden', display:'flex', flexDirection:'column' }}
+            >
+              {plan.badge && (
+                <div style={{ position:'absolute', top:0, right:0, background:'#FFB300', color:'#1a1200', padding:'0.4rem 0.8rem', fontSize:'0.7rem', fontWeight:700, letterSpacing:'0.05em' }}>
+                  {plan.badge}
+                </div>
+              )}
+              <div style={{ ...plan.head, padding:'1.5rem' }}>
+                <div style={{ fontFamily:"'Sora',system-ui", fontSize:'1.1rem', fontWeight:700, color:plan.nameColor, marginBottom:'0.5rem' }}>{plan.name}</div>
+                <div style={{ fontFamily:"'Sora',system-ui", fontSize:'2.5rem', fontWeight:800, color:plan.priceColor, lineHeight:1 }}>{plan.price}</div>
+                <div style={{ color:plan.unitColor, fontSize:'0.85rem', marginTop:'0.3rem' }}>{plan.unit}</div>
+                {plan.save && (
+                  <div style={{ background:'rgba(74,222,128,0.2)', color:'#4ade80', padding:'0.4rem 0.8rem', borderRadius:'6px', fontSize:'0.75rem', fontWeight:700, marginTop:'0.8rem', textAlign:'center' }}>
+                    {plan.save}
+                  </div>
+                )}
+              </div>
+              <div style={{ padding:'1.5rem', flex:1, display:'flex', flexDirection:'column' }}>
+                <div style={{ marginBottom:'1.5rem' }}>
+                  <div style={{ fontWeight:600, color:'white', fontSize:'0.9rem', marginBottom:'0.75rem' }}>{plan.intro}</div>
+                  {plan.items.map((item) => (
+                    <div key={item} style={{ display:'flex', alignItems:'flex-start', gap:'0.6rem', marginBottom:'0.6rem' }}>
+                      <CheckCircle2 size={16} color={plan.check} style={{ marginTop:'0.2rem', flexShrink:0 }} />
+                      <span style={{ color:plan.itemColor, fontSize:'0.85rem' }}>{item}</span>
+                    </div>
+                  ))}
+                </div>
+                <motion.button
+                  whileTap={{ scale: 0.95 }}
+                  className={plan.btnClass}
+                  onClick={onGoToRegister}
+                  style={{ width:'100%', padding:'0.8rem 1rem', fontSize:'0.9rem', marginTop:'auto', borderRadius:'10px', ...plan.btnStyle }}
+                >
+                  Comenzar
+                </motion.button>
+              </div>
+            </motion.div>
+          ))}
+        </div>
+        <p style={{ color:'rgba(255,255,255,0.3)', fontSize:'0.8rem', textAlign:'center', marginTop:'2rem' }}>
+          Todos los planes incluyen cancelación flexible. Sin contratos de larga duración.
+        </p>
+      </motion.div>
+      )}
+
+      {/* CTA FINAL */}
+      <motion.div
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, margin: "-50px" }}
+        variants={fadeInUp}
+        style={{ padding:'2rem 1.25rem 3rem', textAlign:'center', maxWidth:'480px', margin:'0 auto' }}
+      >
+        <div style={{ background:'rgba(40,53,147,0.3)', border:'1px solid rgba(121,134,203,0.2)', borderRadius:'20px', padding:'2rem 1.5rem' }}>
+          <div style={{ fontFamily:"'Sora',system-ui", fontSize:'1.5rem', fontWeight:800, color:'white', marginBottom:'0.5rem', lineHeight:1.2 }}>
+            ¿Listo para conseguir<br /><span style={{ color:'#FFB300' }}>tu plaza?</span>
+          </div>
+          <p style={{ color:'rgba(255,255,255,0.45)', fontSize:'0.88rem', marginBottom:'1.5rem', lineHeight:1.6 }}>
+            Empieza a practicar hoy con El Opositor. Es gratis.
+          </p>
+          <motion.button 
+            whileTap={{ scale: 0.95 }}
+            className="home-btn-gold" 
+            onClick={onGoToRegister}
+            style={{ width:'100%', padding:'1rem', fontSize:'1rem', display:'flex', alignItems:'center', justifyContent:'center', gap:'0.5rem', borderRadius:'14px' }}
+          >
+            Acceder al Simulador <Zap size={18} />
+          </motion.button>
+          
         </div>
       </motion.div>
 
