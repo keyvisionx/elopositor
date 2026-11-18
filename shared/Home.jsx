@@ -348,7 +348,7 @@ export default function Home({ onGoToLogin, onGoToRegister }) {
           >
             <motion.img
               animate={floatAnimation}
-              src="/opositor-hero.png"
+              src="/opositor-hero.webp"
               alt="El Opositor — superhéroe de las oposiciones"
               style={{
                 width:'100%',
@@ -630,7 +630,7 @@ export default function Home({ onGoToLogin, onGoToRegister }) {
             {/* Phone mockup flotando animado */}
             <motion.img
               animate={floatAnimation}
-              src="/mobileHome.png"
+              src="/mobileHome.webp"
               alt="El Opositor app en móvil"
               className="home-app-phone"
               style={{

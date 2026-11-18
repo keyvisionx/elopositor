@@ -19,3 +19,13 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+
+# ── El Opositor: reglas para Capacitor y plugins (se cargan por reflexión) ──
+-keepattributes *Annotation*, Signature, InnerClasses, EnclosingMethod, SourceFile, LineNumberTable
+-keep class com.getcapacitor.** { *; }
+-keep class * extends com.getcapacitor.Plugin { *; }
+-keep @com.getcapacitor.annotation.CapacitorPlugin class * { *; }
+-keep class com.leo.elopositor.** { *; }
+-keep class com.getcapacitor.community.** { *; }
+-keep class com.revenuecat.** { *; }
+-dontwarn com.getcapacitor.**

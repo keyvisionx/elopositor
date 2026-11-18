@@ -1151,9 +1151,9 @@ export default function App() {
         const newTotalXp = totalXp + totalXpEarned;
 
         // Obtener historial completo para validaciones de badges
-        const historySnapshot = await getDocs(historyRef);
-        const allHistoryTests = historySnapshot.docs.map(doc => ({ ...doc.data() }));
-        allHistoryTests.push(newRecord);
+        // Usamos el historial ya sincronizado (onSnapshot) en vez de leer toda la colección.
+        // El registro recién guardado se quita por fecha para no contarlo dos veces.
+        const allHistoryTests = [...testHistory.filter(r => r.date !== newRecord.date), newRecord];
 
         // Verificar badges desbloqueados
         await checkAndUnlockBadges(newTotalXp, testResult, allHistoryTests);
