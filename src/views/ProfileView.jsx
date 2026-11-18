@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from 'react';
 import { getStorage, ref as storageRef, uploadBytes, getDownloadURL } from 'firebase/storage';
-import { getFirestore, doc as fsDoc, setDoc } from 'firebase/firestore';
-import { UserCircle, Home as HomeIcon, CreditCard, BarChart3, KeyRound, Mail, Trash2, Loader2, Check, Lock, Smartphone, LogOut, Power } from 'lucide-react';
+import { getFirestore, doc as fsDoc, setDoc, collection, query, where, getDocs, limit } from 'firebase/firestore';
+import { weekKey } from '../utils/study';
+import { UserCircle, Home as HomeIcon, CreditCard, BarChart3, KeyRound, Mail, Trash2, Loader2, Check, Lock, Smartphone, LogOut, Power, Award } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { calculateBlockStats } from '../utils/testHelpers';
 import { BottomNav } from '../components/BottomNav';
@@ -77,6 +78,19 @@ export default function ProfileView({
   });
 
   useEffect(() => { if (!editData) fillForm(); }, [userProfileData, editData]);
+
+  // Liga semanal: filas de esta semana, ordenadas por aciertos
+  const [league, setLeague] = useState(null);
+  useEffect(() => {
+    if (!user?.uid) return;
+    const week = weekKey();
+    getDocs(query(collection(getFirestore(), 'leaderboard'), where('week', '==', week), limit(200)))
+      .then(snap => {
+        const rows = snap.docs.map(d => d.data()).sort((a, b) => (b.correct || 0) - (a.correct || 0));
+        setLeague(rows);
+      })
+      .catch(() => setLeague([]));
+  }, [user?.uid, testHistory.length]);
 
   const handleSaveData = async () => {
     const username = form.username.trim();
@@ -308,6 +322,44 @@ export default function ProfileView({
                 </div>
               </>
             )}
+          </Section>
+
+          {/* Liga semanal */}
+          <Section icon={<Award size={15} color="#FFB300" />} title="Liga de esta semana">
+            {league === null ? (
+              <p style={{ color: 'rgba(255,255,255,0.35)', fontSize: '0.85rem', margin: 0 }}>Cargando…</p>
+            ) : league.length === 0 ? (
+              <p style={{ color: 'rgba(255,255,255,0.35)', fontSize: '0.85rem', margin: 0 }}>Nadie ha hecho tests esta semana todavía. ¡Sé el primero!</p>
+            ) : (() => {
+              const myIndex = league.findIndex(r => r.uid === user?.uid);
+              const top = league.slice(0, 10);
+              const rowStyle = (mine) => ({ display: 'flex', alignItems: 'center', gap: '0.75rem', padding: '0.6rem 0.75rem', borderRadius: '10px', background: mine ? 'rgba(255,179,0,0.1)' : 'transparent', border: mine ? '1px solid rgba(255,179,0,0.3)' : '1px solid transparent', marginBottom: '0.3rem' });
+              const renderRow = (r, i) => {
+                const mine = r.uid === user?.uid;
+                return (
+                  <div key={r.uid} style={rowStyle(mine)}>
+                    <span style={{ width: '26px', color: '#FFB300', fontFamily: "'Sora', system-ui", fontWeight: 800 }}>{i + 1}</span>
+                    <span style={{ flex: 1, color: mine ? 'white' : 'rgba(255,255,255,0.7)', fontWeight: mine ? 800 : 600, fontSize: '0.88rem', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{mine ? 'Tú' : (r.name || 'Anónimo')}</span>
+                    <span style={{ color: 'rgba(255,255,255,0.5)', fontSize: '0.8rem' }}>{r.tests || 0} tests</span>
+                    <span style={{ color: '#86efac', fontWeight: 800, fontFamily: "'Sora', system-ui", fontSize: '0.88rem' }}>{r.correct || 0} ✓</span>
+                  </div>
+                );
+              };
+              return (
+                <>
+                  {top.map(renderRow)}
+                  {myIndex >= 10 && (
+                    <>
+                      <div style={{ color: 'rgba(255,255,255,0.3)', textAlign: 'center', fontSize: '0.8rem' }}>…</div>
+                      {renderRow(league[myIndex], myIndex)}
+                    </>
+                  )}
+                </>
+              );
+            })()}
+            <p style={{ color: 'rgba(255,255,255,0.3)', fontSize: '0.72rem', margin: '0.75rem 0 0', lineHeight: 1.5 }}>
+              Se muestra tu nombre de usuario. Si no tienes uno, aparecerás como Anónimo. Se reinicia cada semana.
+            </p>
           </Section>
 
           {/* Estadísticas */}

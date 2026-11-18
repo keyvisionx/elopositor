@@ -29,8 +29,10 @@ import {
 } from 'firebase/auth';
 import {
   collection, addDoc, onSnapshot,
-  doc, setDoc, arrayUnion, arrayRemove, getDocs, deleteDoc, getDoc
+  doc, setDoc, arrayUnion, arrayRemove, getDocs, deleteDoc, getDoc, increment
 } from 'firebase/firestore';
+import { REVIEW_DAYS, REVIEW_GRADUATE_STEP, DAY_MS, dueFailedIds, weekKey } from './utils/study';
+import StudyPlanCard from './components/StudyPlanCard';
 
 import { auth, db } from './firebase';
 
@@ -107,6 +109,8 @@ export default function App() {
   // Estados de Base de Datos Firebase
   const [testHistory, setTestHistory] = useState([]);
   const [failedQuestions, setFailedQuestions] = useState([]);
+  // Programación del repaso espaciado: { [idPregunta]: { step, next } }
+  const [failedReview, setFailedReview] = useState({});
   const [favoriteQuestions, setFavoriteQuestions] = useState([]); 
   const [isSaving, setIsSaving] = useState(false);
   const [isResetting, setIsResetting] = useState(false); 
@@ -525,6 +529,7 @@ export default function App() {
     const unsubscribeProgress = onSnapshot(progressRef, (docSnap) => {
       if (docSnap.exists()) {
         const data = docSnap.data();
+        setFailedReview(data.review || {});
         if (data.failedIds) setFailedQuestions(data.failedIds);
         else setFailedQuestions([]);
 
@@ -959,8 +964,14 @@ export default function App() {
 
   const startFailedTest = () => {
     if (failedQuestions.length === 0) return;
+    // Solo las preguntas que toca repasar hoy (repaso espaciado)
+    const dueIds = dueFailedIds(failedQuestions, failedReview);
+    if (dueIds.length === 0) {
+      showAlert('Sin repasos para hoy', 'Tus falladas están programadas para repasar más adelante. Vuelve mañana.');
+      return;
+    }
     updateStreak();
-    const failedQuestionsData = allQuestions.filter(q => failedQuestions.includes(q.id));
+    const failedQuestionsData = allQuestions.filter(q => dueIds.includes(q.id));
     prepareAndStartTest(failedQuestionsData, 'failed');
   };
 
@@ -1168,14 +1179,26 @@ export default function App() {
         const historyRef = collection(db, 'users', user.uid, 'history');
         await addDoc(historyRef, newRecord);
 
+        const nowMs = Date.now();
         const newFailedIds = [];
         const resolvedFailedIds = [];
+        const reviewPatch = {};
         currentQuestions.forEach((q, idx) => {
           const ans = userAnswers[idx];
+          if (ans === null || ans === undefined) return;
+          const inFailed = failedQuestions.includes(q.id);
+          const prev = failedReview[q.id];
           if (ans === q.correcta) {
-            if (failedQuestions.includes(q.id)) resolvedFailedIds.push(q.id);
-          } else if (ans !== null && ans !== undefined) {
-            if (!failedQuestions.includes(q.id)) newFailedIds.push(q.id);
+            // Solo cuenta como repaso si la pregunta ya toca repasarla
+            if (inFailed && (!prev || (prev.next || 0) <= nowMs)) {
+              const step = (prev?.step || 0) + 1;
+              if (step >= REVIEW_GRADUATE_STEP) resolvedFailedIds.push(q.id);
+              else reviewPatch[q.id] = { step, next: nowMs + REVIEW_DAYS[step] * DAY_MS };
+            }
+          } else {
+            // Fallo: vuelve al nivel 0 y se repasa mañana
+            reviewPatch[q.id] = { step: 0, next: nowMs + REVIEW_DAYS[0] * DAY_MS };
+            if (!inFailed) newFailedIds.push(q.id);
           }
         });
 
@@ -1227,6 +1250,24 @@ export default function App() {
             logError('Remove resolved failed questions', error);
           });
         }
+        if (Object.keys(reviewPatch).length > 0) {
+          await setDoc(progressRef, { review: reviewPatch }, { merge: true }).catch(error => {
+            logError('Save review schedule', error);
+          });
+          setFailedReview(prev => ({ ...prev, ...reviewPatch }));
+        }
+
+        // Liga semanal: solo se guarda el nombre de usuario (nunca el correo ni el nombre real)
+        const weekId = weekKey();
+        setDoc(doc(db, 'leaderboard', `${weekId}_${user.uid}`), {
+          uid: user.uid,
+          week: weekId,
+          name: (userProfileData?.username || 'Anónimo').slice(0, 20),
+          correct: increment(correct),
+          tests: increment(1),
+        }, { merge: true }).catch(error => {
+          logError('Save leaderboard', error);
+        });
       } catch (error) {
         logError('Finish test and save', error);
       }
@@ -1452,6 +1493,15 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
         <style>{globalStyles}</style>
       
 <ConvocatoriaSelector
+  planCard={<StudyPlanCard
+    testHistory={testHistory}
+    failedCount={failedQuestions.length}
+    dueCount={dueFailedIds(failedQuestions, failedReview).length}
+    userProfileData={userProfileData}
+    convocatoria={convocatoria}
+    onStartFailed={startFailedTest}
+    onStartRandom={() => { if (allQuestions?.length) { updateStreak(); prepareAndStartTest(allQuestions, 'random'); } }}
+  />}
   user={user}
   onSelect={(id) => { if (id === 'adif') { setCurrentView('adif-selector'); } else { setConvocatoria(id); initializeGameLevels(id); setCurrentView('menu'); } }}
   onGoToProfile={() => setCurrentView('profile')} nombre={userProfileData?.nombre}

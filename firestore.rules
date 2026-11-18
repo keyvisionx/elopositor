@@ -57,6 +57,19 @@ service cloud.firestore {
       allow read, write: if false;
     }
 
+    // ── Liga semanal: cualquiera con sesión lee; cada uno solo escribe su fila ──
+    // Id del documento: "<semana>_<uid>". Sin correo ni datos personales.
+    match /leaderboard/{docId} {
+      allow read: if signedIn();
+      allow create, update: if signedIn()
+                    && request.resource.data.uid == request.auth.uid
+                    && docId.matches('.*_' + request.auth.uid)
+                    && request.resource.data.keys().hasOnly(['uid', 'week', 'name', 'correct', 'tests'])
+                    && request.resource.data.name is string
+                    && request.resource.data.name.size() <= 20;
+      allow delete: if false;
+    }
+
     // Todo lo demás, denegado.
     match /{document=**} {
       allow read, write: if false;

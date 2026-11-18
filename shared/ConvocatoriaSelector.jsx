@@ -131,7 +131,7 @@ const itemVariants = {
   visible: { opacity: 1, y: 0, transition: { duration: 0.4, ease: "easeOut" } }
 };
 
-export default function ConvocatoriaSelector({ onSelect, user, onGoToProfile, onLogout, nombre, isPremium }) { 
+export default function ConvocatoriaSelector({ onSelect, user, onGoToProfile, onLogout, nombre, isPremium, planCard }) { 
   const [hovered, setHovered] = useState(null);
 
   const STYLES = `
@@ -171,6 +171,7 @@ export default function ConvocatoriaSelector({ onSelect, user, onGoToProfile, on
         paddingBottom: '6rem'
       }}
     >
+      {planCard}
     
       <style>{STYLES}</style>
 

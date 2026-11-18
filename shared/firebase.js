@@ -1,6 +1,6 @@
 import { initializeApp } from 'firebase/app';
 import { getAuth } from 'firebase/auth';
-import { getFirestore } from 'firebase/firestore';
+import { initializeFirestore, persistentLocalCache } from 'firebase/firestore';
 
 const firebaseConfig = {
   apiKey:            import.meta.env.VITE_FIREBASE_API_KEY,
@@ -15,4 +15,5 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 export const auth = getAuth(app);
 auth.languageCode = 'es'; // emails de contraseña y páginas de acción en español
-export const db = getFirestore(app);
+// Caché local: la app sigue funcionando sin conexión y sincroniza al volver
+export const db = initializeFirestore(app, { localCache: persistentLocalCache() });
