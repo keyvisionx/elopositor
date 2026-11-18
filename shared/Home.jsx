@@ -5,6 +5,8 @@ import Privacidad from './Privacidad';
 import Terminos from './Terminos';
 import AvisoLegal from './AvisoLegal';
 import Soporte from './Soporte';
+import { faqs } from './faqs';
+import FaqItem from './components/FaqItem';
 
 // --- VARIANTES DE ANIMACIÓN ---
 const fadeInUp = {
@@ -644,6 +646,27 @@ export default function Home({ onGoToLogin, onGoToRegister }) {
         </p>
       </motion.div>
       )}
+
+      {/* QUIZ */}
+      <section style={{ padding: '1rem 1.25rem 2.5rem', maxWidth: '1000px', margin: '0 auto' }}>
+        <div style={{ background: 'linear-gradient(135deg, rgba(255,179,0,0.14), rgba(40,53,147,0.35))', border: '1px solid rgba(255,179,0,0.25)', borderRadius: '20px', padding: '1.75rem', display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '1.25rem' }}>
+          <div style={{ maxWidth: '560px' }}>
+            <h2 style={{ color: 'white', fontFamily: "'Sora', system-ui", fontWeight: 800, fontSize: '1.35rem', margin: '0 0 0.5rem' }}>¿Quieres divertirte jugando y aprendiendo?</h2>
+            <p style={{ color: 'rgba(255,255,255,0.65)', fontSize: '0.95rem', lineHeight: 1.6, margin: 0 }}>Prueba el Quiz: responde preguntas, gana XP, encadena aciertos y sube de nivel mientras memorizas el temario.</p>
+          </div>
+          <button onClick={onGoToRegister} style={{ padding: '0.9rem 1.6rem', borderRadius: '12px', border: 'none', background: 'linear-gradient(135deg, #FFB300, #FFC933)', color: '#0f1429', fontWeight: 800, fontSize: '1rem', cursor: 'pointer', fontFamily: "'Sora', system-ui" }}>
+            Prueba el Quiz →
+          </button>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section style={{ padding: '1rem 1.25rem 3rem', maxWidth: '760px', margin: '0 auto' }}>
+        <h2 style={{ color: 'white', fontFamily: "'Sora', system-ui", fontWeight: 800, fontSize: '1.35rem', margin: '0 0 0.75rem', textAlign: 'center' }}>Preguntas frecuentes</h2>
+        <div>
+          {faqs.map((f, i) => <FaqItem key={i} q={f.q} a={f.a} />)}
+        </div>
+      </section>
 
       {/* CTA FINAL */}
       <motion.div

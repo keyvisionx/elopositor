@@ -50,7 +50,7 @@ export default function TestView({
   showExplanation, isOfficialMode, timeLeft,
   testTypeInfo, isReviewMode, selectedBlock,
   isSaving, doubtQuestions, favoriteQuestions,
-  toggleDoubt, toggleFavorite, handleOptionClick, handleNext,
+  toggleDoubt, toggleFavorite, handleOptionClick, handleNext, handlePrev,
   showConfirm, setCurrentView, globalStyles
 }) {
   if (!currentQuestions || currentQuestions.length === 0) return <div>Cargando...</div>;
@@ -583,7 +583,7 @@ export default function TestView({
         <div style={{ width: '100%', maxWidth: '760px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '2rem', padding: '1rem 0' }}>
           <div style={{ fontSize: '0.95rem', fontWeight: 700, color: 'rgba(255,255,255,0.6)' }}>Pregunta {currentQuestionIndex + 1} de {currentQuestions.length}</div>
           <motion.div className={timeLeft < 120 ? 'opo-timer-warn' : 'opo-timer-ok'} animate={timeLeft < 120 ? { scale: [1, 1.05, 1] } : {}} transition={{ duration: 0.5, repeat: Infinity }}><Clock size={16} /> {formatTime(timeLeft)}</motion.div>
-          <button onClick={async () => { const ok = await showConfirm('¿Salir del test?', 'Se perderá el progreso de este test.'); if (ok) setCurrentView('menu'); }} style={{ background: 'transparent', border: 'none', color: 'rgba(255,255,255,0.4)', cursor: 'pointer', fontSize: '1.2rem' }}>✕</button>
+          <button aria-label="Salir del test" onClick={async () => { const ok = await showConfirm('¿Salir del test?', 'Se perderá el progreso de este test.'); if (ok) setCurrentView('menu'); }} style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'rgba(255,255,255,0.1)', border: '1px solid rgba(255,255,255,0.2)', color: 'white', cursor: 'pointer', fontSize: '1.1rem', fontWeight: 800, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>✕</button>
         </div>
         <div style={{ width: '100%', maxWidth: '760px', marginBottom: '2rem' }}>
           <div className="opo-progress-bar"><motion.div className="opo-progress-fill" animate={{ width: `${progressPercentage}%` }} transition={{ duration: 0.3 }} /></div>
@@ -602,6 +602,9 @@ export default function TestView({
           <>
             <div style={{ height: '90px' }} />
             <div style={{ position: 'fixed', left: 0, right: 0, bottom: 0, zIndex: 60, padding: '0.75rem 1rem', background: 'rgba(15,20,41,0.97)', borderTop: '1px solid rgba(121,134,203,0.25)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.75rem' }}>
+              <button onClick={handlePrev} disabled={isSaving || currentQuestionIndex === 0} style={{ padding: '0.8rem 1.1rem', borderRadius: '12px', border: '1px solid rgba(121,134,203,0.35)', background: 'rgba(121,134,203,0.12)', color: currentQuestionIndex === 0 ? 'rgba(255,255,255,0.25)' : 'white', fontWeight: 800, fontSize: '0.95rem', cursor: currentQuestionIndex === 0 ? 'not-allowed' : 'pointer' }}>
+                ← Anterior
+              </button>
               <span style={{ color: 'rgba(255,255,255,0.6)', fontSize: '0.85rem', fontWeight: 700 }}>{currentQuestionIndex + 1} / {currentQuestions.length}</span>
               <button onClick={handleNext} disabled={isSaving} style={{ padding: '0.8rem 1.6rem', borderRadius: '12px', border: 'none', background: 'linear-gradient(135deg, #FFB300 0%, #FFC933 100%)', color: '#0f1429', fontWeight: 800, fontSize: '0.95rem', cursor: 'pointer' }}>
                 {currentQuestionIndex < currentQuestions.length - 1 ? 'Siguiente →' : 'Finalizar'}

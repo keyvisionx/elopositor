@@ -14,4 +14,5 @@ const firebaseConfig = {
 
 const app = initializeApp(firebaseConfig);
 export const auth = getAuth(app);
+auth.languageCode = 'es'; // emails de contraseña y páginas de acción en español
 export const db = getFirestore(app);

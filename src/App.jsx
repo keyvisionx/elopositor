@@ -1096,6 +1096,14 @@ export default function App() {
     }
   };
 
+  const handlePrev = () => {
+    if (currentQuestionIndex > 0) {
+      setCurrentQuestionIndex(prev => prev - 1);
+      setShowExplanation(false);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  };
+
   const handleNext = () => {
     if (currentQuestionIndex < currentQuestions.length - 1) {
       setCurrentQuestionIndex(prev => prev + 1);
@@ -1951,18 +1959,12 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
           toggleFavorite={toggleFavorite}
           handleOptionClick={handleOptionClick}
           handleNext={handleNext}
+          handlePrev={handlePrev}
           showConfirm={showConfirm}
           setCurrentView={setCurrentView}
           globalStyles={globalStyles}
         />
-        <BottomNav
-          currentView={currentView}
-          showSearch={showSearch}
-          onHome={() => setCurrentView('selector')}
-          onSearch={() => setShowSearch(true)}
-          onStats={() => convocatoria ? setCurrentView('level') : setCurrentView('level-selector')}
-          onProfile={() => setCurrentView('profile')}
-        />
+        {/* Sin BottomNav durante el test: tapaba los botones Anterior/Siguiente */}
         <OpoModal modal={modal} />
       </>
     );

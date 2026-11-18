@@ -6,22 +6,13 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { calculateBlockStats } from '../utils/testHelpers';
 import { BottomNav } from '../components/BottomNav';
 import { OpoModal } from '../components/OpoModal';
+import AvatarCropper from '../components/AvatarCropper';
 
-// Recorta al centro y reduce la imagen a un cuadrado de "size" px (JPEG).
-async function resizeToSquare(file, size = 256) {
-  const bitmap = await createImageBitmap(file);
-  const side = Math.min(bitmap.width, bitmap.height);
-  const sx = (bitmap.width - side) / 2;
-  const sy = (bitmap.height - side) / 2;
-  const canvas = document.createElement('canvas');
-  canvas.width = size;
-  canvas.height = size;
-  canvas.getContext('2d').drawImage(bitmap, sx, sy, side, side, 0, 0, size, size);
-  bitmap.close?.();
-  return new Promise((resolve, reject) =>
-    canvas.toBlob(blob => (blob ? resolve(blob) : reject(new Error('toBlob'))), 'image/jpeg', 0.85)
-  );
-}
+const OPOSICIONES = ['Renfe OPE Comercial', 'LogiRAIL', 'ADIF', 'AGE / Estado', 'Sanidad', 'Educación', 'Otra'];
+const TIEMPOS = ['Menos de 3 meses', '3–6 meses', 'Más de 6 meses', 'No lo sé'];
+const HORAS = ['Menos de 1h', '1–2 horas', '2–4 horas', 'Más de 4h'];
+const USERNAME_RE = /^[a-zA-Z0-9_.]{3,20}$/;
+const labelStyle = { display: 'block', color: 'rgba(255,255,255,0.5)', fontSize: '0.78rem', fontWeight: 700, margin: '0.9rem 0 0.4rem' };
 
 export default function ProfileView({
   currentView, showSearch, setShowSearch, searchQuery, setSearchQuery, globalStyles, user, userProfileData, isPremium, premiumEnabled = false,
@@ -35,22 +26,34 @@ export default function ProfileView({
   const [photoBusy, setPhotoBusy] = useState(false);
   const [pwdConfirm, setPwdConfirm] = useState(false);
   const [photoError, setPhotoError] = useState('');
+  const [cropFile, setCropFile] = useState(null);
+  const emptyForm = { nombre: '', username: '', oposiciones: [], tiempoExamen: '', horasEstudio: '' };
+  const [editData, setEditData] = useState(false);
+  const [form, setForm] = useState(emptyForm);
+  const [saving, setSaving] = useState(false);
+  const [saveMsg, setSaveMsg] = useState({ type: '', text: '' });
 
-  const handlePhotoChange = async (e) => {
+  // Paso 1: elegir la imagen y abrir el recorte
+  const handlePhotoChange = (e) => {
     const file = e.target.files && e.target.files[0];
     e.target.value = '';
     if (!file) return;
     setPhotoError('');
     if (!file.type.startsWith('image/')) { setPhotoError('Elige un archivo de imagen.'); return; }
     if (!user?.uid) { setPhotoError('Inicia sesión para cambiar la foto.'); return; }
+    setCropFile(file);
+  };
+
+  // Paso 2: subir la foto ya recortada (256×256)
+  const handleCropConfirm = async (blob) => {
     setPhotoBusy(true);
     try {
-      const blob = await resizeToSquare(file, 256);
       const fileRef = storageRef(getStorage(), 'avatars/' + user.uid + '.jpg');
       await uploadBytes(fileRef, blob, { contentType: 'image/jpeg' });
       const url = await getDownloadURL(fileRef);
       await setDoc(fsDoc(getFirestore(), 'users', user.uid), { photoURL: url }, { merge: true });
-      setPhotoUrl(url);
+      setPhotoUrl(url + (url.includes('?') ? '&' : '?') + 't=' + Date.now());
+      setCropFile(null);
     } catch (err) {
       setPhotoError('No se pudo guardar la foto. Inténtalo de nuevo.');
     } finally {
@@ -63,6 +66,63 @@ export default function ProfileView({
       fetchUserProfileData();
     }
   }, [userProfileData, fetchUserProfileData]);
+
+  // Rellena el formulario con los datos guardados
+  const fillForm = () => setForm({
+    nombre: userProfileData?.nombre || '',
+    username: userProfileData?.username || '',
+    oposiciones: userProfileData?.oposiciones || [],
+    tiempoExamen: userProfileData?.tiempoExamen || '',
+    horasEstudio: userProfileData?.horasEstudio || '',
+  });
+
+  useEffect(() => { if (!editData) fillForm(); }, [userProfileData, editData]);
+
+  const handleSaveData = async () => {
+    const username = form.username.trim();
+    if (username && !USERNAME_RE.test(username)) {
+      setSaveMsg({ type: 'error', text: 'El nombre de usuario debe tener entre 3 y 20 caracteres: letras, números, punto o guion bajo.' });
+      return;
+    }
+    if (!user?.uid) return;
+    setSaving(true);
+    setSaveMsg({ type: '', text: '' });
+    try {
+      await setDoc(fsDoc(getFirestore(), 'users', user.uid), {
+        nombre: form.nombre.trim(),
+        username,
+        oposiciones: form.oposiciones,
+        tiempoExamen: form.tiempoExamen,
+        horasEstudio: form.horasEstudio,
+      }, { merge: true });
+      await fetchUserProfileData();
+      setEditData(false);
+      setSaveMsg({ type: 'success', text: 'Datos guardados.' });
+    } catch (err) {
+      setSaveMsg({ type: 'error', text: 'No se pudieron guardar los datos. Inténtalo de nuevo.' });
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  const toggleOposicion = (o) => setForm(f => ({
+    ...f,
+    oposiciones: f.oposiciones.includes(o) ? f.oposiciones.filter(x => x !== o) : [...f.oposiciones, o],
+  }));
+
+  const Chips = ({ options, selected, onPick }) => (
+    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
+      {options.map(o => {
+        const on = selected.includes(o);
+        return (
+          <button key={o} type="button" onClick={() => onPick(o)}
+            style={{ padding: '0.45rem 0.8rem', borderRadius: '999px', border: '1px solid ' + (on ? 'rgba(121,134,203,0.6)' : 'rgba(255,255,255,0.12)'), background: on ? 'rgba(121,134,203,0.2)' : 'rgba(255,255,255,0.04)', color: on ? '#c5cae9' : 'rgba(255,255,255,0.55)', fontSize: '0.8rem', fontWeight: 700, cursor: 'pointer' }}>
+            {o}
+          </button>
+        );
+      })}
+    </div>
+  );
 
   const blockStats = calculateBlockStats(testHistory, availableBlocks);
   const totalTests = testHistory.length;
@@ -99,7 +159,7 @@ export default function ProfileView({
             <h2 className="opo-title" style={{ color: 'white', fontSize: '1.3rem', fontWeight: 800, margin: 0, display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
               <UserCircle size={22} color="#FFB300" /> Mi Perfil
             </h2>
-            <motion.button whileTap={{ scale: 0.95 }} onClick={() => setCurrentView('menu')} className="opo-btn-outline" style={{ padding: '0.6rem 1rem', display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.85rem', borderRadius: '10px' }}>
+            <motion.button whileTap={{ scale: 0.95 }} onClick={() => setCurrentView('selector')} className="opo-btn-outline" style={{ padding: '0.6rem 1rem', display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.85rem', borderRadius: '10px' }}>
               <HomeIcon size={15} /> Volver
             </motion.button>
           </div>
@@ -194,6 +254,7 @@ export default function ProfileView({
             </div><input type="file" accept="image/*" onChange={handlePhotoChange} disabled={photoBusy} style={{ display: 'none' }} /></label>
             <div style={{ flex: 1, minWidth: 0 }}>
               {userProfileData?.nombre && <div style={{ color: 'white', fontWeight: 700, fontFamily: "'Sora', system-ui", fontSize: '0.95rem', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{userProfileData.nombre}</div>}
+              {userProfileData?.username && <div style={{ color: '#9fa8da', fontSize: '0.8rem', fontWeight: 700 }}>@{userProfileData.username}</div>}
               <div style={{ color: 'rgba(255,255,255,0.45)', fontSize: '0.82rem', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{user?.email}</div>
               <div style={{ display: 'flex', gap: '0.5rem', marginTop: '0.35rem', flexWrap: 'wrap' }}>
                 {!premiumEnabled ? null : isPremium ? <span className="opo-badge opo-badge-gold">✦ Premium</span> : <span className="opo-badge" style={{ background: 'rgba(255,255,255,0.07)', color: 'rgba(255,255,255,0.4)', border: '1px solid rgba(255,255,255,0.1)' }}>Acceso limitado</span>}
@@ -203,7 +264,53 @@ export default function ProfileView({
           </div>
 
           {/* Suscripción */}
-                    {/* Estadísticas */}
+                    {/* Datos personales */}
+          <Section icon={<UserCircle size={15} color="#7986CB" />} title="Datos personales">
+            {saveMsg.text && (
+              <div style={{ background: saveMsg.type === 'error' ? 'rgba(226,75,74,0.12)' : 'rgba(74,222,128,0.1)', border: '1px solid ' + (saveMsg.type === 'error' ? 'rgba(226,75,74,0.3)' : 'rgba(74,222,128,0.3)'), borderRadius: '12px', padding: '0.75rem 1rem', marginBottom: '0.75rem', color: saveMsg.type === 'error' ? '#f87171' : '#4ade80', fontSize: '0.85rem' }}>
+                {saveMsg.text}
+              </div>
+            )}
+            {!editData ? (
+              <>
+                <Row label="Nombre" value={userProfileData?.nombre || '—'} />
+                <Row label="Nombre de usuario" value={userProfileData?.username ? '@' + userProfileData.username : '—'} />
+                <Row label="Oposiciones" value={(userProfileData?.oposiciones || []).join(', ') || '—'} />
+                <Row label="Tiempo para el examen" value={userProfileData?.tiempoExamen || '—'} />
+                <Row label="Horas de estudio" value={userProfileData?.horasEstudio || '—'} />
+                <motion.button whileTap={{ scale: 0.97 }} onClick={() => { setSaveMsg({ type: '', text: '' }); fillForm(); setEditData(true); }} className="opo-btn-primary"
+                  style={{ width: '100%', padding: '0.8rem', borderRadius: '12px', fontSize: '0.9rem', marginTop: '1rem' }}>
+                  Editar datos
+                </motion.button>
+              </>
+            ) : (
+              <>
+                <label style={labelStyle}>Nombre</label>
+                <input className="opo-input" value={form.nombre} maxLength={40} onChange={e => setForm({ ...form, nombre: e.target.value })} />
+                <label style={labelStyle}>Nombre de usuario</label>
+                <input className="opo-input" value={form.username} maxLength={20} placeholder="ej. opositor_2026" onChange={e => setForm({ ...form, username: e.target.value })} />
+                <div style={{ color: 'rgba(255,255,255,0.35)', fontSize: '0.75rem', marginTop: '0.3rem' }}>3–20 caracteres: letras, números, punto o guion bajo.</div>
+                <label style={labelStyle}>Oposiciones</label>
+                <Chips options={OPOSICIONES} selected={form.oposiciones} onPick={toggleOposicion} />
+                <label style={labelStyle}>Tiempo para el examen</label>
+                <Chips options={TIEMPOS} selected={[form.tiempoExamen]} onPick={o => setForm({ ...form, tiempoExamen: o })} />
+                <label style={labelStyle}>Horas de estudio al día</label>
+                <Chips options={HORAS} selected={[form.horasEstudio]} onPick={o => setForm({ ...form, horasEstudio: o })} />
+                <div style={{ display: 'flex', gap: '0.6rem', marginTop: '1.1rem' }}>
+                  <motion.button whileTap={{ scale: 0.97 }} disabled={saving} onClick={handleSaveData} className="opo-btn-primary"
+                    style={{ flex: 1, padding: '0.75rem', borderRadius: '12px', fontSize: '0.88rem' }}>
+                    {saving ? <Loader2 size={16} className="opo-spin" /> : 'Guardar'}
+                  </motion.button>
+                  <motion.button whileTap={{ scale: 0.97 }} onClick={() => { setEditData(false); fillForm(); }}
+                    style={{ flex: 1, padding: '0.75rem', borderRadius: '12px', fontSize: '0.88rem', background: 'none', border: '1px solid rgba(255,255,255,0.15)', color: 'rgba(255,255,255,0.6)', cursor: 'pointer' }}>
+                    Cancelar
+                  </motion.button>
+                </div>
+              </>
+            )}
+          </Section>
+
+          {/* Estadísticas */}
           <Section icon={<BarChart3 size={15} color="#7986CB" />} title="Mis Estadísticas">
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '0.65rem', marginBottom: '1.25rem' }}>
               {[
@@ -318,6 +425,14 @@ export default function ProfileView({
                 <div style={{ color: 'rgba(255,255,255,0.35)', fontSize: '0.75rem' }}>perezperezleocadio@gmail.com · respuesta en 48h</div>
               </div>
             </a>
+            <motion.button whileTap={{ scale: 0.97 }} onClick={() => setCurrentView('soporte')}
+              style={{ width: '100%', display: 'flex', alignItems: 'center', gap: '0.75rem', background: 'rgba(121,134,203,0.08)', border: '1px solid rgba(121,134,203,0.2)', borderRadius: '12px', padding: '0.85rem 1rem', marginBottom: '0.75rem', cursor: 'pointer', textAlign: 'left', fontFamily: "'Nunito', system-ui" }}>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7986CB" strokeWidth="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+              <div>
+                <div style={{ color: 'white', fontWeight: 700, fontSize: '0.85rem' }}>Preguntas frecuentes</div>
+                <div style={{ color: 'rgba(255,255,255,0.35)', fontSize: '0.75rem' }}>Dudas sobre simulacros, cuenta, contraseña y datos</div>
+              </div>
+            </motion.button>
             <div style={{ display: 'flex', gap: '0.5rem' }}>
               {[['Aviso Legal','aviso'],['Privacidad','privacidad'],['Términos','terminos']].map(([label, view]) => (
                 <button key={view} onClick={() => setCurrentView(view)}
@@ -379,6 +494,9 @@ export default function ProfileView({
         onStats={() => setCurrentView('level-selector')}
         onProfile={() => setCurrentView('profile')}
       />
+      {cropFile && (
+        <AvatarCropper file={cropFile} busy={photoBusy} onCancel={() => setCropFile(null)} onConfirm={handleCropConfirm} />
+      )}
       <OpoModal modal={modal} />
       {streakToast && <div className="opo-streak-toast">🔥 {streakToast.days} {streakToast.days === 1 ? "día" : "días"} de racha!</div>}
     </>
