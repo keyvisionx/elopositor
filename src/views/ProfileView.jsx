@@ -6,7 +6,7 @@ import { BottomNav } from '../components/BottomNav';
 import { OpoModal } from '../components/OpoModal';
 
 export default function ProfileView({
-  currentView, showSearch, setShowSearch, searchQuery, setSearchQuery, globalStyles, user, userProfileData, isPremium,
+  currentView, showSearch, setShowSearch, searchQuery, setSearchQuery, globalStyles, user, userProfileData, isPremium, premiumEnabled = false,
   testHistory, failedQuestions, favoriteQuestions, blockStats: initialBlockStats,
   availableBlocks, newPassword, setNewPassword, passwordMessage, isUpdatingPassword,
   handleUpdatePassword, notifPermission, requestNotifications, resetStatistics,
@@ -148,7 +148,7 @@ export default function ProfileView({
               {userProfileData?.nombre && <div style={{ color: 'white', fontWeight: 700, fontFamily: "'Sora', system-ui", fontSize: '0.95rem', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{userProfileData.nombre}</div>}
               <div style={{ color: 'rgba(255,255,255,0.45)', fontSize: '0.82rem', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{user?.email}</div>
               <div style={{ display: 'flex', gap: '0.5rem', marginTop: '0.35rem', flexWrap: 'wrap' }}>
-                {isPremium ? <span className="opo-badge opo-badge-gold">✦ Premium</span> : <span className="opo-badge" style={{ background: 'rgba(255,255,255,0.07)', color: 'rgba(255,255,255,0.4)', border: '1px solid rgba(255,255,255,0.1)' }}>Acceso limitado</span>}
+                {!premiumEnabled ? null : isPremium ? <span className="opo-badge opo-badge-gold">✦ Premium</span> : <span className="opo-badge" style={{ background: 'rgba(255,255,255,0.07)', color: 'rgba(255,255,255,0.4)', border: '1px solid rgba(255,255,255,0.1)' }}>Acceso limitado</span>}
                 {joinDate && <span style={{ color: 'rgba(255,255,255,0.3)', fontSize: '0.72rem', display: 'flex', alignItems: 'center' }}>Desde {joinDate}</span>}
               </div>
             </div>
@@ -156,7 +156,7 @@ export default function ProfileView({
 
           {/* Suscripción */}
           <Section icon={<CreditCard size={15} color="#FFB300" />} title="Suscripción y Acceso">
-            {isPremium ? (
+            {!premiumEnabled ? (<div style={{ background: 'rgba(74,222,128,0.06)', border: '1px solid rgba(74,222,128,0.2)', borderRadius: '14px', padding: '1rem 1.25rem' }}><div style={{ color: '#4ade80', fontWeight: 800, fontSize: '0.95rem', marginBottom: '0.4rem' }}>Acceso completo y gratuito</div><p style={{ color: 'rgba(255,255,255,0.6)', fontSize: '0.82rem', lineHeight: 1.6, margin: 0 }}>Puedes usar todos los tests, simulacros y estadísticas sin pagar. La app es gratuita y muestra anuncios de forma ocasional. Más adelante ofreceremos una versión Premium.</p></div>) : isPremium ? (
               <>
                 <div style={{ background: 'linear-gradient(135deg, rgba(255,179,0,0.1), rgba(255,179,0,0.04))', border: '1px solid rgba(255,179,0,0.2)', borderRadius: '14px', padding: '1rem 1.25rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '1rem', flexWrap: 'wrap' }}>
                   <div>

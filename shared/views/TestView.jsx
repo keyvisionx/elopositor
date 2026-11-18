@@ -431,7 +431,7 @@ export default function TestView({
                         borderRadius: '50%',
                         background: showExplanation
                           ? (isCorrect ? 'rgba(74,222,128,0.25)' : isUserAnswer ? 'rgba(248,113,113,0.25)' : 'rgba(139,92,246,0.1)')
-                          : 'linear-gradient(135deg, rgba(192,132,252,0.4) 0%, rgba(168,107,207,0.3) 100%)',
+                          : (isUserAnswer ? 'linear-gradient(135deg, #7c3aed 0%, #a855f7 100%)' : 'linear-gradient(135deg, rgba(192,132,252,0.4) 0%, rgba(168,107,207,0.3) 100%)'),
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
@@ -440,10 +440,10 @@ export default function TestView({
                         flexShrink: 0,
                         color: showExplanation
                           ? (isCorrect ? '#4ade80' : isUserAnswer ? '#f87171' : '#c084fc')
-                          : '#c084fc',
+                          : (isUserAnswer ? '#ffffff' : '#c084fc'),
                         border: showExplanation
                           ? (isCorrect ? '2.5px solid #4ade80' : isUserAnswer ? '2.5px solid #f87171' : '1.5px solid rgba(192,132,252,0.3)')
-                          : '2.5px solid rgba(192,132,252,0.6)',
+                          : (isUserAnswer ? '2.5px solid #a855f7' : '2.5px solid rgba(192,132,252,0.6)'),
                         boxShadow: showExplanation
                           ? (isCorrect ? '0 0 20px rgba(74,222,128,0.3)' : isUserAnswer ? '0 0 20px rgba(248,113,113,0.3)' : 'none')
                           : '0 8px 24px rgba(192,132,252,0.25)'

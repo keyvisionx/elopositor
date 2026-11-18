@@ -1774,7 +1774,7 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
         globalStyles={globalStyles}
         user={user}
         userProfileData={userProfileData}
-        isPremium={hasAccess}
+        isPremium={isPremium} premiumEnabled={PREMIUM_ENABLED}
         testHistory={testHistory}
         failedQuestions={failedQuestions}
         favoriteQuestions={favoriteQuestions}

@@ -31,7 +31,7 @@ export function OnboardingModal({ step, totalSteps, onNext, onSkip, onClose }) {
     {
       emoji: '🎯',
       title: '¡Estás listo!',
-      body: 'Accede con Premium y comienza a estudiar. Cada test te acerca más a tu objetivo. ¡A por la plaza!',
+      body: 'Empieza a estudiar y mira tu progreso. Cada test te acerca más a tu objetivo. ¡A por la plaza!',
       highlight: 'Recuerda: la constancia es clave. Establece tu racha de estudio diaria.',
     },
   ];
