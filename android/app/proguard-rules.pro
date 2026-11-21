@@ -20,12 +20,15 @@
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
 
-# ── El Opositor: reglas para Capacitor y plugins (se cargan por reflexión) ──
--keepattributes *Annotation*, Signature, InnerClasses, EnclosingMethod, SourceFile, LineNumberTable
--keep class com.getcapacitor.** { *; }
--keep class * extends com.getcapacitor.Plugin { *; }
+# ── El Opositor: solo lo imprescindible para reflexión (el resto se ofusca) ──
+-keepattributes *Annotation*, Signature, InnerClasses, EnclosingMethod
+# Métodos de plugins de Capacitor llamados desde JavaScript por el puente
+-keepclassmembers class * extends com.getcapacitor.Plugin {
+    @com.getcapacitor.PluginMethod public <methods>;
+}
+-keepclassmembers class * {
+    @com.getcapacitor.PluginMethod <methods>;
+    @android.webkit.JavascriptInterface <methods>;
+}
 -keep @com.getcapacitor.annotation.CapacitorPlugin class * { *; }
--keep class com.leo.elopositor.** { *; }
--keep class com.getcapacitor.community.** { *; }
--keep class com.revenuecat.** { *; }
 -dontwarn com.getcapacitor.**

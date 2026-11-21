@@ -27,6 +27,8 @@ const STYLES = `
 `;
 
 export default function LegalPage({ title, updated, children, onBack }) {
+  // Abrir siempre desde arriba
+  React.useEffect(() => { window.scrollTo(0, 0); }, []);
   return (
     <div className="lp-screen">
       <style>{STYLES}</style>

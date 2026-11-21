@@ -131,7 +131,7 @@ const itemVariants = {
   visible: { opacity: 1, y: 0, transition: { duration: 0.4, ease: "easeOut" } }
 };
 
-export default function ConvocatoriaSelector({ onSelect, user, onGoToProfile, onLogout, nombre, isPremium, planCard }) { 
+export default function ConvocatoriaSelector({ onSelect, user, onGoToProfile, onLogout, nombre, isPremium, planCard, onGoToQuiz }) { 
   const [hovered, setHovered] = useState(null);
 
   const STYLES = `
@@ -171,7 +171,6 @@ export default function ConvocatoriaSelector({ onSelect, user, onGoToProfile, on
         paddingBottom: '6rem'
       }}
     >
-      {planCard}
     
       <style>{STYLES}</style>
 
@@ -416,6 +415,15 @@ export default function ConvocatoriaSelector({ onSelect, user, onGoToProfile, on
         })}
       </motion.div>
 
+      {planCard}
+      <div style={{ maxWidth: '1000px', margin: '1rem auto 0', padding: '0 1rem', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.75rem' }}>
+        {onGoToQuiz && (
+          <button onClick={onGoToQuiz} style={{ textAlign: 'left', background: 'linear-gradient(135deg, rgba(255,179,0,0.14), rgba(40,53,147,0.35))', border: '1px solid rgba(255,179,0,0.25)', borderRadius: '16px', padding: '1.1rem 1.25rem', cursor: 'pointer', color: 'white', fontFamily: "'Nunito', system-ui" }}>
+            <div style={{ fontFamily: "'Sora', system-ui", fontWeight: 800, fontSize: '1rem', marginBottom: '0.3rem' }}>🎮 ¿Quieres divertirte jugando?</div>
+            <div style={{ color: 'rgba(255,255,255,0.6)', fontSize: '0.85rem', lineHeight: 1.5 }}>Prueba el Quiz: gana XP, encadena aciertos y sube de nivel mientras aprendes.</div>
+          </button>
+        )}
+      </div>
       <div style={{ borderTop: '1px solid rgba(121,134,203,0.1)', padding: '1.5rem 1.25rem 2rem', textAlign: 'center', marginTop: '1rem' }}>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem', marginBottom: '1rem' }}>
           <svg viewBox="0 0 48 48" width="22" height="22" xmlns="http://www.w3.org/2000/svg">

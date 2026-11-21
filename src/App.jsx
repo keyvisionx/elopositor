@@ -8,6 +8,8 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { App as CapacitorApp } from '@capacitor/app';
 import { AdMob } from '@capacitor-community/admob';
 import { Capacitor } from '@capacitor/core';
+import { Share } from '@capacitor/share';
+import { Browser } from '@capacitor/browser';
 
 // ── Publicidad (solo usuarios free, solo en Android/iOS) ──
 // Pon aquí los IDs de TU cuenta de AdMob y AD_IS_TESTING = false en producción.
@@ -78,6 +80,46 @@ const pageVariants = {
   exit: { opacity: 0, y: -15, transition: { duration: 0.2 } }
 };
 
+
+// Recursos y temario por oposición. Enlaces de terceros marcados como tal.
+const RESOURCE_GROUPS = [
+  {
+    title: 'Renfe · OPE Operador Comercial',
+    note: 'Las bases y los plazos están en el portal de empleo de Renfe. Confírmalos allí.',
+    links: [
+      { href: 'https://empleo.renfe.com/COM/go/Comercio/8736102/', icon: 'train', bg: 'rgba(121,134,203,0.12)', title: 'Portal de empleo de Renfe', desc: 'Bases de la convocatoria, plazos y requisitos (web de Renfe).' },
+      { href: 'https://www.boe.es/', icon: 'globe', bg: 'rgba(255,179,0,0.1)', title: 'BOE — Boletín Oficial del Estado', desc: 'Buscador de normativa y de convocatorias publicadas.' },
+      { href: 'https://core.opentext.eu/pdfjs/web/viewer.html?shortLink=2a64b3189a8560b5be9f180fa05af5e8adfeb673041b62fb', icon: 'file', bg: 'rgba(248,113,113,0.12)', title: 'Temario de referencia (PDF externo)', desc: 'Se abre desde un visor de terceros. El Opositor no lo ha elaborado: compáralo con las bases.' },
+      { href: 'https://blog.comoserferroviario.es/2026/02/19/oep-renfe-2026-operador-comercial-convocatoria.html', icon: 'globe', bg: 'rgba(134,239,172,0.1)', title: 'Artículo de Cómo ser Ferroviario', desc: 'Información de un tercero sobre la convocatoria 2026.' },
+    ],
+  },
+  {
+    title: 'LogiRAIL',
+    note: 'La convocatoria se tramita en la web de LogiRAIL. Confirma plazos y requisitos allí.',
+    links: [
+      { href: 'https://web.icam.es/logirail-convoca-201-plazas-indefinidas-con-oportunidades-para-titulados-en-derecho/', icon: 'globe', bg: 'rgba(134,239,172,0.1)', title: 'Artículo sobre la convocatoria de 201 plazas', desc: 'Información de un tercero. Revisa la web de LogiRAIL para las bases.' },
+    ],
+  },
+  {
+    title: 'ADIF',
+    note: 'Anuncios publicados en el BOE el 14/07/2026. Los plazos pueden haber cerrado: compruébalos.',
+    links: [
+      { href: 'https://boe.es/boe/dias/2026/07/14/pdfs/BOE-B-2026-24123.pdf', icon: 'file', bg: 'rgba(248,113,113,0.12)', title: 'BOE: Personal Operativo, Mando Intermedio y Cuadro, y Técnico', desc: 'Anuncio oficial del BOE (BOE-B-2026-24123).' },
+      { href: 'https://boe.es/boe/dias/2026/07/14/pdfs/BOE-B-2026-24124.pdf', icon: 'file', bg: 'rgba(248,113,113,0.12)', title: 'BOE: categoría Técnico', desc: 'Anuncio oficial del BOE (BOE-B-2026-24124).' },
+      { href: 'https://www.adif.es/', icon: 'globe', bg: 'rgba(255,179,0,0.1)', title: 'Web de ADIF', desc: 'Bases y convocatorias actuales.' },
+    ],
+  },
+];
+
+const RESOURCE_ICONS = { train: Train, globe: Globe, file: FileText };
+
+// Abre el enlace en el navegador de la app en el móvil
+const openExternal = (e, href) => {
+  if (Capacitor.isNativePlatform()) {
+    e.preventDefault();
+    Browser.open({ url: href }).catch(() => {});
+  }
+};
 
 export default function App() {
   // ==================== ESTADOS DE APLICACIÓN ====================
@@ -1082,8 +1124,14 @@ export default function App() {
   const shareResult = async () => {
     const emoji = testResult.percentage >= 50 ? '✅' : '📚';
     const text = `${emoji} He obtenido un ${testResult.percentage}% en el simulacro OPE Renfe 2026 con El Opositor.\n🚂 ¡A por la plaza! El Opositor`;
+    const appUrl = 'https://play.google.com/store/apps/details?id=com.leo.elopositor';
+    if (Capacitor.isNativePlatform()) {
+      // Hoja nativa de Android: WhatsApp, Gmail, Drive, etc.
+      try { await Share.share({ title: 'Mi resultado en El Opositor', text, url: appUrl, dialogTitle: 'Compartir resultado' }); } catch(e) {}
+      return;
+    }
     if (navigator.share) {
-      try { await navigator.share({ title: 'Mi resultado OPE Renfe 2026', text, url: 'https://play.google.com/store/apps/details?id=com.leo.elopositor' }); }
+      try { await navigator.share({ title: 'Mi resultado OPE Renfe 2026', text, url: appUrl }); }
       catch(e) {}
     } else {
       try {
@@ -1504,7 +1552,7 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
   />}
   user={user}
   onSelect={(id) => { if (id === 'adif') { setCurrentView('adif-selector'); } else { setConvocatoria(id); initializeGameLevels(id); setCurrentView('menu'); } }}
-  onGoToProfile={() => setCurrentView('profile')} nombre={userProfileData?.nombre}
+  onGoToProfile={() => setCurrentView('profile')} nombre={userProfileData?.nombre} onGoToQuiz={() => setCurrentView(convocatoria ? 'level' : 'level-selector')}
   onLogout={handleLogout}
   isPremium={hasAccess}
 />
@@ -1805,31 +1853,54 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
               </motion.button>
             </div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
-              {[
-                { href: 'https://core.opentext.eu/pdfjs/web/viewer.html?shortLink=2a64b3189a8560b5be9f180fa05af5e8adfeb673041b62fb', icon: <FileText size={22} color="#f87171" />, bg: 'rgba(248,113,113,0.12)', title: 'Temario Completo OPE 2026 (PDF)', desc: 'Documento oficial con todos los bloques y normativa.' },
-                { href: 'https://empleo.renfe.com/COM/go/Comercio/8736102/', icon: <Train size={22} color="#7986CB" />, bg: 'rgba(121,134,203,0.12)', title: 'Portal de empleo de Renfe', desc: 'Bases de la convocatoria, plazos y requisitos.' },
-                { href: 'https://www.boe.es/', icon: <Globe size={22} color="#FFB300" />, bg: 'rgba(255,179,0,0.1)', title: 'BOE — Boletín Oficial del Estado', desc: 'Consulta normativa oficial y convocatorias publicadas.' },
-                { href: 'https://blog.comoserferroviario.es/2026/02/19/oep-renfe-2026-operador-comercial-convocatoria.html', icon: <Globe size={22} color="#86efac" />, bg: 'rgba(134,239,172,0.1)', title: 'Blog: Cómo ser Ferroviario', desc: 'Análisis detallado de la convocatoria 2026.' },
-              ].map((r, i) => (
-                <motion.a
-                  key={i}
-                  href={r.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="opo-resource-link"
-                  initial={{ opacity: 0, x: -16 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  transition={{ delay: 0.1 + i * 0.09, duration: 0.28, ease: 'easeOut' }}
-                  whileTap={{ scale: 0.98 }}
-                >
-                  <div className="opo-resource-icon" style={{ background: r.bg }}>{r.icon}</div>
-                  <div style={{ flex: 1 }}>
-                    <div style={{ color: 'white', fontWeight: 700, fontSize: '0.95rem', marginBottom: '0.2rem', fontFamily: "'Sora', system-ui" }}>{r.title}</div>
-                    <div style={{ color: 'rgba(255,255,255,0.4)', fontSize: '0.82rem' }}>{r.desc}</div>
+              {RESOURCE_GROUPS.map((g, gi) => (
+                <div key={gi} style={{ marginBottom: '1.5rem' }}>
+                  <div style={{ color: '#FFB300', fontFamily: "'Sora', system-ui", fontWeight: 800, fontSize: '0.8rem', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '0.3rem' }}>{g.title}</div>
+                  <div style={{ color: 'rgba(255,255,255,0.4)', fontSize: '0.78rem', marginBottom: '0.7rem', lineHeight: 1.5 }}>{g.note}</div>
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
+                    {g.links.map((r, i) => {
+                      const Icon = RESOURCE_ICONS[r.icon];
+                      return (
+                        <motion.a
+                          key={i}
+                          href={r.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={(e) => openExternal(e, r.href)}
+                          className="opo-resource-link"
+                          initial={{ opacity: 0, x: -16 }}
+                          animate={{ opacity: 1, x: 0 }}
+                          transition={{ delay: 0.05 + i * 0.07, duration: 0.25, ease: 'easeOut' }}
+                          whileTap={{ scale: 0.98 }}
+                        >
+                          <div className="opo-resource-icon" style={{ background: r.bg }}><Icon size={22} color="#FFB300" /></div>
+                          <div style={{ flex: 1 }}>
+                            <div style={{ color: 'white', fontWeight: 700, fontSize: '0.95rem', marginBottom: '0.2rem', fontFamily: "'Sora', system-ui" }}>{r.title}</div>
+                            <div style={{ color: 'rgba(255,255,255,0.4)', fontSize: '0.82rem' }}>{r.desc}</div>
+                          </div>
+                          <ExternalLink size={16} color="rgba(255,255,255,0.25)" />
+                        </motion.a>
+                      );
+                    })}
                   </div>
-                  <ExternalLink size={16} color="rgba(255,255,255,0.25)" />
-                </motion.a>
+                </div>
               ))}
+
+              {/* Practica por bloque: lleva al menú con el bloque elegido */}
+              <div style={{ marginTop: '1rem' }}>
+                <div style={{ color: '#FFB300', fontFamily: "'Sora', system-ui", fontWeight: 800, fontSize: '0.8rem', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '0.3rem' }}>Practica por bloque</div>
+                <div style={{ color: 'rgba(255,255,255,0.4)', fontSize: '0.78rem', marginBottom: '0.7rem', lineHeight: 1.5 }}>Elige un bloque del temario y te llevamos al menú con ese bloque seleccionado.</div>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
+                  {availableBlocks.filter(b => b !== 'Todos').map(b => (
+                    <button key={b} onClick={() => { setSelectedBlock(b); setCurrentView('menu'); }}
+                      style={{ padding: '0.5rem 0.85rem', borderRadius: '999px', border: '1px solid rgba(121,134,203,0.3)', background: 'rgba(121,134,203,0.1)', color: '#c5cae9', fontSize: '0.8rem', fontWeight: 700, cursor: 'pointer', fontFamily: "'Nunito', system-ui" }}>
+                      {b}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <p style={{ color: 'rgba(255,255,255,0.3)', fontSize: '0.72rem', marginTop: '1.5rem', lineHeight: 1.5 }}>Enlaces comprobados el 21/11/2026. Si alguno no abre o ha cambiado, avísanos desde Soporte.</p>
             </div>
           </div>
         </motion.div>
@@ -1979,7 +2050,6 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
         favoriteQuestions={favoriteQuestions}
         doubtQuestions={doubtQuestions}
         globalStyles={globalStyles}
-        topOffset={topOffset}
         toggleDoubt={toggleDoubt}
         toggleFavorite={toggleFavorite}
         setCurrentView={setCurrentView}

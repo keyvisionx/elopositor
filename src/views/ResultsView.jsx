@@ -16,7 +16,8 @@ export default function ResultsView({
   }
   const passed = testResult.percentage >= 50;
   const durationUsed = (isOfficialMode ? 90 * 60 : TEST_DURATION_SECONDS) - timeLeft;
-  const [showConfetti, setShowConfetti] = useState(true);
+  // Confeti solo si se aprueba (50 % o más)
+  const [showConfetti, setShowConfetti] = useState(testResult.percentage >= 50);
   const xpGained = Math.round((testResult.percentage / 100) * 100);
   const bonus = testResult.percentage === 100 ? 50 : testResult.percentage >= 80 ? 25 : 0;
 
