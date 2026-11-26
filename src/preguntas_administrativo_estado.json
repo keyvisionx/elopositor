@@ -3245,5 +3245,209 @@
       "texto": "Función SUMA (Microsoft)",
       "url": "https://support.microsoft.com/es-ES/Excel/functions/sum-function"
     }
+  },
+  {
+    "id": 7901,
+    "bloque": "VI. Ofimática",
+    "pregunta": "¿Cuál es la sintaxis de la función BUSCARV?",
+    "opciones": [
+      "BUSCARV(valor_buscado; matriz_buscar_en; indicador_columnas; [ordenado])",
+      "BUSCARV(matriz; valor; [ordenado])",
+      "BUSCARV(valor; columna; fila)",
+      "BUSCARV(rango; suma)"
+    ],
+    "correcta": 0,
+    "explicacion": "Según la documentación de Microsoft, BUSCARV tiene el valor buscado, la matriz donde buscar, el indicador de columnas y un argumento opcional de orden.",
+    "fuente": {
+      "texto": "Función BUSCARV (Microsoft)",
+      "url": "https://support.microsoft.com/es-es/office/buscarv-funci%c3%b3n-buscarv-0bbc8083-26fe-4963-8ab8-93a18ad188a1"
+    }
+  },
+  {
+    "id": 7902,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En BUSCARV, ¿dónde debe estar el valor buscado?",
+    "opciones": [
+      "En la última columna del rango.",
+      "En la primera columna del rango indicado.",
+      "En cualquier fila fuera del rango.",
+      "En una hoja distinta del libro."
+    ],
+    "correcta": 1,
+    "explicacion": "Microsoft indica que el valor buscado tiene que estar en la primera columna del rango de la matriz.",
+    "fuente": {
+      "texto": "Función BUSCARV (Microsoft)",
+      "url": "https://support.microsoft.com/es-es/office/buscarv-funci%c3%b3n-buscarv-0bbc8083-26fe-4963-8ab8-93a18ad188a1"
+    }
+  },
+  {
+    "id": 7903,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En BUSCARV, ¿qué número de columna devuelve la primera columna del rango?",
+    "opciones": [
+      "0",
+      "2",
+      "1",
+      "10"
+    ],
+    "correcta": 2,
+    "explicacion": "El indicador de columnas empieza en 1 para la columna más a la izquierda del rango.",
+    "fuente": {
+      "texto": "Función BUSCARV (Microsoft)",
+      "url": "https://support.microsoft.com/es-es/office/buscarv-funci%c3%b3n-buscarv-0bbc8083-26fe-4963-8ab8-93a18ad188a1"
+    }
+  },
+  {
+    "id": 7904,
+    "bloque": "VI. Ofimática",
+    "pregunta": "Si el indicador de columnas de BUSCARV es menor que 1, ¿qué error aparece?",
+    "opciones": [
+      "#¡REF!",
+      "#¡DIV/0!",
+      "#N/A",
+      "#¡VALOR!"
+    ],
+    "correcta": 3,
+    "explicacion": "Según Microsoft, un indicador de columnas menor que 1 produce el error #¡VALOR!. Si supera el número de columnas del rango, aparece #¡REF!.",
+    "fuente": {
+      "texto": "Corregir un error #¡VALOR! en BUSCARV (Microsoft)",
+      "url": "https://support.microsoft.com/es-ES/Excel/how-to-correct-a-value-error-in-the-vlookup-function"
+    }
+  },
+  {
+    "id": 7905,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En BUSCARV, si el indicador de columnas supera el número de columnas del rango, ¿qué error aparece?",
+    "opciones": [
+      "#¡REF!",
+      "#¡VALOR!",
+      "#¡NOMBRE?",
+      "#¡NUM!"
+    ],
+    "correcta": 0,
+    "explicacion": "Microsoft indica que si el indicador de columnas es mayor que el número de columnas de la matriz, aparece #¡REF!.",
+    "fuente": {
+      "texto": "Función BUSCARV (Microsoft)",
+      "url": "https://support.microsoft.com/es-es/office/buscarv-funci%c3%b3n-buscarv-0bbc8083-26fe-4963-8ab8-93a18ad188a1"
+    }
+  },
+  {
+    "id": 7906,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En la fórmula =BUSCARV(\"Juan\";A2:C10;2;FALSO), ¿qué devuelve la función?",
+    "opciones": [
+      "El valor de la columna C de la fila de \"Juan\".",
+      "El valor de la columna B de la fila donde aparece \"Juan\" en la columna A.",
+      "El número de filas del rango.",
+      "La palabra \"Juan\" en mayúsculas."
+    ],
+    "correcta": 1,
+    "explicacion": "El indicador 2 corresponde a la segunda columna del rango A2:C10, es decir, la columna B.",
+    "fuente": {
+      "texto": "Función BUSCARV (Microsoft)",
+      "url": "https://support.microsoft.com/es-es/office/buscarv-funci%c3%b3n-buscarv-0bbc8083-26fe-4963-8ab8-93a18ad188a1"
+    }
+  },
+  {
+    "id": 7907,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En la función SI de Excel, ¿qué argumentos tiene la sintaxis oficial?",
+    "opciones": [
+      "SI(valor; rango; criterio)",
+      "SI(prueba_lógica; valor_si_verdadero)",
+      "SI(prueba_lógica; valor_si_verdadero; [valor_si_falso])",
+      "SI(valor_si_falso; prueba_lógica)"
+    ],
+    "correcta": 2,
+    "explicacion": "La sintaxis oficial de SI es prueba_lógica, valor_si_verdadero y, opcionalmente, valor_si_falso.",
+    "fuente": {
+      "texto": "Función SI (Microsoft)",
+      "url": "https://support.microsoft.com/es-es/Excel/functions/if-function"
+    }
+  },
+  {
+    "id": 7908,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Excel, si A2 = 500 y B2 = 300, ¿qué devuelve =SI(A2>B2;\"Presupuesto excedido\";\"Correcto\")?",
+    "opciones": [
+      "Correcto",
+      "VERDADERO",
+      "#¡VALOR!",
+      "Presupuesto excedido"
+    ],
+    "correcta": 3,
+    "explicacion": "Como 500 es mayor que 300, la condición es verdadera y devuelve el primer texto.",
+    "fuente": {
+      "texto": "Función SI (Microsoft)",
+      "url": "https://support.microsoft.com/es-es/Excel/functions/if-function"
+    }
+  },
+  {
+    "id": 7909,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Excel, ¿qué devuelve =SI(A2>B2;\"Presupuesto excedido\";\"Correcto\") si A2 = 200 y B2 = 300?",
+    "opciones": [
+      "Correcto",
+      "Presupuesto excedido",
+      "FALSO",
+      "0"
+    ],
+    "correcta": 0,
+    "explicacion": "La condición A2>B2 es falsa, así que se devuelve el valor_si_falso: \"Correcto\".",
+    "fuente": {
+      "texto": "Función SI (Microsoft)",
+      "url": "https://support.microsoft.com/es-es/Excel/functions/if-function"
+    }
+  },
+  {
+    "id": 7910,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Windows 11, ¿qué combinación de teclas abre la Configuración?",
+    "opciones": [
+      "Windows + E",
+      "Windows + I",
+      "Windows + L",
+      "Windows + D"
+    ],
+    "correcta": 1,
+    "explicacion": "La combinación Windows + I abre la Configuración de Windows.",
+    "fuente": {
+      "texto": "Atajos de teclado en Windows 11 (Genbeta, verificar en Microsoft)",
+      "url": "https://www.genbeta.com/a-fondo/estos-mejores-atajos-teclado-para-windows-11"
+    }
+  },
+  {
+    "id": 7911,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Windows 11, ¿qué combinación de teclas bloquea el equipo?",
+    "opciones": [
+      "Windows + I",
+      "Windows + E",
+      "Windows + L",
+      "Windows + D"
+    ],
+    "correcta": 2,
+    "explicacion": "La combinación Windows + L bloquea el equipo o permite cambiar de sesión.",
+    "fuente": {
+      "texto": "Atajos de teclado en Windows 11 (Genbeta, verificar en Microsoft)",
+      "url": "https://www.genbeta.com/a-fondo/estos-mejores-atajos-teclado-para-windows-11"
+    }
+  },
+  {
+    "id": 7912,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Windows 11, ¿qué combinación de teclas muestra u oculta el escritorio?",
+    "opciones": [
+      "Windows + E",
+      "Windows + I",
+      "Windows + L",
+      "Windows + D"
+    ],
+    "correcta": 3,
+    "explicacion": "La combinación Windows + D muestra u oculta el escritorio.",
+    "fuente": {
+      "texto": "Atajos de teclado en Windows 11 (Genbeta, verificar en Microsoft)",
+      "url": "https://www.genbeta.com/a-fondo/estos-mejores-atajos-teclado-para-windows-11"
+    }
   }
 ]
