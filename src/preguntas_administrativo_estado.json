@@ -1528,5 +1528,1722 @@
       "texto": "Ley 39/2015, art. 28",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
     }
+  },
+  {
+    "id": 7501,
+    "bloque": "II. Organización de oficinas públicas",
+    "pregunta": "Según el artículo 1 de la Ley Orgánica 3/2018 (LOPDGDD), ¿cuál es su objeto?",
+    "opciones": [
+      "Regular exclusivamente la videovigilancia en la vía pública.",
+      "Crear la Agencia Española de Protección de Datos.",
+      "Adaptar el ordenamiento español al Reglamento (UE) 2016/679 y completar su régimen de protección de datos personales y garantía de los derechos digitales.",
+      "Regular el uso de las redes sociales por menores."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 1 de la LOPDGDD tiene por objeto adaptar el ordenamiento jurídico español al Reglamento (UE) 2016/679 y garantizar los derechos digitales de la ciudadanía.",
+    "fuente": {
+      "texto": "LO 3/2018, art. 1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673"
+    }
+  },
+  {
+    "id": 7502,
+    "bloque": "II. Organización de oficinas públicas",
+    "pregunta": "Según el artículo 7 de la LOPDGDD, el tratamiento de datos de un menor de edad solo puede fundarse en su consentimiento cuando sea mayor de:",
+    "opciones": [
+      "Doce años.",
+      "Dieciséis años.",
+      "Dieciocho años.",
+      "Catorce años."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 7.1 de la LOPDGDD fija la edad de catorce años para que el menor pueda consentir el tratamiento de sus datos.",
+    "fuente": {
+      "texto": "LO 3/2018, art. 7.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673"
+    }
+  },
+  {
+    "id": 7503,
+    "bloque": "II. Organización de oficinas públicas",
+    "pregunta": "Según el artículo 34 de la LOPDGDD, ¿quién debe designar un delegado de protección de datos en los supuestos del artículo 37.1 del Reglamento europeo?",
+    "opciones": [
+      "Los responsables y encargados del tratamiento en los supuestos previstos en el artículo 37.1 del Reglamento (UE) 2016/679.",
+      "Solo las empresas con más de mil empleados.",
+      "Solo las Administraciones locales.",
+      "Nadie: no es obligatorio en ningún caso."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 34.1 de la LOPDGDD obliga a los responsables y encargados a designar un delegado de protección de datos en los supuestos del artículo 37.1 del Reglamento.",
+    "fuente": {
+      "texto": "LO 3/2018, art. 34.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673"
+    }
+  },
+  {
+    "id": 7505,
+    "bloque": "II. Organización de oficinas públicas",
+    "pregunta": "Según el artículo 17 de la Ley 39/2015, sobre el archivo de documentos, las Administraciones públicas:",
+    "opciones": [
+      "No tienen obligación de archivar los documentos electrónicos.",
+      "Deben archivar por medios electrónicos los documentos que formen parte de un expediente.",
+      "Solo archivan en papel.",
+      "Destruyen los documentos al resolver el expediente."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 17 de la Ley 39/2015 obliga a archivar por medios electrónicos los documentos que formen parte de un expediente administrativo.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 17",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 7507,
+    "bloque": "II. Organización de oficinas públicas",
+    "pregunta": "Según el artículo 14 de la Ley 39/2015, la obligación de relacionarse electrónicamente con la Administración se aplica, entre otros, a:",
+    "opciones": [
+      "Todas las personas físicas sin excepción.",
+      "Solo los menores de edad.",
+      "Las personas jurídicas y otros colectivos que la ley establezca, como los profesionales colegiados.",
+      "Solo las Comunidades Autónomas."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 14.2 de la Ley 39/2015 obliga a determinados colectivos (personas jurídicas, entidades sin personalidad, profesionales colegiados y otros) a relacionarse electrónicamente con las Administraciones.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 14",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 7508,
+    "bloque": "II. Organización de oficinas públicas",
+    "pregunta": "Según el Reglamento (UE) 2016/679 (RGPD), ¿en qué plazo general debe el responsable responder a una solicitud de ejercicio de derechos del interesado?",
+    "opciones": [
+      "Diez días hábiles.",
+      "Tres meses sin posibilidad de ampliación.",
+      "Seis meses.",
+      "Un mes desde la recepción de la solicitud, ampliable en dos meses más en casos complejos."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 12.3 del RGPD fija un mes para responder, ampliable en dos meses más si la complejidad o el número de solicitudes lo justifica, informando al interesado.",
+    "fuente": {
+      "texto": "Reglamento (UE) 2016/679, art. 12.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 7509,
+    "bloque": "II. Organización de oficinas públicas",
+    "pregunta": "¿Cuáles son los derechos de protección de datos que reconoce el RGPD a las personas interesadas?",
+    "opciones": [
+      "Acceso, rectificación, supresión, limitación, portabilidad y oposición.",
+      "Solo el derecho de acceso.",
+      "Solo el derecho de rectificación.",
+      "Solo el derecho a reclamar ante el juez."
+    ],
+    "correcta": 0,
+    "explicacion": "El RGPD (arts. 15 a 21) reconoce acceso, rectificación, supresión (derecho al olvido), limitación del tratamiento, portabilidad y oposición.",
+    "fuente": {
+      "texto": "Reglamento (UE) 2016/679, arts. 15 a 21",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673"
+    }
+  },
+  {
+    "id": 7510,
+    "bloque": "II. Organización de oficinas públicas",
+    "pregunta": "Según la Ley 39/2015, ¿qué es el registro de documentos de una Administración?",
+    "opciones": [
+      "Un libro de actas de sesiones.",
+      "El sistema en el que se anotan la entrada y salida de documentos y solicitudes, con su fecha, según el artículo 16.",
+      "Un inventario de bienes muebles.",
+      "El listado de funcionarios."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 16 de la Ley 39/2015 regula los registros, en los que se anotan la entrada y salida de documentos y solicitudes, con indicación de su fecha.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 16",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 7511,
+    "bloque": "II. Organización de oficinas públicas",
+    "pregunta": "Según la Ley 39/2015, el derecho de los ciudadanos a ser asistidos en el uso de medios electrónicos se regula en:",
+    "opciones": [
+      "El artículo 33.",
+      "El artículo 82.",
+      "El artículo 12.",
+      "El artículo 129."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 12 de la Ley 39/2015 regula la asistencia en el uso de medios electrónicos a los interesados.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 12",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 7512,
+    "bloque": "II. Organización de oficinas públicas",
+    "pregunta": "Según el temario oficial, ¿qué es un Punto de Acceso General de la Administración General del Estado?",
+    "opciones": [
+      "Un punto de encuentro de funcionarios.",
+      "Un local de atención presencial exclusivo para extranjeros.",
+      "Un órgano judicial de reclamaciones.",
+      "Un portal que facilita el acceso de la ciudadanía a los servicios y la información de la Administración General del Estado."
+    ],
+    "correcta": 3,
+    "explicacion": "El Punto de Acceso General de la AGE es el portal que centraliza el acceso de la ciudadanía a los servicios y la información de la Administración General del Estado.",
+    "fuente": {
+      "texto": "Temario oficial, Anexo III, bloque II, tema 3",
+      "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+    }
+  },
+  {
+    "id": 7513,
+    "bloque": "II. Organización de oficinas públicas",
+    "pregunta": "¿Qué es el derecho de quejas y el de peticiones, según el temario de atención al público?",
+    "opciones": [
+      "Son vías de participación y reclamación que pueden presentar los ciudadanos ante la Administración.",
+      "Son derechos que solo pueden ejercer los funcionarios.",
+      "Son recursos judiciales.",
+      "Son trámites sancionadores."
+    ],
+    "correcta": 0,
+    "explicacion": "Las quejas, reclamaciones y peticiones son vías que tienen los ciudadanos para dirigirse a la Administración, recogidas en el tema de atención al público.",
+    "fuente": {
+      "texto": "Temario oficial, Anexo III, bloque II, tema 1",
+      "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+    }
+  },
+  {
+    "id": 7514,
+    "bloque": "II. Organización de oficinas públicas",
+    "pregunta": "Según el temario de documentos, registro y archivo, ¿qué distingue al archivo de un registro?",
+    "opciones": [
+      "El registro destruye documentos; el archivo los conserva.",
+      "El registro anota la entrada y salida de documentos con su fecha; el archivo conserva y ordena los documentos ya tramitados.",
+      "No hay diferencia.",
+      "El archivo solo recibe documentos de fuera de la Administración."
+    ],
+    "correcta": 1,
+    "explicacion": "El registro sirve para anotar la entrada y salida de documentos, y el archivo para conservarlos y ordenarlos una vez tramitados.",
+    "fuente": {
+      "texto": "Temario oficial, Anexo III, bloque II, tema 2",
+      "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+    }
+  },
+  {
+    "id": 7515,
+    "bloque": "II. Organización de oficinas públicas",
+    "pregunta": "Según la LOPDGDD, ¿cuál es uno de los derechos digitales reconocidos?",
+    "opciones": [
+      "El derecho a no ser videovigilado en ningún caso.",
+      "El derecho a cambiar de nacionalidad por internet.",
+      "El derecho a la neutralidad de Internet.",
+      "El derecho a votar en línea sin identificación."
+    ],
+    "correcta": 2,
+    "explicacion": "La LOPDGDD reconoce derechos digitales como el derecho a la neutralidad de Internet, entre otros del Título X.",
+    "fuente": {
+      "texto": "LO 3/2018, Título X (derechos digitales)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673"
+    }
+  },
+  {
+    "id": 7516,
+    "bloque": "II. Organización de oficinas públicas",
+    "pregunta": "Según la Ley 39/2015, ¿qué se entiende por Oficinas de asistencia en materia de registros?",
+    "opciones": [
+      "Oficinas de la Policía Nacional.",
+      "Oficinas de la Seguridad Social solo para pensionistas.",
+      "Oficinas judiciales de guardia.",
+      "Oficinas donde los ciudadanos pueden presentar documentos y solicitudes dirigidos a cualquier Administración."
+    ],
+    "correcta": 3,
+    "explicacion": "Las oficinas de asistencia en materia de registros, reguladas en la Ley 39/2015, sirven para presentar documentos y solicitudes dirigidos a cualquier Administración.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 16.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 7517,
+    "bloque": "II. Organización de oficinas públicas",
+    "pregunta": "Según el temario sobre atención al público, la atención a las personas con discapacidad debe:",
+    "opciones": [
+      "Garantizar la accesibilidad de los servicios y la atención adecuada.",
+      "Ser opcional para la Administración.",
+      "Realizarse solo por correo postal.",
+      "Hacerse solo con cita previa en días laborables."
+    ],
+    "correcta": 0,
+    "explicacion": "El tema de atención al público incluye la atención a personas con discapacidad, que exige accesibilidad y una atención adecuada.",
+    "fuente": {
+      "texto": "Temario oficial, Anexo III, bloque II, tema 1",
+      "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+    }
+  },
+  {
+    "id": 7518,
+    "bloque": "II. Organización de oficinas públicas",
+    "pregunta": "Según el artículo 1 del RGPD, ¿cuál es uno de sus objetivos?",
+    "opciones": [
+      "Regular la moneda única europea.",
+      "Proteger las personas físicas en lo que respecta al tratamiento de sus datos personales y la libre circulación de estos datos.",
+      "Regular el comercio exterior.",
+      "Regular el empleo público."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 1 del RGPD establece la protección de las personas físicas en el tratamiento de sus datos personales y la libre circulación de esos datos.",
+    "fuente": {
+      "texto": "Reglamento (UE) 2016/679, art. 1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673"
+    }
+  },
+  {
+    "id": 7519,
+    "bloque": "II. Organización de oficinas públicas",
+    "pregunta": "Según el temario oficial, el Punto de Acceso General y las oficinas integradas de atención al ciudadano forman parte de:",
+    "opciones": [
+      "Las funciones del Tribunal de Cuentas.",
+      "El régimen disciplinario de los funcionarios.",
+      "La administración electrónica y los servicios al ciudadano.",
+      "La gestión financiera del Estado."
+    ],
+    "correcta": 2,
+    "explicacion": "El tema 3 del bloque II trata la administración electrónica y los servicios al ciudadano, incluido el Punto de Acceso General.",
+    "fuente": {
+      "texto": "Temario oficial, Anexo III, bloque II, tema 3",
+      "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+    }
+  },
+  {
+    "id": 7601,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 8.2 del EBEP, los empleados públicos se clasifican en:",
+    "opciones": [
+      "Solo funcionarios y personal laboral.",
+      "Funcionarios, becarios y voluntarios.",
+      "Personal directivo, personal de confianza y consultores.",
+      "Funcionarios de carrera, funcionarios interinos, personal laboral y personal eventual."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 8.2 del EBEP clasifica a los empleados públicos en funcionarios de carrera, funcionarios interinos, personal laboral, personal eventual y personal directivo profesional.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 8.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7602,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 9.1 del EBEP, ¿quiénes son funcionarios de carrera?",
+    "opciones": [
+      "Quienes, en virtud de nombramiento legal, están vinculados a una Administración pública por una relación de servicios regulada por el Derecho administrativo.",
+      "Quienes tienen un contrato de trabajo indefinido.",
+      "Quienes ocupan un puesto de confianza del ministro.",
+      "Quienes trabajan solo por días."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 9.1 del EBEP define al funcionario de carrera como quien, por nombramiento legal, está vinculado a la Administración por una relación de servicios regulada por el Derecho administrativo.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 9.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7603,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 10.1 del EBEP, los funcionarios interinos son nombrados por razones expresamente justificadas de:",
+    "opciones": [
+      "Conveniencia del ministro.",
+      "Necesidad y urgencia, para desempeñar funciones propias de funcionarios de carrera en los supuestos que la ley prevé.",
+      "Interés personal del candidato.",
+      "Acuerdo sindical."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 10.1 del EBEP establece que los funcionarios interinos son nombrados por razones expresamente justificadas de necesidad y urgencia.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 10.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7604,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 12.1 del EBEP, el personal eventual:",
+    "opciones": [
+      "Es nombrado de forma permanente y tiene plaza fija.",
+      "Tiene los mismos derechos que el funcionario de carrera.",
+      "Realiza, con carácter no permanente, solo funciones expresamente calificadas como de confianza o asesoramiento especial.",
+      "Solo puede ser nombrado por el Rey."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 12.1 del EBEP define al personal eventual por su nombramiento no permanente para funciones de confianza o asesoramiento especial.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 12.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7605,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 55.1 del EBEP, el acceso al empleo público se rige por los principios constitucionales de:",
+    "opciones": [
+      "Antigüedad y jerarquía.",
+      "Confianza y discrecionalidad.",
+      "Lealtad y disponibilidad.",
+      "Igualdad, mérito y capacidad."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 55.1 del EBEP establece que el acceso al empleo público se rige por los principios constitucionales de igualdad, mérito y capacidad.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 55.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7606,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 61.1 del EBEP, los procesos selectivos tendrán carácter:",
+    "opciones": [
+      "Abierto, garantizando la libre concurrencia, sin perjuicio de la promoción interna y de las medidas de discriminación positiva.",
+      "Cerrado, solo para funcionarios.",
+      "Reservado a los candidatos de un partido político.",
+      "Restringido a la provincia del candidato."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 61.1 del EBEP establece que los procesos selectivos son abiertos y garantizan la libre concurrencia.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 61.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7607,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 62.1.a) del EBEP, para adquirir la condición de funcionario de carrera es necesario, entre otros requisitos:",
+    "opciones": [
+      "Tener más de cincuenta años.",
+      "Superar el proceso selectivo.",
+      "Haber trabajado antes en el sector privado.",
+      "Tener un aval político."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 62.1.a) del EBEP exige, en primer lugar, superar el proceso selectivo, seguido del nombramiento y la toma de posesión.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 62.1.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7608,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 63.a) del EBEP, una causa de pérdida de la condición de funcionario de carrera es:",
+    "opciones": [
+      "Cumplir un año de servicio.",
+      "Cambiar de domicilio.",
+      "La renuncia a la condición de funcionario.",
+      "Obtener una licencia por maternidad."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 63.a) del EBEP señala la renuncia a la condición de funcionario como causa de pérdida.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 63.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7609,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 67 del EBEP, la jubilación de los funcionarios puede ser:",
+    "opciones": [
+      "Solo forzosa.",
+      "Solo anticipada por decisión del Gobierno.",
+      "Solo parcial.",
+      "Voluntaria, a solicitud del funcionario, o forzosa al cumplir la edad legalmente establecida."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 67.1 del EBEP distingue entre jubilación voluntaria, a solicitud del funcionario, y forzosa, al cumplir la edad legal.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 67.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7610,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 70.1 del EBEP, las necesidades de personal de nuevo ingreso deben proveerse mediante:",
+    "opciones": [
+      "La Oferta de Empleo Público u otro instrumento similar de gestión de la provisión de necesidades de personal.",
+      "Contratación directa sin convocatoria.",
+      "Designación por el ministro.",
+      "Sorteo entre los aspirantes."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 70.1 del EBEP establece que las necesidades de nuevo ingreso se proveen mediante la Oferta de Empleo Público, o instrumento similar, que obliga a convocar las plazas.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 70.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7611,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 76 del EBEP, el Grupo A del personal funcionario de carrera se divide en:",
+    "opciones": [
+      "Subgrupos A1, A2 y A3.",
+      "Subgrupos A1 y A2.",
+      "Subgrupos C1 y C2.",
+      "No tiene subgrupos."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 76 del EBEP divide el Grupo A en los subgrupos A1 y A2, y el Grupo C en C1 y C2.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 76",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7612,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 85.1 del EBEP, las situaciones administrativas de los funcionarios de carrera incluyen, entre otras:",
+    "opciones": [
+      "Solo activo y jubilado.",
+      "Solo activo y excedencia.",
+      "Servicio activo, servicios especiales, servicio en otras Administraciones, excedencia y suspensión de funciones.",
+      "Solo servicios especiales y baja."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 85.1 del EBEP enumera las situaciones: servicio activo, servicios especiales, servicio en otras Administraciones, excedencia, suspensión de funciones, entre otras.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 85.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7613,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 89.1.a) del EBEP, una modalidad de excedencia es:",
+    "opciones": [
+      "La excedencia por ascenso automático.",
+      "La excedencia obligatoria por edad.",
+      "La excedencia por orden del Ministerio de Hacienda.",
+      "La excedencia voluntaria por interés particular."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 89.1.a) del EBEP regula la excedencia voluntaria por interés particular, entre otras modalidades.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 89.1.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7614,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 93.1 del EBEP, los funcionarios y el personal laboral quedan sujetos:",
+    "opciones": [
+      "A un régimen disciplinario, establecido en el Título del EBEP y en las normas de función pública.",
+      "Solo al Código Penal.",
+      "A ningún régimen disciplinario.",
+      "Solo a las normas de cada Comunidad Autónoma."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 93.1 del EBEP somete a funcionarios y personal laboral al régimen disciplinario del propio Estatuto y de las normas de función pública que lo desarrollen.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 93.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7615,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 95.1 del EBEP, las faltas disciplinarias se clasifican en:",
+    "opciones": [
+      "Leves y gravísimas.",
+      "Muy graves, graves y leves.",
+      "Primarias y secundarias.",
+      "Penales y administrativas."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 95.1 del EBEP clasifica las faltas disciplinarias en muy graves, graves y leves.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 95.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7616,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 50.1 del EBEP, los funcionarios tienen derecho a unas vacaciones retribuidas de:",
+    "opciones": [
+      "Treinta días naturales al año.",
+      "Quince días hábiles al año.",
+      "Veintidós días hábiles al año natural, o los días proporcionales si el tiempo de servicio fue menor.",
+      "Cuarenta y cinco días naturales al año."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 50.1 del EBEP fija veintidós días hábiles de vacaciones retribuidas al año natural.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 50.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7617,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 14 del EBEP, los empleados públicos tienen derechos individuales que incluyen, entre otros:",
+    "opciones": [
+      "La elección del destino sin límites.",
+      "La exención de cualquier evaluación.",
+      "El derecho a no cumplir horario.",
+      "La carrera profesional y la retribución por el trabajo desempeñado."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 14 del EBEP reconoce derechos individuales como la carrera profesional y la retribución por el trabajo desempeñado.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 14",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7618,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 52 del EBEP, los empleados públicos deben desempeñar sus tareas con:",
+    "opciones": [
+      "Diligencia, velando por los intereses generales y sujetos a la Constitución y al ordenamiento jurídico.",
+      "Discrecionalidad propia sin sujeción a la ley.",
+      "Preferencia por intereses particulares.",
+      "Ánimo de lucro."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 52 del EBEP establece que los empleados públicos deben desempeñar sus tareas con diligencia, velando por los intereses generales y sujetándose a la Constitución y al ordenamiento jurídico.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 52",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7619,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 2 del EBEP, ¿a quiénes se aplica su régimen?",
+    "opciones": [
+      "Solo a los funcionarios de carrera.",
+      "Al personal al servicio de las Administraciones públicas, con las excepciones que el propio Estatuto establece.",
+      "Solo al personal laboral de las empresas privadas.",
+      "Solo a los funcionarios de las Comunidades Autónomas."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 2 del EBEP señala su ámbito de aplicación: el personal al servicio de las Administraciones públicas, con excepciones.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7620,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 13 del EBEP, el personal directivo profesional:",
+    "opciones": [
+      "Es funcionario de carrera de grupo A1 por defecto.",
+      "No existe en el EBEP.",
+      "Es el que desempeña funciones de dirección profesional en el sector público, según se regule.",
+      "Es el personal de la limpieza."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 13 del EBEP regula el personal directivo profesional, que desempeña funciones de dirección en el sector público.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 13",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7621,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 56 del EBEP, ¿cuál es un requisito general para participar en los procesos selectivos?",
+    "opciones": [
+      "Tener más de sesenta años.",
+      "Ser funcionario ya en activo.",
+      "Haber sido condenado previamente.",
+      "Tener la nacionalidad española, sin perjuicio de lo previsto en la ley para otros nacionales de la Unión Europea."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 56.1.a) del EBEP exige, con carácter general, la nacionalidad española, sin perjuicio de lo previsto para otros nacionales.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 56.1.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7622,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 33 del EBEP, la negociación colectiva de los empleados públicos:",
+    "opciones": [
+      "Es el instrumento para determinar sus condiciones de trabajo, con las mesas de negociación que la ley regula.",
+      "No existe en el sector público.",
+      "Solo la puede hacer el Gobierno sin participación sindical.",
+      "Solo se aplica a los becarios."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 33 del EBEP regula la negociación colectiva como instrumento para determinar las condiciones de trabajo de los empleados públicos, a través de las mesas de negociación.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 33",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7623,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 59 del EBEP, ¿qué derecho tienen las personas con discapacidad en el acceso al empleo público?",
+    "opciones": [
+      "Ninguna medida especial.",
+      "Una reserva de plazas y adaptaciones para el acceso y la realización de las pruebas.",
+      "El derecho a no presentarse a las pruebas.",
+      "Un acceso automático sin pruebas."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 59 del EBEP prevé la reserva de plazas para personas con discapacidad, y las adaptaciones necesarias para las pruebas.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 59",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7624,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 60 del EBEP, los órganos de selección:",
+    "opciones": [
+      "Pueden estar formados por un único miembro elegido por el candidato.",
+      "No tienen que cumplir ningún requisito.",
+      "Deben ser colegiados y actuar con imparcialidad y profesionalidad.",
+      "Los designa el ganador del último proceso."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 60 del EBEP regula los órganos de selección, que deben actuar con imparcialidad y profesionalidad y con composición colegiada.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 60",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7625,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 1 del EBEP, ¿cuál es su objeto?",
+    "opciones": [
+      "Regular las pensiones de la Seguridad Social.",
+      "Regular los contratos del sector público.",
+      "Regular el régimen electoral.",
+      "Regular el Estatuto Básico del Empleado Público."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 1 del EBEP establece como objeto regular el Estatuto Básico del Empleado Público.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7626,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 89 del EBEP, la excedencia voluntaria por interés particular corresponde a:",
+    "opciones": [
+      "Los funcionarios de carrera que la soliciten y reúnan los requisitos que la ley prevé.",
+      "Solo los funcionarios interinos.",
+      "Solo el personal eventual.",
+      "Solo los directivos."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 89 del EBEP regula la excedencia de los funcionarios de carrera, que pueden solicitar la voluntaria por interés particular si reúnen los requisitos.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 89",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7627,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 92 del EBEP, el personal laboral se rige por:",
+    "opciones": [
+      "Solo el Derecho administrativo.",
+      "La legislación laboral y el convenio colectivo aplicable, con las especialidades del propio Estatuto.",
+      "Solo el Código Civil.",
+      "Solo las instrucciones de los sindicatos."
+    ],
+    "correcta": 1,
+    "explicacion": "El personal laboral se rige por la legislación laboral y su convenio colectivo, con las especialidades del Estatuto Básico, según la regulación del EBEP.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), arts. 7 y 92",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7628,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 19 del EBEP, la carrera profesional y la promoción del personal laboral:",
+    "opciones": [
+      "No existen.",
+      "Se rigen solo por antigüedad.",
+      "Se regulan en el propio Estatuto y en la normativa aplicable al personal laboral.",
+      "Solo se aplican al personal eventual."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 19 del EBEP regula la carrera profesional y la promoción del personal laboral.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 19",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7629,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 9.1 del EBEP, la vinculación de los funcionarios de carrera con la Administración se rige por:",
+    "opciones": [
+      "El Derecho mercantil.",
+      "El Derecho penal.",
+      "El Derecho internacional privado.",
+      "El Derecho administrativo."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 9.1 del EBEP vincula a los funcionarios de carrera mediante una relación de servicios regulada por el Derecho administrativo.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 9.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7630,
+    "bloque": "IV. Gestión de personal",
+    "pregunta": "Según el artículo 61 del EBEP, ¿qué sistemas selectivos existen?",
+    "opciones": [
+      "Oposición, concurso y concurso-oposición.",
+      "Sorteo y elección directa.",
+      "Solo entrevista personal.",
+      "Solo méritos sin pruebas."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 61 del EBEP regula los sistemas selectivos de oposición, concurso y concurso-oposición.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 61",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7701,
+    "bloque": "V. Gestión financiera",
+    "pregunta": "Según el artículo 134.1 de la Constitución, ¿quién aprueba los Presupuestos Generales del Estado?",
+    "opciones": [
+      "El Gobierno por real decreto.",
+      "Las Cortes Generales.",
+      "El Tribunal de Cuentas.",
+      "El Rey por decreto-ley."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 134.1 CE atribuye a las Cortes Generales la aprobación de los Presupuestos Generales del Estado.",
+    "fuente": {
+      "texto": "Constitución Española, art. 134.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7702,
+    "bloque": "V. Gestión financiera",
+    "pregunta": "Según el artículo 26.1 de la Ley 47/2003 (LGP), la programación presupuestaria se rige, entre otros, por los principios de:",
+    "opciones": [
+      "Discrecionalidad, urgencia y secreto.",
+      "Lucro, concurrencia y competencia.",
+      "Estabilidad presupuestaria, sostenibilidad financiera, plurianualidad, transparencia y eficiencia.",
+      "Antigüedad, jerarquía y disciplina."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 26.1 de la LGP enumera los principios de estabilidad presupuestaria, sostenibilidad financiera, plurianualidad, transparencia y eficiencia en la asignación de recursos.",
+    "fuente": {
+      "texto": "Ley 47/2003 (LGP), art. 26.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    }
+  },
+  {
+    "id": 7703,
+    "bloque": "V. Gestión financiera",
+    "pregunta": "Según el artículo 27.1 de la LGP, la gestión del sector público estatal está sometida a:",
+    "opciones": [
+      "Un presupuesto de dos años sin aprobación parlamentaria.",
+      "Un régimen sin presupuesto.",
+      "Un presupuesto decidido por cada ministerio.",
+      "Un régimen de presupuesto anual aprobado por las Cortes Generales."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 27.1 de la LGP establece el régimen de presupuesto anual aprobado por las Cortes Generales.",
+    "fuente": {
+      "texto": "Ley 47/2003 (LGP), art. 27.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    }
+  },
+  {
+    "id": 7704,
+    "bloque": "V. Gestión financiera",
+    "pregunta": "Según el artículo 73.1 de la LGP, ¿cuáles son las fases del procedimiento de gestión de los gastos?",
+    "opciones": [
+      "Aprobación del gasto, compromiso de gasto, reconocimiento de la obligación, ordenación del pago y pago material.",
+      "Solo aprobación y pago.",
+      "Solo compromiso y reconocimiento.",
+      "Solo ordenación del pago y cierre."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 73.1 de la LGP enumera cinco fases: aprobación, compromiso, reconocimiento de la obligación, ordenación del pago y pago material.",
+    "fuente": {
+      "texto": "Ley 47/2003 (LGP), art. 73.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    }
+  },
+  {
+    "id": 7705,
+    "bloque": "V. Gestión financiera",
+    "pregunta": "Según el artículo 73.2 de la LGP, la aprobación del gasto es:",
+    "opciones": [
+      "El pago efectivo al proveedor.",
+      "El acto mediante el cual se autoriza la realización de un gasto determinado por una cuantía cierta o aproximada.",
+      "La firma del contrato con el tercero.",
+      "La liquidación del presupuesto."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 73.2 LGP define la aprobación como el acto que autoriza un gasto determinado por una cuantía cierta o aproximada.",
+    "fuente": {
+      "texto": "Ley 47/2003 (LGP), art. 73.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    }
+  },
+  {
+    "id": 7706,
+    "bloque": "V. Gestión financiera",
+    "pregunta": "Según el artículo 75 de la LGP, ¿quién es el Ordenador General de pagos del Estado?",
+    "opciones": [
+      "El Presidente del Tribunal de Cuentas.",
+      "El Secretario de Estado de Hacienda en solitario.",
+      "El Director General del Tesoro y Política Financiera.",
+      "El Interventor General del Estado."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 75.1 de la LGP atribuye al Director General del Tesoro y Política Financiera las funciones de Ordenador General de pagos del Estado.",
+    "fuente": {
+      "texto": "Ley 47/2003 (LGP), art. 75.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    }
+  },
+  {
+    "id": 7707,
+    "bloque": "V. Gestión financiera",
+    "pregunta": "Según el artículo 78 de la LGP, los anticipos de caja fija son:",
+    "opciones": [
+      "Pagos anticipados a los proveedores sin factura.",
+      "Préstamos concedidos a los funcionarios.",
+      "Ingresos de la Seguridad Social.",
+      "Provisiones de fondos de carácter extrapresupuestario y permanente a pagadurías, cajas y habilitaciones para atender gastos periódicos."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 78 de la LGP define los anticipos de caja fija como provisiones de fondos extrapresupuestarias y permanentes a pagadurías, cajas y habilitaciones.",
+    "fuente": {
+      "texto": "Ley 47/2003 (LGP), art. 78",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    }
+  },
+  {
+    "id": 7708,
+    "bloque": "V. Gestión financiera",
+    "pregunta": "Según el artículo 78.3 de la LGP, ¿qué límite global tienen los anticipos de caja fija para cada ministerio u organismo autónomo?",
+    "opciones": [
+      "El siete por ciento del total de créditos del ministerio u organismo.",
+      "El cincuenta por ciento de los créditos.",
+      "No tienen límite.",
+      "El uno por ciento del presupuesto del Estado."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 78.3 de la LGP fija el límite del 7 % del total de créditos para cada ministerio u organismo autónomo.",
+    "fuente": {
+      "texto": "Ley 47/2003 (LGP), art. 78.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    }
+  },
+  {
+    "id": 7709,
+    "bloque": "V. Gestión financiera",
+    "pregunta": "Según el artículo 79 de la LGP, los pagos a justificar sirven para:",
+    "opciones": [
+      "Pagar salarios a los funcionarios.",
+      "Pagar gastos cuando, excepcionalmente, no puede aportarse la documentación justificativa en el momento previsto.",
+      "Pagar impuestos a la Hacienda pública.",
+      "Sustituir a los presupuestos anuales."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 79 de la LGP regula los pagos a justificar, que se usan excepcionalmente cuando no puede aportarse la documentación en el momento previsto.",
+    "fuente": {
+      "texto": "Ley 47/2003 (LGP), art. 79",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    }
+  },
+  {
+    "id": 7710,
+    "bloque": "V. Gestión financiera",
+    "pregunta": "Según el artículo 42 de la LGP, el principio de especialidad de los créditos significa que los créditos se destinan:",
+    "opciones": [
+      "A cualquier finalidad que decida el ministro.",
+      "A pagar deudas de terceros.",
+      "A finalidades específicas determinadas en los presupuestos.",
+      "A reservas sin destino."
+    ],
+    "correcta": 2,
+    "explicacion": "El principio de especialidad (art. 42 LGP) exige que los créditos se apliquen a las finalidades específicas para las que se aprobaron.",
+    "fuente": {
+      "texto": "Ley 47/2003 (LGP), art. 42",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    }
+  },
+  {
+    "id": 7711,
+    "bloque": "V. Gestión financiera",
+    "pregunta": "¿Qué es un suplemento de crédito, según el temario de gestión financiera?",
+    "opciones": [
+      "Un crédito para gastos no previstos en el presupuesto del año anterior sin autorización.",
+      "Un ingreso adicional de la Seguridad Social.",
+      "Una reducción del presupuesto por decisión del ministro.",
+      "Un aumento del crédito existente cuando el previsto resulta insuficiente."
+    ],
+    "correcta": 3,
+    "explicacion": "Un suplemento de crédito es el aumento de un crédito existente cuando el previsto resulta insuficiente. Es una de las modificaciones presupuestarias del temario.",
+    "fuente": {
+      "texto": "Temario oficial, Anexo III, bloque V, tema 2",
+      "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+    }
+  },
+  {
+    "id": 7712,
+    "bloque": "V. Gestión financiera",
+    "pregunta": "¿Qué es una generación de crédito, según el temario de gestión financiera?",
+    "opciones": [
+      "Un aumento del presupuesto de gastos por ingresos no previstos inicialmente.",
+      "Un préstamo del Banco de España.",
+      "Una disminución de los gastos corrientes.",
+      "Una anulación de crédito sin ingresos."
+    ],
+    "correcta": 0,
+    "explicacion": "La generación de crédito aumenta el presupuesto de gastos cuando se produce o se prevé un ingreso no previsto inicialmente.",
+    "fuente": {
+      "texto": "Temario oficial, Anexo III, bloque V, tema 2",
+      "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+    }
+  },
+  {
+    "id": 7713,
+    "bloque": "V. Gestión financiera",
+    "pregunta": "Según el artículo 47 de la LGP, los compromisos de gasto de carácter plurianual:",
+    "opciones": [
+      "Están prohibidos en todos los casos.",
+      "Se pueden adquirir si se respetan los límites y requisitos que establece la ley para ejercicios posteriores.",
+      "Solo los puede autorizar el Rey.",
+      "Se aprueban sin límite de cuantía."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 47 de la LGP regula los compromisos de gasto plurianuales, que deben respetar los límites y requisitos legales.",
+    "fuente": {
+      "texto": "Ley 47/2003 (LGP), art. 47",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    }
+  },
+  {
+    "id": 7714,
+    "bloque": "V. Gestión financiera",
+    "pregunta": "Según el temario de gestión financiera, ¿qué son las retribuciones básicas de un funcionario?",
+    "opciones": [
+      "Dietas por viaje.",
+      "Premios de productividad.",
+      "Sueldo, trienios y pagas extraordinarias.",
+      "Indemnizaciones por asistencia a tribunales."
+    ],
+    "correcta": 2,
+    "explicacion": "Las retribuciones básicas, según el artículo 23 del EBEP y el temario, son el sueldo, los trienios y las pagas extraordinarias.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 23",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7715,
+    "bloque": "V. Gestión financiera",
+    "pregunta": "Según el artículo 24 del EBEP, ¿qué son las retribuciones complementarias?",
+    "opciones": [
+      "Solo las pagas de Navidad.",
+      "Solo las dietas de viaje.",
+      "Los premios de jubilación.",
+      "Las que retribuyen el puesto de trabajo, la carrera y el rendimiento o resultados."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 24 del EBEP define las retribuciones complementarias como las que retribuyen el puesto, la carrera o el rendimiento.",
+    "fuente": {
+      "texto": "RDL 5/2015 (EBEP), art. 24",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  {
+    "id": 7716,
+    "bloque": "V. Gestión financiera",
+    "pregunta": "Según el artículo 80 de la LGP, la gestión de los presupuestos de ingresos:",
+    "opciones": [
+      "Recoge los derechos reconocidos y los ingresos del Estado, y su gestión es competencia de la Administración.",
+      "No se regula en la ley.",
+      "La hace cada ciudadano por su cuenta.",
+      "Corresponde solo al Tribunal de Cuentas."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 80 de la LGP regula la gestión de los presupuestos de ingresos, es decir, los derechos y recursos del Estado.",
+    "fuente": {
+      "texto": "Ley 47/2003 (LGP), art. 80",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    }
+  },
+  {
+    "id": 7717,
+    "bloque": "V. Gestión financiera",
+    "pregunta": "Según el temario de gestión financiera, ¿cómo se ejerce el control del gasto público?",
+    "opciones": [
+      "Solo mediante la publicidad en prensa.",
+      "Mediante la función interventora y el control financiero.",
+      "Mediante decisión de los sindicatos.",
+      "Mediante certificación de un notario."
+    ],
+    "correcta": 1,
+    "explicacion": "El control del gasto público se ejerce mediante la función interventora y el control financiero, según el temario de gestión financiera.",
+    "fuente": {
+      "texto": "Temario oficial, Anexo III, bloque V, tema 3",
+      "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+    }
+  },
+  {
+    "id": 7718,
+    "bloque": "V. Gestión financiera",
+    "pregunta": "Según el temario, ¿qué órgano tiene la función de fiscalización externa del sector público?",
+    "opciones": [
+      "El Tribunal Constitucional.",
+      "El Defensor del Pueblo.",
+      "El Tribunal de Cuentas.",
+      "El Consejo de Estado."
+    ],
+    "correcta": 2,
+    "explicacion": "El Tribunal de Cuentas ejerce la fiscalización externa de la actividad económica y financiera del sector público, como se recoge en el tema 3 de gestión financiera.",
+    "fuente": {
+      "texto": "Temario oficial, Anexo III, bloque V, tema 3",
+      "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+    }
+  },
+  {
+    "id": 7719,
+    "bloque": "V. Gestión financiera",
+    "pregunta": "Según el temario de gestión financiera, ¿qué son los anticipos de tesorería?",
+    "opciones": [
+      "Pagos de pensiones a futuro.",
+      "Préstamos a particulares a diez años.",
+      "Subvenciones directas a empresas.",
+      "Operaciones de tesorería a corto plazo para cubrir desfases temporales de caja."
+    ],
+    "correcta": 3,
+    "explicacion": "Los anticipos de tesorería son operaciones de tesorería a corto plazo para cubrir desfases temporales de caja, según el tema 2 de gestión financiera.",
+    "fuente": {
+      "texto": "Temario oficial, Anexo III, bloque V, tema 2",
+      "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+    }
+  },
+  {
+    "id": 7720,
+    "bloque": "V. Gestión financiera",
+    "pregunta": "Según el artículo 26 de la LGP, el principio de plurianualidad en la programación significa que:",
+    "opciones": [
+      "La programación contempla horizontes temporales superiores a un año.",
+      "El presupuesto solo dura un mes.",
+      "No hay límites de tiempo.",
+      "Solo se programan gastos de un día."
+    ],
+    "correcta": 0,
+    "explicacion": "El principio de plurianualidad del artículo 26.1 LGP obliga a programar con horizontes temporales de más de un año.",
+    "fuente": {
+      "texto": "Ley 47/2003 (LGP), art. 26.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614"
+    }
+  },
+  {
+    "id": 7721,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Windows 11, ¿qué combinación de teclas abre el Explorador de archivos?",
+    "opciones": [
+      "Ctrl + E.",
+      "Windows + E.",
+      "Alt + F4.",
+      "Windows + L."
+    ],
+    "correcta": 1,
+    "explicacion": "La tecla Windows + E abre el Explorador de archivos en Windows 11.",
+    "fuente": {
+      "texto": "Documentación oficial de Microsoft (comprobar versión 365 actual)",
+      "url": "https://support.microsoft.com/es-es"
+    }
+  },
+  {
+    "id": 7722,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Excel, ¿qué función suma los valores de un rango?",
+    "opciones": [
+      "CONTAR.",
+      "BUSCAR.",
+      "SUMA.",
+      "MAYUSC."
+    ],
+    "correcta": 2,
+    "explicacion": "La función SUMA suma los valores de un rango de celdas.",
+    "fuente": {
+      "texto": "Documentación oficial de Microsoft (comprobar versión 365 actual)",
+      "url": "https://support.microsoft.com/es-es"
+    }
+  },
+  {
+    "id": 7723,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Excel, la función BUSCARV, con la sintaxis habitual, necesita como primer argumento:",
+    "opciones": [
+      "El número de la hoja.",
+      "El color de la celda.",
+      "La fecha del documento.",
+      "El valor buscado."
+    ],
+    "correcta": 3,
+    "explicacion": "BUSCARV(valor_buscado; matriz_buscar_en; indicador_columnas; [ordenado]) comienza por el valor que se busca.",
+    "fuente": {
+      "texto": "Documentación oficial de Microsoft (comprobar versión 365 actual)",
+      "url": "https://support.microsoft.com/es-es"
+    }
+  },
+  {
+    "id": 7724,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Excel, ¿qué referencia de celda es absoluta?",
+    "opciones": [
+      "$A$1.",
+      "A1.",
+      "A$1 solo en filas.",
+      "1A."
+    ],
+    "correcta": 0,
+    "explicacion": "Una referencia absoluta lleva el signo $ delante de la columna y la fila, como $A$1.",
+    "fuente": {
+      "texto": "Documentación oficial de Microsoft (comprobar versión 365 actual)",
+      "url": "https://support.microsoft.com/es-es"
+    }
+  },
+  {
+    "id": 7725,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Excel, la función SI sirve para:",
+    "opciones": [
+      "Sumar solo los números pares.",
+      "Evaluar una condición y devolver un valor si es verdadera y otro si es falsa.",
+      "Ordenar una lista alfabéticamente.",
+      "Crear un gráfico circular."
+    ],
+    "correcta": 1,
+    "explicacion": "SI(prueba_lógica; valor_si_verdadero; valor_si_falso) evalúa una condición y devuelve un valor u otro según el resultado.",
+    "fuente": {
+      "texto": "Documentación oficial de Microsoft (comprobar versión 365 actual)",
+      "url": "https://support.microsoft.com/es-es"
+    }
+  },
+  {
+    "id": 7726,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Word, ¿qué combinación de teclas aplica negrita al texto seleccionado?",
+    "opciones": [
+      "Ctrl + N.",
+      "Ctrl + P.",
+      "Ctrl + B.",
+      "Ctrl + Q."
+    ],
+    "correcta": 2,
+    "explicacion": "Ctrl + B activa la negrita en Word.",
+    "fuente": {
+      "texto": "Documentación oficial de Microsoft (comprobar versión 365 actual)",
+      "url": "https://support.microsoft.com/es-es"
+    }
+  },
+  {
+    "id": 7727,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Word, ¿para qué se usan los estilos?",
+    "opciones": [
+      "Solo para cambiar el color del papel.",
+      "Solo para insertar imágenes.",
+      "Para enviar correos.",
+      "Para dar formato uniforme a títulos y párrafos, y generar índices automáticamente."
+    ],
+    "correcta": 3,
+    "explicacion": "Los estilos de Word aplican formatos uniformes a títulos y párrafos y permiten generar índices automáticos.",
+    "fuente": {
+      "texto": "Documentación oficial de Microsoft (comprobar versión 365 actual)",
+      "url": "https://support.microsoft.com/es-es"
+    }
+  },
+  {
+    "id": 7728,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Outlook, ¿qué diferencia hay entre CC y CCO?",
+    "opciones": [
+      "Con CC todos los destinatarios ven las direcciones; con CCO no las ven.",
+      "CC es copia de carbón solo para papel.",
+      "No hay diferencia.",
+      "CCO envía el mensaje dos veces."
+    ],
+    "correcta": 0,
+    "explicacion": "Con CC (con copia) todos los destinatarios ven las direcciones; con CCO (con copia oculta) los destinatarios ocultos no las ven.",
+    "fuente": {
+      "texto": "Documentación oficial de Microsoft (comprobar versión 365 actual)",
+      "url": "https://support.microsoft.com/es-es"
+    }
+  },
+  {
+    "id": 7729,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Outlook, ¿para qué sirven las reglas de mensaje?",
+    "opciones": [
+      "Para cambiar el idioma del programa.",
+      "Para automatizar acciones sobre los correos recibidos o enviados, como moverlos a una carpeta.",
+      "Para crear presentaciones.",
+      "Para borrar el disco duro."
+    ],
+    "correcta": 1,
+    "explicacion": "Las reglas de Outlook automatizan acciones sobre los mensajes, como moverlos a carpetas o marcarlos.",
+    "fuente": {
+      "texto": "Temario oficial, Anexo III, bloque VI, tema 7",
+      "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+    }
+  },
+  {
+    "id": 7730,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Access, ¿qué elemento sirve para introducir y consultar datos de forma cómoda?",
+    "opciones": [
+      "La macro de sistema.",
+      "La carpeta de red.",
+      "El formulario.",
+      "El correo electrónico."
+    ],
+    "correcta": 2,
+    "explicacion": "Los formularios de Access sirven para introducir, editar y consultar datos de forma cómoda.",
+    "fuente": {
+      "texto": "Temario oficial, Anexo III, bloque VI, tema 6",
+      "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+    }
+  },
+  {
+    "id": 7731,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Access, ¿qué es una consulta?",
+    "opciones": [
+      "Una tabla de correo electrónico.",
+      "Una impresión de la base de datos.",
+      "Un tipo de gráfico.",
+      "Una herramienta que selecciona y ordena datos de una o varias tablas según criterios."
+    ],
+    "correcta": 3,
+    "explicacion": "Las consultas de Access seleccionan, ordenan y calculan datos de una o varias tablas según criterios.",
+    "fuente": {
+      "texto": "Temario oficial, Anexo III, bloque VI, tema 6",
+      "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+    }
+  },
+  {
+    "id": 7732,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Windows, ¿qué hace la Papelera de reciclaje?",
+    "opciones": [
+      "Guarda temporalmente los archivos eliminados para poder recuperarlos.",
+      "Borra el sistema operativo.",
+      "Desinstala los programas.",
+      "Hace copias de seguridad en la nube siempre."
+    ],
+    "correcta": 0,
+    "explicacion": "La Papelera de reciclaje guarda temporalmente los archivos eliminados, que pueden restaurarse hasta que se vacíe.",
+    "fuente": {
+      "texto": "Temario oficial, Anexo III, bloque VI, tema 3",
+      "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+    }
+  },
+  {
+    "id": 7733,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Internet, ¿qué función cumple el DNS?",
+    "opciones": [
+      "Cifra los correos electrónicos.",
+      "Traduce nombres de dominio (por ejemplo, boe.es) a direcciones IP.",
+      "Imprime las páginas web.",
+      "Guarda las contraseñas del usuario."
+    ],
+    "correcta": 1,
+    "explicacion": "El sistema de nombres de dominio (DNS) traduce los nombres de dominio a direcciones IP.",
+    "fuente": {
+      "texto": "Temario oficial, Anexo III, bloque VI, tema 8",
+      "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+    }
+  },
+  {
+    "id": 7734,
+    "bloque": "VI. Ofimática",
+    "pregunta": "Según el temario de informática básica, ¿qué es el software?",
+    "opciones": [
+      "Las partes físicas del ordenador.",
+      "La conexión a Internet.",
+      "El conjunto de programas y datos que hacen funcionar un equipo.",
+      "El monitor del equipo."
+    ],
+    "correcta": 2,
+    "explicacion": "El software es el conjunto de programas y datos, frente al hardware, que son las partes físicas.",
+    "fuente": {
+      "texto": "Temario oficial, Anexo III, bloque VI, tema 1",
+      "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+    }
+  },
+  {
+    "id": 7735,
+    "bloque": "VI. Ofimática",
+    "pregunta": "Según el temario de ofimática, ¿qué es Copilot en Windows 11?",
+    "opciones": [
+      "Un antivirus de pago.",
+      "Un navegador alternativo.",
+      "Un programa de contabilidad.",
+      "Un asistente integrado en el sistema operativo."
+    ],
+    "correcta": 3,
+    "explicacion": "Copilot es un asistente integrado en Windows 11, citado en el tema 2 del bloque VI.",
+    "fuente": {
+      "texto": "Temario oficial, Anexo III, bloque VI, tema 2",
+      "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+    }
+  },
+  {
+    "id": 7801,
+    "bloque": "VI. Ofimática",
+    "pregunta": "¿Qué hace la función SUMA con las celdas de texto de un rango?",
+    "opciones": [
+      "Las ignora y suma solo los valores numéricos.",
+      "Las convierte en cero y da error.",
+      "Las suma como si fueran números.",
+      "Cancela la suma completa."
+    ],
+    "correcta": 0,
+    "explicacion": "Según Microsoft, SUMA ignora los valores de texto y devuelve solo la suma de los valores numéricos.",
+    "fuente": {
+      "texto": "Función SUMA (Microsoft)",
+      "url": "https://support.microsoft.com/es-ES/Excel/functions/sum-function"
+    }
+  },
+  {
+    "id": 7802,
+    "bloque": "VI. Ofimática",
+    "pregunta": "¿Cuál es la sintaxis de la función CONTAR.SI?",
+    "opciones": [
+      "=CONTAR.SI(criterios;rango;suma)",
+      "=CONTAR.SI(rango;criterios)",
+      "=CONTAR.SI(celda)",
+      "=CONTAR.SI(A1:A10)"
+    ],
+    "correcta": 1,
+    "explicacion": "CONTAR.SI usa dos argumentos: el rango y el criterio. Microsoft indica que usa solo un criterio.",
+    "fuente": {
+      "texto": "Usar CONTAR.SI (Microsoft)",
+      "url": "https://support.microsoft.com/es-es/Excel/get-started/use-the-countif-function-in-microsoft-excel"
+    }
+  },
+  {
+    "id": 7803,
+    "bloque": "VI. Ofimática",
+    "pregunta": "Si necesitas contar celdas que cumplan varios criterios a la vez, ¿qué función usas?",
+    "opciones": [
+      "CONTAR.SI",
+      "CONTARA",
+      "CONTAR.SI.CONJUNTO",
+      "CONTAR.BLANCO"
+    ],
+    "correcta": 2,
+    "explicacion": "CONTAR.SI sirve para un solo criterio. Para varios criterios, Microsoft recomienda CONTAR.SI.CONJUNTO.",
+    "fuente": {
+      "texto": "Usar CONTAR.SI (Microsoft)",
+      "url": "https://support.microsoft.com/es-es/Excel/get-started/use-the-countif-function-in-microsoft-excel"
+    }
+  },
+  {
+    "id": 7804,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Excel, ¿qué hace la referencia $A$1 cuando copias la fórmula a otra celda?",
+    "opciones": [
+      "Se ajusta a la nueva posición como una referencia relativa.",
+      "Se convierte en texto.",
+      "Se borra la fórmula.",
+      "Sigue apuntando siempre a la celda A1."
+    ],
+    "correcta": 3,
+    "explicacion": "Una referencia absoluta como $A$1 no cambia al copiar o rellenar la fórmula. Las nuevas fórmulas usan referencias relativas por defecto.",
+    "fuente": {
+      "texto": "Información general sobre fórmulas (Microsoft)",
+      "url": "https://support.microsoft.com/es-ES/Excel/get-started/overview-of-formulas-in-excel"
+    }
+  },
+  {
+    "id": 7805,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Excel, ¿qué tipo de referencia combina una columna absoluta con una fila relativa (por ejemplo, $A1)?",
+    "opciones": [
+      "Mixta",
+      "Relativa",
+      "Absoluta",
+      "Externa"
+    ],
+    "correcta": 0,
+    "explicacion": "Una referencia mixta tiene una parte fija y otra relativa. Por ejemplo, $A1 fija la columna A y deja la fila relativa.",
+    "fuente": {
+      "texto": "Información general sobre fórmulas (Microsoft)",
+      "url": "https://support.microsoft.com/es-ES/Excel/get-started/overview-of-formulas-in-excel"
+    }
+  },
+  {
+    "id": 7806,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Excel, ¿qué significa usar una función como argumento de otra, por ejemplo SUMA dentro de SI?",
+    "opciones": [
+      "Duplicar la hoja de cálculo.",
+      "Anidar funciones.",
+      "Proteger la celda.",
+      "Crear un gráfico."
+    ],
+    "correcta": 1,
+    "explicacion": "Usar una función dentro de otra se llama anidar funciones. Microsoft pone como ejemplo SUMA o PROMEDIO dentro de SI.",
+    "fuente": {
+      "texto": "Usar funciones anidadas (Microsoft)",
+      "url": "https://support.microsoft.com/es-ES/Excel/using-functions-and-nested-functions-in-excel-formulas"
+    }
+  },
+  {
+    "id": 7807,
+    "bloque": "VI. Ofimática",
+    "pregunta": "Según la referencia de funciones matemáticas de Microsoft, ¿qué hace SUMAR.SI?",
+    "opciones": [
+      "Cuenta las celdas en blanco.",
+      "Multiplica todas las celdas del rango.",
+      "Suma las celdas de un rango que cumplen un criterio determinado.",
+      "Ordena el rango de forma alfabética."
+    ],
+    "correcta": 2,
+    "explicacion": "SUMAR.SI suma las celdas especificadas que cumplen unos criterios determinados.",
+    "fuente": {
+      "texto": "Funciones matemáticas y trigonométricas (Microsoft)",
+      "url": "https://support.microsoft.com/es-ES/Excel/math-and-trigonometry-functions-reference"
+    }
+  },
+  {
+    "id": 7808,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Excel, ¿con qué carácter empieza cualquier fórmula?",
+    "opciones": [
+      "#",
+      "$",
+      "&",
+      "="
+    ],
+    "correcta": 3,
+    "explicacion": "Las fórmulas en Excel empiezan siempre por el signo igual (=).",
+    "fuente": {
+      "texto": "Información general sobre fórmulas (Microsoft)",
+      "url": "https://support.microsoft.com/es-ES/Excel/get-started/overview-of-formulas-in-excel"
+    }
+  },
+  {
+    "id": 7809,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Word, ¿qué combinación de teclas abre la impresión?",
+    "opciones": [
+      "Ctrl + P",
+      "Ctrl + G",
+      "Ctrl + B",
+      "Ctrl + Z"
+    ],
+    "correcta": 0,
+    "explicacion": "Microsoft indica que Ctrl + P abre la impresión en Word. Ctrl + G va a una ubicación y Ctrl + B es negrita.",
+    "fuente": {
+      "texto": "Métodos abreviados de teclado de Word (Microsoft)",
+      "url": "https://support.microsoft.com/es-es/Accessibility/word/keyboard-shortcuts-in-word"
+    }
+  },
+  {
+    "id": 7810,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Word, ¿qué combinación de teclas sirve para ir a una ubicación concreta del documento?",
+    "opciones": [
+      "Ctrl + P",
+      "Ctrl + G",
+      "Ctrl + U",
+      "Ctrl + E"
+    ],
+    "correcta": 1,
+    "explicacion": "Según la lista oficial de Microsoft, Ctrl + G sirve para ir a una ubicación del documento.",
+    "fuente": {
+      "texto": "Métodos abreviados de teclado de Word (Microsoft)",
+      "url": "https://support.microsoft.com/es-es/Accessibility/word/keyboard-shortcuts-in-word"
+    }
+  },
+  {
+    "id": 7811,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Word, ¿cómo se genera una tabla de contenido automática?",
+    "opciones": [
+      "Escribiendo los números de página a mano.",
+      "Pegando una imagen del índice.",
+      "Aplicando estilos de título (Título 1, Título 2...) e insertándola desde la pestaña Referencias.",
+      "Guardando el documento en PDF."
+    ],
+    "correcta": 2,
+    "explicacion": "La tabla de contenido se construye a partir de los estilos de título. Se inserta desde la pestaña Referencias y puede actualizarse después.",
+    "fuente": {
+      "texto": "Guía de Word: estilos y tabla de contenido",
+      "url": "https://www.aprender21.com/blog/word-profesional-trucos-guia"
+    }
+  },
+  {
+    "id": 7812,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Outlook, ¿qué pasa con las direcciones de los destinatarios en CCO?",
+    "opciones": [
+      "Las ven todos los destinatarios.",
+      "Se borran al enviar.",
+      "Se envían en mayúsculas.",
+      "No las ven los demás destinatarios del mensaje."
+    ],
+    "correcta": 3,
+    "explicacion": "Los destinatarios en CCO (copia oculta) no aparecen para los demás destinatarios del mensaje.",
+    "fuente": {
+      "texto": "Mostrar y ocultar el campo CCO en Outlook (Microsoft)",
+      "url": "https://support.microsoft.com/es-es/outlook/mail/show-hide-and-view-the-bcc-blind-carbon-copy-field-in-outlook-for-windows"
+    }
+  },
+  {
+    "id": 7813,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En el nuevo Outlook para Windows, ¿dónde se activa el campo CCO?",
+    "opciones": [
+      "En Opciones > Mostrar campos > Mostrar CCO.",
+      "En Archivo > Salir.",
+      "En Inicio > Imprimir.",
+      "En Configuración del sistema."
+    ],
+    "correcta": 0,
+    "explicacion": "Microsoft indica que el campo CCO se muestra desde Opciones, en Mostrar campos.",
+    "fuente": {
+      "texto": "Mostrar y ocultar el campo CCO en Outlook (Microsoft)",
+      "url": "https://support.microsoft.com/es-es/outlook/mail/show-hide-and-view-the-bcc-blind-carbon-copy-field-in-outlook-for-windows"
+    }
+  },
+  {
+    "id": 7814,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Outlook, ¿en qué orden se aplican las reglas de mensaje?",
+    "opciones": [
+      "En orden alfabético por nombre.",
+      "En el orden en que aparecen en la ventana de reglas.",
+      "Al azar.",
+      "Siempre la última regla primero."
+    ],
+    "correcta": 1,
+    "explicacion": "Outlook aplica las reglas en el orden en que aparecen en la ventana de reglas.",
+    "fuente": {
+      "texto": "Detener el procesamiento de más reglas (Microsoft)",
+      "url": "https://support.microsoft.com/es-es/outlook/mail/stop-processing-more-rules-in-outlook"
+    }
+  },
+  {
+    "id": 7815,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Outlook, ¿qué hace la opción \"Detener el procesamiento de más reglas\"?",
+    "opciones": [
+      "Borra todas las reglas.",
+      "Desactiva el correo.",
+      "Evita que se apliquen las reglas siguientes al mensaje.",
+      "Cierra Outlook."
+    ],
+    "correcta": 2,
+    "explicacion": "Esa opción impide que se apliquen más reglas a un mensaje después de la que la activa.",
+    "fuente": {
+      "texto": "Detener el procesamiento de más reglas (Microsoft)",
+      "url": "https://support.microsoft.com/es-es/outlook/mail/stop-processing-more-rules-in-outlook"
+    }
+  },
+  {
+    "id": 7816,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Outlook, al escribir en los campos Para, CC o CCO, ¿cuántas coincidencias sugiere como máximo el autocompletado?",
+    "opciones": [
+      "Una.",
+      "Diez.",
+      "Ninguna.",
+      "Cinco."
+    ],
+    "correcta": 3,
+    "explicacion": "Microsoft indica que Outlook sugiere hasta cinco coincidencias al escribir en esos campos.",
+    "fuente": {
+      "texto": "Destinatarios sugeridos en Outlook (Microsoft)",
+      "url": "https://support.microsoft.com/es-es/outlook/mail/manage-suggested-recipients-in-the-to-cc-and-bcc-fields-in-outlook"
+    }
+  },
+  {
+    "id": 7817,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Outlook, ¿cuál es la diferencia entre CC y CCO?",
+    "opciones": [
+      "Con CC todos ven a los destinatarios; con CCO los destinatarios ocultos no se ven.",
+      "No hay diferencia.",
+      "CC es para archivos adjuntos; CCO para imágenes.",
+      "CCO cancela el envío."
+    ],
+    "correcta": 0,
+    "explicacion": "Con CC todos los destinatarios ven las direcciones. Con CCO (copia oculta) los destinatarios ocultos no se ven.",
+    "fuente": {
+      "texto": "Mostrar y ocultar el campo CCO en Outlook (Microsoft)",
+      "url": "https://support.microsoft.com/es-es/outlook/mail/show-hide-and-view-the-bcc-blind-carbon-copy-field-in-outlook-for-windows"
+    }
+  },
+  {
+    "id": 7818,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Excel, ¿qué fórmula suma solo las celdas de A1 a A10 que sean mayores que 5?",
+    "opciones": [
+      "=SUMA(A1:A10;5)",
+      "=SUMAR.SI(A1:A10;\">5\")",
+      "=CONTAR.SI(A1:A10;\">5\")",
+      "=PROMEDIO(A1:A10)"
+    ],
+    "correcta": 1,
+    "explicacion": "SUMAR.SI suma solo las celdas que cumplen el criterio. CONTAR.SI cuenta, no suma.",
+    "fuente": {
+      "texto": "Funciones matemáticas y trigonométricas (Microsoft)",
+      "url": "https://support.microsoft.com/es-ES/Excel/math-and-trigonometry-functions-reference"
+    }
+  },
+  {
+    "id": 7819,
+    "bloque": "VI. Ofimática",
+    "pregunta": "En Excel, ¿qué devuelve =SUMA(A1:A3) si A1 = 2, A2 = \"hola\" y A3 = 4?",
+    "opciones": [
+      "Error de valor",
+      "2",
+      "6",
+      "4"
+    ],
+    "correcta": 2,
+    "explicacion": "SUMA ignora el texto \"hola\" y suma 2 + 4 = 6.",
+    "fuente": {
+      "texto": "Función SUMA (Microsoft)",
+      "url": "https://support.microsoft.com/es-ES/Excel/functions/sum-function"
+    }
   }
 ]
