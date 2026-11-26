@@ -52,6 +52,7 @@ import allQuestionsData from './preguntas.json';
 import preguntasLogirail from './preguntas_logirail.json';
 import preguntasAdif from './preguntas_adif.json';
 import preguntasAdifMando from './preguntas_adif_mando.json';
+import preguntasAdminEstado from './preguntas_administrativo_estado.json';
 import preguntasPsicotecnicos from './psicotecnicos.json';
 import ConvocatoriaSelector from '../shared/ConvocatoriaSelector';
 import AdifSelector from '../shared/AdifSelector';
@@ -163,6 +164,7 @@ export default function App() {
       'logirail': preguntasLogirail,
       'adif': preguntasAdif,
       'adif-mando': preguntasAdifMando,
+      'admin-estado': preguntasAdminEstado,
     };
     const bank = banks[convocatoria] || allQuestionsData;
     return Array.isArray(bank) ? bank : [];
@@ -271,6 +273,7 @@ export default function App() {
       'logirail': preguntasLogirail,
       'adif': preguntasAdif,
       'adif-mando': preguntasAdifMando,
+      'admin-estado': preguntasAdminEstado,
     };
     const bank = banks[convId] || allQuestionsData;
     const questionsCount = (Array.isArray(bank) && bank.length > 0) ? bank.length : 100;

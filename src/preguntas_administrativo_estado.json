@@ -1,0 +1,1532 @@
+[
+  {
+    "id": 7001,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 1.1 de la Constitución, ¿cuáles son los valores superiores del ordenamiento jurídico?",
+    "opciones": [
+      "La libertad, la justicia, la igualdad y el pluralismo político.",
+      "La seguridad, la paz, la igualdad y la propiedad.",
+      "La dignidad, la solidaridad, la libertad y la legalidad.",
+      "La soberanía, la unidad, la justicia y la seguridad."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 1.1 CE proclama como valores superiores del ordenamiento jurídico la libertad, la justicia, la igualdad y el pluralismo político.",
+    "fuente": {
+      "texto": "Constitución Española, art. 1.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7002,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "¿Qué forma política tiene el Estado español según la Constitución?",
+    "opciones": [
+      "República federal.",
+      "Monarquía parlamentaria.",
+      "Monarquía absoluta.",
+      "República presidencialista."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 1.3 CE establece que la forma política del Estado español es la Monarquía parlamentaria.",
+    "fuente": {
+      "texto": "Constitución Española, art. 1.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7003,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 56.1 de la Constitución, el Rey:",
+    "opciones": [
+      "Es el Jefe del Gobierno y dirige la política exterior.",
+      "Es elegido por las Cortes Generales por cuatro años.",
+      "Es el Jefe del Estado, símbolo de su unidad y permanencia, y arbitra y modera el funcionamiento regular de las instituciones.",
+      "Preside el Consejo General del Poder Judicial."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 56.1 CE define al Rey como Jefe del Estado, símbolo de su unidad y permanencia, que arbitra y modera el funcionamiento regular de las instituciones.",
+    "fuente": {
+      "texto": "Constitución Española, art. 56.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7004,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 57.1 de la Constitución, ¿cuál es el principio de sucesión en la Corona de España?",
+    "opciones": [
+      "Se decide por votación en las Cortes Generales.",
+      "Corresponde al Presidente del Gobierno.",
+      "Se resuelve por sorteo entre los descendientes.",
+      "Es hereditaria y sigue el orden regular de primogenitura entre los sucesores de Juan Carlos I."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 57.1 CE establece que la Corona es hereditaria en los sucesores de Juan Carlos I, y que la sucesión sigue el orden regular de primogenitura y representación.",
+    "fuente": {
+      "texto": "Constitución Española, art. 57.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7005,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "¿Cuántos diputados compone el Congreso según el artículo 68.1 de la Constitución?",
+    "opciones": [
+      "Un mínimo de 300 y un máximo de 400.",
+      "Exactamente 350.",
+      "Un mínimo de 250 y un máximo de 350.",
+      "Exactamente 300."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 68.1 CE fija un mínimo de 300 y un máximo de 400 diputados. El número concreto (350) lo establece la ley electoral dentro de ese margen.",
+    "fuente": {
+      "texto": "Constitución Española, art. 68.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7006,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 68.2 de la Constitución, la circunscripción electoral para el Congreso es:",
+    "opciones": [
+      "La Comunidad Autónoma.",
+      "La provincia.",
+      "El municipio.",
+      "El conjunto del territorio nacional."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 68.2 CE establece que la circunscripción electoral es la provincia.",
+    "fuente": {
+      "texto": "Constitución Española, art. 68.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7007,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 69.1 de la Constitución, el Senado es:",
+    "opciones": [
+      "La Cámara que elige al Presidente del Gobierno.",
+      "El órgano de gobierno del Poder Judicial.",
+      "La Cámara de representación territorial.",
+      "La Cámara que aprueba los Presupuestos en exclusiva."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 69.1 CE define el Senado como la Cámara de representación territorial.",
+    "fuente": {
+      "texto": "Constitución Española, art. 69.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7008,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 69.2 de la Constitución, ¿cuántos senadores se eligen por cada provincia?",
+    "opciones": [
+      "Dos.",
+      "Tres.",
+      "Cinco.",
+      "Cuatro."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 69.2 CE establece que en cada provincia se eligen cuatro senadores por sufragio universal.",
+    "fuente": {
+      "texto": "Constitución Española, art. 69.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7009,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "¿Qué mayoría se exige en el Congreso para aprobar, modificar o derogar una ley orgánica?",
+    "opciones": [
+      "Mayoría absoluta, en una votación final sobre el conjunto del proyecto.",
+      "Mayoría simple.",
+      "Dos tercios de los miembros.",
+      "Tres quintos de los miembros."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 81.2 CE exige mayoría absoluta del Congreso, en una votación final sobre el conjunto del proyecto, para las leyes orgánicas.",
+    "fuente": {
+      "texto": "Constitución Española, art. 81.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7010,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 86.2 de la Constitución, los decretos-leyes deben someterse al Congreso para su convalidación en un plazo de:",
+    "opciones": [
+      "Quince días.",
+      "Treinta días.",
+      "Dos meses.",
+      "Seis meses."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 86.2 CE establece que los decretos-leyes deben someterse a debate y votación de totalidad en el Congreso en el plazo de los treinta días siguientes a su promulgación.",
+    "fuente": {
+      "texto": "Constitución Española, art. 86.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7011,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 97 de la Constitución, el Gobierno:",
+    "opciones": [
+      "Solo dirige la política exterior.",
+      "Solo ejerce la función legislativa.",
+      "Dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado.",
+      "Solo dirige la Administración local."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 97 CE atribuye al Gobierno la dirección de la política interior y exterior, de la Administración civil y militar y de la defensa del Estado.",
+    "fuente": {
+      "texto": "Constitución Española, art. 97",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7012,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 99 de la Constitución, el candidato a Presidente del Gobierno es propuesto por:",
+    "opciones": [
+      "El Senado.",
+      "El Tribunal Constitucional.",
+      "El Consejo General del Poder Judicial.",
+      "El Rey, previa consulta con los representantes designados por los grupos políticos con representación parlamentaria."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 99.1 CE establece que el Rey propone candidato a la Presidencia del Gobierno, previa consulta con los representantes de los grupos políticos con representación parlamentaria.",
+    "fuente": {
+      "texto": "Constitución Española, art. 99.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7013,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 116.2 de la Constitución, el estado de alarma se declara por un plazo máximo de:",
+    "opciones": [
+      "Quince días.",
+      "Siete días.",
+      "Treinta días.",
+      "Dos meses."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 116.2 CE establece que el estado de alarma lo declara el Gobierno por decreto acordado en Consejo de Ministros, por un plazo máximo de quince días.",
+    "fuente": {
+      "texto": "Constitución Española, art. 116.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7014,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 117.1 de la Constitución, la justicia:",
+    "opciones": [
+      "Emana del Gobierno y se administra en nombre del Presidente.",
+      "Emana del pueblo y se administra en nombre del Rey por jueces y magistrados independientes, inamovibles, responsables y sometidos únicamente al imperio de la ley.",
+      "Emana de las Cortes Generales.",
+      "Emana del Tribunal Constitucional."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 117.1 CE dice que la justicia emana del pueblo y se administra en nombre del Rey por jueces y magistrados independientes, inamovibles, responsables y sometidos únicamente al imperio de la ley.",
+    "fuente": {
+      "texto": "Constitución Española, art. 117.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7015,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 122.2 de la Constitución, el órgano de gobierno del Poder Judicial es:",
+    "opciones": [
+      "El Tribunal Supremo.",
+      "El Ministerio de Justicia.",
+      "El Consejo General del Poder Judicial.",
+      "La Fiscalía General del Estado."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 122.2 CE establece que el Consejo General del Poder Judicial es el órgano de gobierno del mismo.",
+    "fuente": {
+      "texto": "Constitución Española, art. 122.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7016,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 123.2 de la Constitución, el Presidente del Tribunal Supremo es nombrado por el Rey:",
+    "opciones": [
+      "A propuesta del Gobierno.",
+      "A propuesta del Congreso de los Diputados.",
+      "A propuesta del Fiscal General del Estado.",
+      "A propuesta del Consejo General del Poder Judicial."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 123.2 CE establece que el Presidente del Tribunal Supremo es nombrado por el Rey a propuesta del Consejo General del Poder Judicial.",
+    "fuente": {
+      "texto": "Constitución Española, art. 123.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7017,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 137 de la Constitución, el Estado se organiza territorialmente en:",
+    "opciones": [
+      "Municipios, provincias y Comunidades Autónomas.",
+      "Regiones, comarcas y provincias.",
+      "Comunidades Autónomas, mancomunidades y municipios.",
+      "Estados federados, municipios y regiones."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 137 CE dice que el Estado se organiza territorialmente en municipios, provincias y Comunidades Autónomas.",
+    "fuente": {
+      "texto": "Constitución Española, art. 137",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7018,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 140 de la Constitución, la Constitución garantiza la autonomía de:",
+    "opciones": [
+      "Las provincias.",
+      "Los municipios.",
+      "Las comarcas.",
+      "Las mancomunidades."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 140 CE garantiza la autonomía de los municipios, que tienen personalidad jurídica plena.",
+    "fuente": {
+      "texto": "Constitución Española, art. 140",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7019,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 149.1.1.ª de la Constitución, el Estado tiene competencia exclusiva sobre:",
+    "opciones": [
+      "La gestión de los hospitales de cada Comunidad Autónoma.",
+      "La organización de los ayuntamientos.",
+      "La regulación de las condiciones básicas que garanticen la igualdad de todos los españoles en el ejercicio de los derechos y en el cumplimiento de los deberes constitucionales.",
+      "La fijación de los impuestos locales."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 149.1.1.ª CE atribuye al Estado la competencia exclusiva para regular las condiciones básicas que garanticen la igualdad de todos los españoles.",
+    "fuente": {
+      "texto": "Constitución Española, art. 149.1.1.ª",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7020,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 159.1 de la Constitución, el Tribunal Constitucional se compone de:",
+    "opciones": [
+      "Nueve miembros nombrados por el Rey.",
+      "Quince miembros elegidos por el Congreso.",
+      "Siete miembros elegidos por el Senado.",
+      "Doce miembros nombrados por el Rey."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 159.1 CE establece que el Tribunal Constitucional se compone de 12 miembros nombrados por el Rey.",
+    "fuente": {
+      "texto": "Constitución Española, art. 159.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7021,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 53.2 de la Constitución, los derechos de la sección primera del capítulo segundo pueden tutelarse ante los tribunales ordinarios por un procedimiento:",
+    "opciones": [
+      "Basado en los principios de preferencia y sumariedad, y en su caso mediante recurso de amparo ante el Tribunal Constitucional.",
+      "Lento y escrito.",
+      "Exclusivamente administrativo.",
+      "Solo mediante queja al Defensor del Pueblo."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 53.2 CE prevé la tutela ante los tribunales ordinarios por un procedimiento basado en la preferencia y la sumariedad, y, en su caso, el recurso de amparo ante el Tribunal Constitucional.",
+    "fuente": {
+      "texto": "Constitución Española, art. 53.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7022,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 53.1 de la Constitución, el ejercicio de los derechos y libertades del capítulo segundo solo puede regularse:",
+    "opciones": [
+      "Por decreto del Gobierno.",
+      "Por ley, que en todo caso deberá respetar su contenido esencial.",
+      "Por orden ministerial.",
+      "Por reglamento de la Administración local."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 53.1 CE establece que solo por ley, que respete en todo caso su contenido esencial, puede regularse el ejercicio de esos derechos.",
+    "fuente": {
+      "texto": "Constitución Española, art. 53.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7023,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 66.2 de la Constitución, las Cortes Generales ejercen:",
+    "opciones": [
+      "Solo la potestad reglamentaria.",
+      "La función ejecutiva.",
+      "La potestad legislativa del Estado, aprueban los Presupuestos, controlan la acción del Gobierno y tienen las demás competencias que les atribuya la Constitución.",
+      "La función judicial."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 66.2 CE atribuye a las Cortes la potestad legislativa, la aprobación de los Presupuestos y el control del Gobierno.",
+    "fuente": {
+      "texto": "Constitución Española, art. 66.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7024,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 9.1 de la Constitución, los ciudadanos y los poderes públicos:",
+    "opciones": [
+      "Están sujetos solo a la Constitución.",
+      "Están sujetos solo a las leyes orgánicas.",
+      "No están sujetos a ninguna norma en el ejercicio de sus derechos.",
+      "Están sujetos a la Constitución y al resto del ordenamiento jurídico."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 9.1 CE dice que los ciudadanos y los poderes públicos están sujetos a la Constitución y al resto del ordenamiento jurídico.",
+    "fuente": {
+      "texto": "Constitución Española, art. 9.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7025,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 9.2 de la Constitución, corresponde a los poderes públicos promover las condiciones para que la libertad y la igualdad sean:",
+    "opciones": [
+      "Reales y efectivas.",
+      "Meramente formales.",
+      "Reservadas a los ciudadanos con derecho de voto.",
+      "Limitadas por la ley orgánica."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 9.2 CE establece que los poderes públicos deben promover que la libertad y la igualdad sean reales y efectivas, y remover los obstáculos que lo impidan.",
+    "fuente": {
+      "texto": "Constitución Española, art. 9.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7026,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 14 de la Constitución, los españoles:",
+    "opciones": [
+      "Son iguales ante la ley solo en materia penal.",
+      "Son iguales ante la ley, sin que pueda prevalecer discriminación alguna por razón de nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social.",
+      "Tienen derechos distintos según su lugar de residencia.",
+      "Son iguales ante la ley solo si tienen más de dieciocho años."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 14 CE proclama la igualdad ante la ley y prohíbe la discriminación por las causas que enumera.",
+    "fuente": {
+      "texto": "Constitución Española, art. 14",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7027,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 24.1 de la Constitución, toda persona tiene derecho a:",
+    "opciones": [
+      "Una sentencia favorable.",
+      "Ser juzgada por un tribunal de excepción.",
+      "Obtener la tutela efectiva de los jueces y tribunales en el ejercicio de sus derechos e intereses legítimos, sin que pueda producirse indefensión.",
+      "Elegir al juez que la juzgará."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 24.1 CE reconoce el derecho a la tutela judicial efectiva, sin que en ningún caso pueda producirse indefensión.",
+    "fuente": {
+      "texto": "Constitución Española, art. 24.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7028,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 103.3 de la Constitución, el acceso a la función pública se rige por:",
+    "opciones": [
+      "El nombramiento directo del Gobierno.",
+      "La antigüedad en la Administración.",
+      "El sorteo entre candidatos.",
+      "Los principios de mérito y capacidad."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 103.3 CE establece que el acceso a la función pública se regirá por los principios de mérito y capacidad.",
+    "fuente": {
+      "texto": "Constitución Española, art. 103.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7029,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 103.1 de la Constitución, la Administración pública sirve con objetividad los intereses generales y actúa de acuerdo con los principios de:",
+    "opciones": [
+      "Eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho.",
+      "Discrecionalidad, oportunidad y eficacia.",
+      "Rapidez, economía y secreto.",
+      "Autonomía, independencia y reserva."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 103.1 CE señala la eficacia, la jerarquía, la descentralización, la desconcentración y la coordinación, con sometimiento pleno a la ley y al Derecho.",
+    "fuente": {
+      "texto": "Constitución Española, art. 103.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7030,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 3 de la Ley 40/2015, el sector público administrativo estatal está integrado, entre otros, por:",
+    "opciones": [
+      "Solo los ministerios.",
+      "La Administración General del Estado, los organismos autónomos y las entidades públicas empresariales, entre otros.",
+      "Únicamente las sociedades mercantiles estatales.",
+      "Solo las Cortes Generales y el Tribunal Constitucional."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 3 de la Ley 40/2015 incluye en el sector público administrativo a la Administración General del Estado, los organismos autónomos y otras entidades.",
+    "fuente": {
+      "texto": "Ley 40/2015, art. 3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+    }
+  },
+  {
+    "id": 7031,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 5.1 de la Ley 40/2015, ¿cuál es una de las funciones del Consejo de Ministros?",
+    "opciones": [
+      "Aprobar los reglamentos de las Comunidades Autónomas.",
+      "Nombrar a los magistrados del Tribunal Constitucional.",
+      "Aprobar los proyectos de ley y su remisión al Congreso de los Diputados.",
+      "Aprobar los presupuestos de las entidades locales."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 5.1 de la Ley 40/2015 atribuye al Consejo de Ministros, entre otras funciones, aprobar los proyectos de ley y su remisión al Congreso.",
+    "fuente": {
+      "texto": "Ley 40/2015, art. 5.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+    }
+  },
+  {
+    "id": 7032,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 14.1 de la Ley 40/2015, si un órgano se considera incompetente para resolver un asunto:",
+    "opciones": [
+      "Lo archiva sin más trámite.",
+      "Lo resuelve igualmente.",
+      "Devuelve el expediente al interesado para que lo presente de nuevo.",
+      "Remite directamente las actuaciones al órgano que considere competente y notifica esta circunstancia a los interesados."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 14.1 de la Ley 40/2015 obliga al órgano incompetente a remitir las actuaciones al órgano que considere competente y a notificarlo a los interesados.",
+    "fuente": {
+      "texto": "Ley 40/2015, art. 14.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+    }
+  },
+  {
+    "id": 7033,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 9 de la Ley 40/2015, el Secretariado del Gobierno es:",
+    "opciones": [
+      "Un órgano de apoyo del Consejo de Ministros, de las Comisiones Delegadas y de la Comisión General de Secretarios de Estado y Subsecretarios.",
+      "Un órgano de decisión política superior al Consejo de Ministros.",
+      "Un órgano judicial.",
+      "Un órgano consultivo de las Comunidades Autónomas."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 9 de la Ley 40/2015 define al Secretariado del Gobierno como órgano de apoyo del Consejo de Ministros, de las Comisiones Delegadas del Gobierno y de la Comisión General de Secretarios de Estado y Subsecretarios.",
+    "fuente": {
+      "texto": "Ley 40/2015, art. 9",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+    }
+  },
+  {
+    "id": 7034,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 12 de la Ley 19/2013, de transparencia, el derecho de acceso a la información pública corresponde:",
+    "opciones": [
+      "Solo a los ciudadanos españoles mayores de edad.",
+      "A todas las personas, en los términos del artículo 105.b) de la Constitución.",
+      "Solo a los funcionarios públicos.",
+      "Solo a las personas jurídicas registradas en España."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 12 de la Ley 19/2013 reconoce el derecho de acceso a la información pública a todas las personas, en los términos del artículo 105.b) CE.",
+    "fuente": {
+      "texto": "Ley 19/2013, art. 12",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887"
+    }
+  },
+  {
+    "id": 7035,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "La Agenda 2030 de la ONU se articula en torno a:",
+    "opciones": [
+      "Cinco objetivos generales.",
+      "Doce líneas de acción.",
+      "Diecisiete Objetivos de Desarrollo Sostenible.",
+      "Veinte metas nacionales."
+    ],
+    "correcta": 2,
+    "explicacion": "La Agenda 2030 recoge 17 Objetivos de Desarrollo Sostenible (ODS), que son los que se citan en el bloque I sobre Gobierno Abierto.",
+    "fuente": {
+      "texto": "Temario oficial, Anexo III, bloque I, tema 6",
+      "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+    }
+  },
+  {
+    "id": 7036,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "¿Cómo se elige el Parlamento Europeo?",
+    "opciones": [
+      "Lo designan los gobiernos de cada Estado miembro.",
+      "Lo elige el Consejo Europeo.",
+      "Lo designa la Comisión Europea.",
+      "Por sufragio universal directo en cada Estado miembro."
+    ],
+    "correcta": 3,
+    "explicacion": "El Parlamento Europeo se elige por sufragio universal directo en cada Estado miembro. Es uno de los órganos de la Unión que el temario pide conocer.",
+    "fuente": {
+      "texto": "Temario oficial, Anexo III, bloque I, tema 11",
+      "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+    }
+  },
+  {
+    "id": 7037,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "¿Qué órgano de la Unión Europea propone la legislación comunitaria?",
+    "opciones": [
+      "La Comisión Europea.",
+      "El Parlamento Europeo.",
+      "El Consejo Europeo.",
+      "El Tribunal de Justicia de la Unión Europea."
+    ],
+    "correcta": 0,
+    "explicacion": "La Comisión Europea es, en general, quien propone la legislación de la Unión, y el Parlamento y el Consejo la aprueban conjuntamente.",
+    "fuente": {
+      "texto": "Temario oficial, Anexo III, bloque I, tema 11",
+      "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+    }
+  },
+  {
+    "id": 7038,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 15 de la Constitución, el derecho a la vida:",
+    "opciones": [
+      "Puede limitarse por el Gobierno en caso de guerra.",
+      "Es reconocido y, en el ámbito penal, se prohíbe la pena de muerte, salvo lo que dispongan las leyes penales militares para tiempos de guerra.",
+      "No está reconocido en la Constitución.",
+      "Puede suspenderse por el Rey."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 15 CE reconoce el derecho a la vida y a la integridad física y moral, y dispone la abolición de la pena de muerte, salvo lo previsto en las leyes penales militares para tiempos de guerra.",
+    "fuente": {
+      "texto": "Constitución Española, art. 15",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7039,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 56.1 de la Constitución, el Rey asume:",
+    "opciones": [
+      "La dirección de la política exterior.",
+      "La presidencia del Gobierno.",
+      "La más alta representación del Estado español en las relaciones internacionales.",
+      "La función judicial."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 56.1 CE dice que el Rey asume la más alta representación del Estado español en las relaciones internacionales.",
+    "fuente": {
+      "texto": "Constitución Española, art. 56.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7040,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 116 de la Constitución, la regulación de los estados de alarma, excepción y sitio corresponde a:",
+    "opciones": [
+      "Un real decreto.",
+      "Una orden ministerial.",
+      "Una ley ordinaria.",
+      "Una ley orgánica."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 116.1 CE encarga a una ley orgánica regular los estados de alarma, excepción y sitio.",
+    "fuente": {
+      "texto": "Constitución Española, art. 116.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7041,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 143.2 de la Constitución, el proceso autonómico puede iniciarse por:",
+    "opciones": [
+      "Las Diputaciones interesadas o el órgano interinsular, y las dos terceras partes de los municipios que representen la mayoría de la población.",
+      "Solo por el Gobierno.",
+      "Solo por el Senado.",
+      "Por decreto del Rey."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 143.2 CE establece que la iniciativa del proceso autonómico corresponde a las Diputaciones interesadas o al órgano interinsular, y a las dos terceras partes de los municipios que representen la mayoría de la población.",
+    "fuente": {
+      "texto": "Constitución Española, art. 143.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7042,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 152 de la Constitución, la organización institucional de una Comunidad Autónoma se basa en:",
+    "opciones": [
+      "Un Consejo de Gobierno nombrado por el Estado.",
+      "Una Asamblea Legislativa elegida por sufragio universal, un Consejo de Gobierno y un Tribunal Superior de Justicia.",
+      "Un Parlamento regional nombrado por el Senado.",
+      "Un único órgano judicial sin Tribunal Superior."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 152.1 CE establece una Asamblea Legislativa elegida por sufragio universal, un Consejo de Gobierno con funciones ejecutivas y administrativas, y un Tribunal Superior de Justicia.",
+    "fuente": {
+      "texto": "Constitución Española, art. 152.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7043,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 66.1 de la Constitución, las Cortes Generales representan:",
+    "opciones": [
+      "A las Comunidades Autónomas.",
+      "Al Gobierno.",
+      "Al pueblo español.",
+      "Al Poder Judicial."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 66.1 CE dice que las Cortes Generales representan al pueblo español y están formadas por el Congreso y el Senado.",
+    "fuente": {
+      "texto": "Constitución Española, art. 66.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7044,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 62 de la Constitución, corresponde al Rey:",
+    "opciones": [
+      "Aprobar los presupuestos.",
+      "Nombrar a los diputados.",
+      "Presidir el Tribunal Supremo.",
+      "Sancionar y promulgar las leyes."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 62.a) CE atribuye al Rey sancionar y promulgar las leyes.",
+    "fuente": {
+      "texto": "Constitución Española, art. 62.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7045,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 64 de la Constitución, los actos del Rey deben ser refrendados por:",
+    "opciones": [
+      "El Presidente del Gobierno y, en su caso, por los ministros competentes.",
+      "El Presidente del Congreso.",
+      "El Fiscal General del Estado.",
+      "No necesitan refrendo."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 64 CE establece que los actos del Rey deben ser refrendados por el Presidente del Gobierno y, en su caso, por los ministros competentes.",
+    "fuente": {
+      "texto": "Constitución Española, art. 64",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7046,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 23.1 de la Constitución, los ciudadanos tienen derecho a:",
+    "opciones": [
+      "Participar solo en elecciones municipales.",
+      "Participar en los asuntos públicos, directamente o por medio de representantes libremente elegidos.",
+      "Ser nombrados funcionarios sin oposición.",
+      "Elegir al Rey."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 23.1 CE reconoce el derecho a participar en los asuntos públicos, directamente o por representantes libremente elegidos en elecciones periódicas por sufragio universal.",
+    "fuente": {
+      "texto": "Constitución Española, art. 23.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7047,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 122.3 de la Constitución, ¿quién preside el Consejo General del Poder Judicial?",
+    "opciones": [
+      "El Fiscal General del Estado.",
+      "El Presidente del Gobierno.",
+      "El Presidente del Tribunal Supremo.",
+      "El Ministro de Justicia."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 122.3 CE establece que el Consejo General del Poder Judicial está presidido por el Presidente del Tribunal Supremo, que lo es también de dicho Tribunal.",
+    "fuente": {
+      "texto": "Constitución Española, art. 122.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7048,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 149.1 de la Constitución, la competencia exclusiva del Estado sobre el régimen aduanero y arancelario corresponde a:",
+    "opciones": [
+      "Las Comunidades Autónomas.",
+      "Las entidades locales.",
+      "La Unión Europea en exclusiva.",
+      "El Estado."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 149.1 CE atribuye al Estado la competencia exclusiva sobre materias como el régimen aduanero y arancelario.",
+    "fuente": {
+      "texto": "Constitución Española, art. 149.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7049,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 137 de la Constitución, las provincias y los municipios:",
+    "opciones": [
+      "Gozan de autonomía para la gestión de sus respectivos intereses.",
+      "No tienen autonomía.",
+      "Dependen directamente del Gobierno.",
+      "Son meras divisiones administrativas sin autonomía."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 137 CE establece que todas las entidades territoriales gozan de autonomía para la gestión de sus respectivos intereses.",
+    "fuente": {
+      "texto": "Constitución Española, art. 137",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 7050,
+    "bloque": "I. Organización del Estado y de la Administración pública",
+    "pregunta": "Según el artículo 1.2 de la Constitución, la soberanía nacional reside:",
+    "opciones": [
+      "En el Rey.",
+      "En el pueblo español, del que emanan los poderes del Estado.",
+      "En las Cortes Generales.",
+      "En el Gobierno."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 1.2 CE dispone que la soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado.",
+    "fuente": {
+      "texto": "Constitución Española, art. 1.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 8001,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 9.3 de la Constitución, ¿qué garantiza la Constitución?",
+    "opciones": [
+      "Solo la irretroactividad de las leyes penales.",
+      "Solo la libertad de empresa.",
+      "El principio de legalidad, la jerarquía normativa, la publicidad de las normas, la irretroactividad de las disposiciones sancionadoras no favorables y restrictivas de derechos, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad.",
+      "Solo el derecho de petición."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 9.3 CE garantiza, entre otros principios, la legalidad, la jerarquía normativa, la publicidad de las normas, la seguridad jurídica y la interdicción de la arbitrariedad.",
+    "fuente": {
+      "texto": "Constitución Española, art. 9.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 8002,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 1.1 del Código Civil, ¿cuáles son las fuentes del ordenamiento jurídico español?",
+    "opciones": [
+      "La jurisprudencia, la doctrina y la equidad.",
+      "Los reglamentos, los contratos y la voluntad de las partes.",
+      "La Constitución y los tratados, exclusivamente.",
+      "La ley, la costumbre y los principios generales del Derecho."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 1.1 del Código Civil establece que las fuentes del ordenamiento jurídico español son la ley, la costumbre y los principios generales del Derecho.",
+    "fuente": {
+      "texto": "Código Civil, art. 1.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763"
+    }
+  },
+  {
+    "id": 8003,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 86.1 de la Constitución, el Gobierno puede dictar decretos-leyes:",
+    "opciones": [
+      "Solo en caso de extraordinaria y urgente necesidad, sin afectar al ordenamiento de las instituciones básicas, los derechos, deberes y libertades de los ciudadanos regulados en el Título I, ni al régimen electoral.",
+      "En cualquier momento, sin límites.",
+      "Solo en tiempo de guerra.",
+      "Para regular los derechos fundamentales de forma general."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 86.1 CE permite los decretos-leyes solo en caso de extraordinaria y urgente necesidad, y no pueden afectar a las instituciones básicas, a los derechos del Título I ni al régimen electoral.",
+    "fuente": {
+      "texto": "Constitución Española, art. 86.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+    }
+  },
+  {
+    "id": 8004,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 4 de la Ley 39/2015, ¿quién es el interesado en un procedimiento?",
+    "opciones": [
+      "Los funcionarios que tramitan el expediente.",
+      "Las personas físicas o jurídicas que promueven el procedimiento como titulares de derechos o intereses legítimos, y los que pueden resultar afectados.",
+      "Solo las empresas que contratan con la Administración.",
+      "Los diputados que piden información."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 4 de la Ley 39/2015 define al interesado como quien promueve el procedimiento como titular de derechos o intereses legítimos, y quienes pueden resultar afectados por la resolución.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8005,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 21.2 de la Ley 39/2015, el plazo máximo para notificar la resolución expresa:",
+    "opciones": [
+      "Es siempre de un año.",
+      "Es siempre de dos años.",
+      "Lo fija la norma reguladora del procedimiento y no puede exceder de seis meses, salvo ley o Derecho de la Unión Europea que establezca uno mayor.",
+      "No puede fijarse nunca."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 21.2 de la Ley 39/2015 remite al plazo que fije la norma reguladora, que no puede exceder de seis meses salvo que una ley o el Derecho de la Unión establezca uno mayor.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 21.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8006,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 21.3 de la Ley 39/2015, cuando las normas reguladoras no fijen el plazo máximo, este será de:",
+    "opciones": [
+      "Un mes.",
+      "Seis meses.",
+      "Doce meses.",
+      "Tres meses."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 21.3 de la Ley 39/2015 fija tres meses como plazo subsidiario cuando la norma reguladora no lo establece.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 21.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8007,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 24.1 de la Ley 39/2015, en los procedimientos iniciados a solicitud del interesado, el vencimiento del plazo máximo sin resolución expresa:",
+    "opciones": [
+      "Legitima al interesado para entenderla estimada por silencio administrativo, salvo excepciones que establezca una norma con rango de ley o de Derecho de la Unión Europea.",
+      "Se entiende desestimada siempre.",
+      "Obliga a archivar el expediente.",
+      "Suspende el procedimiento hasta que lo decida el juez."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 24.1 de la Ley 39/2015 establece el silencio administrativo positivo en los procedimientos iniciados a solicitud del interesado, salvo excepciones legales.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 24.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8008,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 47.1.a) de la Ley 39/2015, son nulos de pleno derecho los actos que:",
+    "opciones": [
+      "Tengan un defecto de forma leve.",
+      "Lesionen los derechos y libertades susceptibles de amparo constitucional.",
+      "Se dicten fuera de plazo.",
+      "No estén motivados en su totalidad."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 47.1.a) de la Ley 39/2015 declara nulos de pleno derecho los actos que lesionen derechos y libertades susceptibles de amparo constitucional.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 47.1.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8009,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 47.1.b) de la Ley 39/2015, son nulos de pleno derecho los actos dictados por:",
+    "opciones": [
+      "Un órgano con un error de forma en la notificación.",
+      "Cualquier órgano que no sea el Consejo de Ministros.",
+      "Un órgano manifiestamente incompetente por razón de la materia o del territorio.",
+      "Un órgano superior al que tenía competencia."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 47.1.b) de la Ley 39/2015 declara nulos de pleno derecho los actos dictados por órgano manifiestamente incompetente por razón de la materia o del territorio.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 47.1.b)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8010,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 48 de la Ley 39/2015, los actos administrativos que incurran en infracción del ordenamiento jurídico, incluso desviación de poder, son:",
+    "opciones": [
+      "Nulos de pleno derecho.",
+      "Inexistentes.",
+      "Válidos en todo caso.",
+      "Anulables."
+    ],
+    "correcta": 3,
+    "explicacion": "Los actos con infracción del ordenamiento jurídico, incluida la desviación de poder, son anulables (art. 48.1 Ley 39/2015). Son nulos los del artículo 47.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 48.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8011,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 68.1 de la Ley 39/2015, si la solicitud de iniciación no reúne los requisitos, la Administración requiere al interesado para subsanar en un plazo de:",
+    "opciones": [
+      "Diez días.",
+      "Cinco días.",
+      "Quince días.",
+      "Un mes."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 68.1 de la Ley 39/2015 concede diez días para subsanar la solicitud, con el apercibimiento de tenerle por desistido.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 68.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8012,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 73.1 de la Ley 39/2015, los trámites que deban cumplimentar los interesados se realizarán en un plazo de:",
+    "opciones": [
+      "Un mes.",
+      "Diez días a partir del siguiente al de la notificación del acto, salvo que la norma fije otro plazo.",
+      "Tres meses.",
+      "Veinte días hábiles."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 73.1 de la Ley 39/2015 fija diez días desde el siguiente a la notificación, salvo que la norma establezca otro.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 73.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8013,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 53.1.a) de la Ley 39/2015, los interesados tienen derecho a:",
+    "opciones": [
+      "Decidir la resolución del procedimiento.",
+      "Ser nombrados instructores del expediente.",
+      "Conocer, en cualquier momento, el estado de la tramitación de los procedimientos en los que tengan la condición de interesados.",
+      "No ser notificados de ningún acto."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 53.1.a) de la Ley 39/2015 reconoce el derecho a conocer en cualquier momento el estado de la tramitación.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 53.1.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8014,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 82 de la Ley 39/2015, el trámite de audiencia se pone de manifiesto a los interesados:",
+    "opciones": [
+      "Antes de la apertura del procedimiento.",
+      "Después de notificar la resolución.",
+      "Solo si el interesado lo pide por escrito en el primer día.",
+      "Inmediatamente antes de redactar la propuesta de resolución."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 82 de la Ley 39/2015 sitúa el trámite de audiencia inmediatamente antes de redactar la propuesta de resolución.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 82",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8015,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 112.1 de la Ley 39/2015, contra las resoluciones y los actos de trámite que deciden directa o indirectamente el fondo del asunto:",
+    "opciones": [
+      "Cabe recurso, en los términos de la ley, porque determinan la imposibilidad de continuar el procedimiento o producen indefensión o perjuicio irreparable.",
+      "No cabe recurso alguno.",
+      "Solo cabe recurso ante el Defensor del Pueblo.",
+      "Solo cabe recurso ante el Tribunal Constitucional."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 112.1 de la Ley 39/2015 permite recurrir los actos de trámite que decidan el fondo, impidan continuar el procedimiento, causen indefensión o perjuicio irreparable.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 112.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8016,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 123.1 de la Ley 39/2015, los actos que ponen fin a la vía administrativa pueden recurrirse:",
+    "opciones": [
+      "Solo ante el Tribunal Supremo.",
+      "Potestativamente en reposición ante el mismo órgano que los dictó, o impugnarse directamente ante la jurisdicción contencioso-administrativa.",
+      "Solo mediante recurso extraordinario de revisión.",
+      "No son recurribles."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 123.1 de la Ley 39/2015 permite el recurso potestativo de reposición o la impugnación directa ante la jurisdicción contencioso-administrativa.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 123.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8017,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 125.1 de la Ley 39/2015, el recurso extraordinario de revisión puede interponerse contra:",
+    "opciones": [
+      "Los actos no firmes en vía administrativa.",
+      "Los reglamentos de la Administración local.",
+      "Los actos firmes en vía administrativa, cuando concurra alguna de las causas legales (por ejemplo, error de hecho).",
+      "Las sentencias del Tribunal Supremo."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 125.1 de la Ley 39/2015 permite el recurso extraordinario de revisión contra actos firmes, por causas como el error de hecho que resulte de los propios documentos del expediente.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 125.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8018,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 116 de la Ley 39/2015, es causa de inadmisión de un recurso:",
+    "opciones": [
+      "Que el recurrente sea mayor de edad.",
+      "Que el recurso se presente en papel.",
+      "Que el acto recurrido sea favorable al recurrente.",
+      "Ser incompetente el órgano administrativo cuando el competente pertenece a otra Administración pública."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 116.a) de la Ley 39/2015 incluye entre las causas de inadmisión la incompetencia del órgano cuando el competente pertenece a otra Administración.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 116.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8019,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 129.1 de la Ley 39/2015, en la iniciativa legislativa y la potestad reglamentaria las Administraciones deben actuar, entre otros, de acuerdo con los principios de:",
+    "opciones": [
+      "Necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia.",
+      "Arbitrariedad, discrecionalidad y urgencia.",
+      "Secreto, reserva y exclusividad.",
+      "Lucro, concurrencia y mercado."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 129.1 de la Ley 39/2015 enumera los principios de buena regulación: necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 129.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8020,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 30.1 de la Ley 39/2015, cuando los plazos se señalen por horas, se entiende que estas son:",
+    "opciones": [
+      "Naturales.",
+      "Hábiles.",
+      "Festivas.",
+      "Ordinarias."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 30.1 de la Ley 39/2015 dice que, salvo otro cómputo legal, las horas de los plazos son hábiles.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 30.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8021,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según la Ley 39/2015, ¿qué es la tramitación de urgencia?",
+    "opciones": [
+      "Una tramitación que no admite recursos.",
+      "Una tramitación en la que se omiten todos los trámites de audiencia.",
+      "Una tramitación que permite reducir a la mitad los plazos del procedimiento.",
+      "Una tramitación exclusiva de los procedimientos sancionadores."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 33 de la Ley 39/2015 permite declarar la tramitación de urgencia, que reduce a la mitad los plazos del procedimiento.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 33",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8022,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 28.2 de la Ley 39/2015, los interesados tienen derecho a no aportar:",
+    "opciones": [
+      "Su documento de identidad.",
+      "Ningún documento en ningún procedimiento.",
+      "Los documentos que pidan los órganos judiciales.",
+      "Documentos que ya estén en poder de las Administraciones públicas, o que hayan sido elaborados por ellas."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 28.2 de la Ley 39/2015 reconoce el derecho a no aportar documentos que ya estén en poder de la Administración o que haya elaborado ella.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 28.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8023,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 1 de la Ley 39/2015, ¿qué regula esta ley?",
+    "opciones": [
+      "El procedimiento administrativo común a todas las Administraciones públicas y el régimen de sus actos.",
+      "Solo el régimen de los funcionarios públicos.",
+      "Solo las relaciones con la Unión Europea.",
+      "Solo la responsabilidad patrimonial."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 1 de la Ley 39/2015 establece el objeto: el procedimiento administrativo común a todas las Administraciones, y el régimen de los actos administrativos.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8024,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según la Ley 39/2015, ¿cuál es el procedimiento para revocar actos y rectificar errores?",
+    "opciones": [
+      "Solo puede hacerse por el juez.",
+      "Está regulado en el artículo 109, que permite revocar actos y rectificar errores materiales, de hecho o aritméticos.",
+      "No existe en la ley.",
+      "Solo puede hacerlo el Consejo de Ministros."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 109 de la Ley 39/2015 regula la revocación de actos y la rectificación de errores materiales, de hecho o aritméticos.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 109",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8025,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 32.1 de la Ley 40/2015, los particulares tienen derecho a ser indemnizados por las Administraciones públicas de toda lesión que sufran en sus bienes y derechos, siempre que:",
+    "opciones": [
+      "La lesión la cause otro particular.",
+      "La lesión esté prevista en un contrato privado.",
+      "La lesión sea consecuencia del funcionamiento normal o anormal de los servicios públicos.",
+      "La lesión sea leve y no supere el salario mínimo."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 32.1 de la Ley 40/2015 reconoce la responsabilidad patrimonial por el funcionamiento normal o anormal de los servicios públicos.",
+    "fuente": {
+      "texto": "Ley 40/2015, art. 32.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+    }
+  },
+  {
+    "id": 8026,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 34.1 de la Ley 40/2015, solo son indemnizables los daños que el particular:",
+    "opciones": [
+      "Tenga el deber jurídico de soportar.",
+      "Haya causado él mismo.",
+      "Haya asegurado previamente.",
+      "No tenga el deber jurídico de soportar de acuerdo con la ley."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 34.1 de la Ley 40/2015 solo considera indemnizables las lesiones que el particular no tenga el deber jurídico de soportar.",
+    "fuente": {
+      "texto": "Ley 40/2015, art. 34.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+    }
+  },
+  {
+    "id": 8027,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 34.1 de la Ley 39/2015, los actos administrativos se producen:",
+    "opciones": [
+      "Por el órgano competente, ajustándose a los requisitos y al procedimiento establecido.",
+      "Por cualquier empleado público, sin requisitos.",
+      "Por el interesado, que decide su contenido.",
+      "Por el Defensor del Pueblo."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 34.1 de la Ley 39/2015 señala que los actos se producen por el órgano competente y de acuerdo con los requisitos y el procedimiento establecidos.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 34.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8028,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según la Ley 39/2015, ¿cómo puede iniciarse un procedimiento administrativo?",
+    "opciones": [
+      "Solo por orden judicial.",
+      "De oficio o a solicitud del interesado.",
+      "Solo mediante denuncia pública en prensa.",
+      "Solo por acuerdo del Consejo de Ministros."
+    ],
+    "correcta": 1,
+    "explicacion": "La Ley 39/2015 prevé la iniciación de oficio (art. 58 a 62) y la iniciación a solicitud del interesado (art. 66).",
+    "fuente": {
+      "texto": "Ley 39/2015, arts. 58 y 66",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8029,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según la Ley 39/2015, ¿qué se entiende por notificación infructuosa?",
+    "opciones": [
+      "Una notificación que se ha entregado correctamente.",
+      "Una notificación hecha por el Boletín Oficial del Estado sin intento previo.",
+      "La que no ha podido practicarse por causas no imputables al interesado, según el artículo 44.",
+      "Una notificación que el interesado recurre."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 44 de la Ley 39/2015 regula la notificación infructuosa, es decir, la que no puede practicarse por causas no imputables al interesado.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 44",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8030,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según la Ley 39/2015, ¿qué es el desistimiento por la Administración?",
+    "opciones": [
+      "Renunciar a la potestad de sancionar.",
+      "Un recurso contra los reglamentos.",
+      "La revocación de una ley.",
+      "Un tipo de terminación del procedimiento regulado en el artículo 93."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 93 de la Ley 39/2015 regula el desistimiento por la Administración, como forma de terminación del procedimiento.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 93",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8031,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según la Ley 39/2015, ¿cuál es la regla general sobre la publicidad de las normas?",
+    "opciones": [
+      "Las normas deben publicarse en el diario oficial correspondiente para su entrada en vigor, según el artículo 131.",
+      "Las normas se publican solo si el Gobierno lo decide.",
+      "No es obligatorio publicar las normas.",
+      "Basta con comunicarlas a un funcionario."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 131 de la Ley 39/2015 regula la publicidad de las normas, que deben publicarse en el diario oficial correspondiente.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 131",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8032,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según la Ley 39/2015, la revisión de oficio de actos nulos se regula en:",
+    "opciones": [
+      "El artículo 33.",
+      "El artículo 106.",
+      "El artículo 82.",
+      "El artículo 129."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 106 de la Ley 39/2015 regula la revisión de disposiciones y actos nulos.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 106",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8033,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según la Ley 39/2015, la declaración de lesividad se refiere a:",
+    "opciones": [
+      "Actos nulos de pleno derecho.",
+      "Las normas de rango legal.",
+      "Actos anulables que la Administración quiere anular, regulada en el artículo 107.",
+      "Los trámites de audiencia."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 107 de la Ley 39/2015 regula la declaración de lesividad de actos anulables, para poder anularlos.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 107",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8034,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según la Ley 39/2015, el desistimiento y la renuncia por los interesados están regulados en:",
+    "opciones": [
+      "El artículo 129.",
+      "El artículo 9.",
+      "El artículo 25.",
+      "El artículo 94."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 94 de la Ley 39/2015 regula el desistimiento y la renuncia por los interesados.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 94",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8035,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según la Ley 39/2015, ¿qué es la inderogabilidad singular de las disposiciones reglamentarias?",
+    "opciones": [
+      "Las disposiciones generales no pueden vulnerarse en un acto singular, según el artículo 37.",
+      "Un reglamento puede dejar de aplicarse a un caso concreto por decisión administrativa.",
+      "Solo las leyes orgánicas son inderogables.",
+      "Los reglamentos pueden modificarse por simple acto individual."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 37 de la Ley 39/2015 establece que las disposiciones reglamentarias no pueden vulnerarse en actos singulares.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 37",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8036,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 13 de la Ley 39/2015, ¿cuál de estos derechos tienen las personas en sus relaciones con las Administraciones públicas?",
+    "opciones": [
+      "Derecho a no ser notificadas nunca.",
+      "Derecho a ser asistidas en el uso de medios electrónicos.",
+      "Derecho a decidir la resolución del procedimiento.",
+      "Derecho a ser nombradas instructoras del expediente."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 13 de la Ley 39/2015 recoge los derechos de las personas en sus relaciones con las Administraciones, entre ellos el derecho a ser asistidas en el uso de medios electrónicos (art. 12 y 13).",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 68.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8037,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según la Ley 39/2015, ¿qué es la terminación convencional del procedimiento?",
+    "opciones": [
+      "Terminar el procedimiento por sorteo.",
+      "Terminar el procedimiento sin resolución por simple paso del tiempo.",
+      "Terminar el procedimiento por pacto o convenio, según el artículo 86.",
+      "Terminar el procedimiento por decisión del Defensor del Pueblo."
+    ],
+    "correcta": 2,
+    "explicacion": "El artículo 86 de la Ley 39/2015 regula la terminación convencional, es decir, por pacto o convenio.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 86",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8038,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según la Ley 39/2015, el trámite de información pública se regula en:",
+    "opciones": [
+      "El artículo 2.",
+      "El artículo 30.",
+      "El artículo 47.",
+      "El artículo 83."
+    ],
+    "correcta": 3,
+    "explicacion": "El artículo 83 de la Ley 39/2015 regula el trámite de información pública.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 83",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8039,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según la Ley 39/2015, ¿qué es la iniciación de oficio?",
+    "opciones": [
+      "Cuando la Administración inicia el procedimiento por propia iniciativa, por orden superior, por petición razonada de otros órganos o por denuncia.",
+      "Solo cuando el interesado lo pide por escrito.",
+      "Solo en los procedimientos sancionadores.",
+      "Solo cuando lo ordena un juez."
+    ],
+    "correcta": 0,
+    "explicacion": "Los artículos 58 a 62 de la Ley 39/2015 regulan la iniciación de oficio por propia iniciativa, orden superior, petición razonada o denuncia.",
+    "fuente": {
+      "texto": "Ley 39/2015, arts. 58 a 62",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  },
+  {
+    "id": 8040,
+    "bloque": "III. Derecho administrativo general",
+    "pregunta": "Según el artículo 15 de la Ley 39/2015, ¿cuál es la lengua de los procedimientos?",
+    "opciones": [
+      "El inglés.",
+      "El castellano, sin perjuicio de la lengua cooficial de la Comunidad Autónoma.",
+      "La lengua que elija el funcionario.",
+      "La lengua del domicilio del interesado."
+    ],
+    "correcta": 1,
+    "explicacion": "El artículo 15 de la Ley 39/2015 establece que la lengua de los procedimientos es el castellano, sin perjuicio de la lengua cooficial que corresponda.",
+    "fuente": {
+      "texto": "Ley 39/2015, art. 28",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+    }
+  }
+]
