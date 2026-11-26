@@ -171,6 +171,7 @@ export default function App() {
   };
   const allQuestions = getQuestionsBank();
   const isAdifPuesto = convocatoria === 'adif' || convocatoria === 'adif-mando';
+  const isAdminEstado = convocatoria === 'admin-estado';
   const [selectedBlock, setSelectedBlock] = useState('Todos');
 
   // Estados del Test
@@ -964,12 +965,19 @@ export default function App() {
       return;
     }
 
-    const testLength = isOfficial ? (convocatoria === 'logirail' ? 20 : isAdifPuesto ? 30 : 60) : TEST_LENGTH;
-    const duration = isOfficial ? 90 * 60 : TEST_DURATION_SECONDS;
+    const testLength = isOfficial ? (isAdminEstado ? 70 : convocatoria === 'logirail' ? 20 : isAdifPuesto ? 30 : 60) : TEST_LENGTH;
+    const duration = isOfficial ? (isAdminEstado ? 100 * 60 : 90 * 60) : TEST_DURATION_SECONDS;
 
     const questionsToPick = Math.min(filteredQuestions.length, testLength);
-    const shuffled = shuffleArray(filteredQuestions);
-    let selected = shuffled.slice(0, questionsToPick);
+    let selected;
+    if (isOfficial && isAdminEstado) {
+      // Formato del examen: 40 preguntas de los bloques I a V y 30 de ofimática (bloque VI)
+      const ofimatica = shuffleArray(filteredQuestions.filter(q => q.bloque.startsWith('VI.')));
+      const resto = shuffleArray(filteredQuestions.filter(q => !q.bloque.startsWith('VI.')));
+      selected = shuffleArray([...resto.slice(0, 40), ...ofimatica.slice(0, 30)]);
+    } else {
+      selected = shuffleArray(filteredQuestions).slice(0, questionsToPick);
+    }
     
     selected = selected.map(q => {
       let opcionesMezcladas = q.opciones.map((texto, index) => ({ texto, esCorrecta: index === q.correcta }));
@@ -996,7 +1004,7 @@ export default function App() {
   const startOfficialTest = () => {
     if (!hasAccess) { setCurrentView('paywall'); return; }
     updateStreak();
-    const minQ = convocatoria === 'logirail' ? 20 : isAdifPuesto ? 30 : 60;
+    const minQ = isAdminEstado ? 70 : convocatoria === 'logirail' ? 20 : isAdifPuesto ? 30 : 60;
     if (!allQuestions || allQuestions.length < minQ) { showAlert('Banco insuficiente', `Se necesitan al menos ${minQ} preguntas para el simulacro.`, 'error'); return; }
     prepareAndStartTest(allQuestions, 'official');
   };
