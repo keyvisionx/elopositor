@@ -127,7 +127,7 @@ export const MenuView = ({
             </motion.button>
 
             <span style={{ fontFamily: "'Sora', system-ui", fontWeight: 800, fontSize: '1.15rem', color: 'white', textAlign: 'center', flex: 1, letterSpacing: '-0.01em' }}>
-              {convocatoria === 'logirail' ? '🚃 LogiRAIL' : convocatoria === 'adif' ? '🚉 ADIF (Común)' : convocatoria === 'adif-mando' ? '🚉 ADIF Mando' : convocatoria === 'admin-estado' ? '🏛️ Administrativo del Estado' : '🚂 Renfe'}
+              {convocatoria === 'logirail' ? '🚃 LogiRAIL' : convocatoria === 'adif' ? '🚉 ADIF (Común)' : convocatoria === 'adif-mando' ? '🚉 ADIF Mando' : convocatoria === 'admin-estado' ? '🏛️ Administrativo del Estado' : convocatoria === 'sanidad-cataluna-tcae' ? '🏥 TCAE · Cataluña (ICS)' : '🚂 Renfe'}
             </span>
 
             <motion.button whileTap={{ scale: 0.85 }} onClick={handleLogout} title="Cerrar sesión"

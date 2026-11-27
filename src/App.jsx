@@ -53,9 +53,11 @@ import preguntasLogirail from './preguntas_logirail.json';
 import preguntasAdif from './preguntas_adif.json';
 import preguntasAdifMando from './preguntas_adif_mando.json';
 import preguntasAdminEstado from './preguntas_administrativo_estado.json';
+import preguntasIcsTcae from './preguntas_ics_tcae.json';
 import preguntasPsicotecnicos from './psicotecnicos.json';
 import ConvocatoriaSelector from '../shared/ConvocatoriaSelector';
 import AdifSelector from '../shared/AdifSelector';
+import { PUESTOS_SANIDAD } from '../shared/puestosSanidad';
 import { globalStyles } from '../shared/constants-styles';
 import { TEST_LENGTH, TEST_DURATION_SECONDS, RENFE_EXAM_DATE, formatTime } from '../shared/constants';
 import { shuffleArray, formatDate, calculateBlockStats } from '../shared/utils/testHelpers';
@@ -165,6 +167,7 @@ export default function App() {
       'adif': preguntasAdif,
       'adif-mando': preguntasAdifMando,
       'admin-estado': preguntasAdminEstado,
+      'sanidad-cataluna-tcae': preguntasIcsTcae,
     };
     const bank = banks[convocatoria] || allQuestionsData;
     return Array.isArray(bank) ? bank : [];
@@ -297,6 +300,7 @@ export default function App() {
       'adif': preguntasAdif,
       'adif-mando': preguntasAdifMando,
       'admin-estado': preguntasAdminEstado,
+      'sanidad-cataluna-tcae': preguntasIcsTcae,
     };
     const bank = banks[convId] || allQuestionsData;
     const questionsCount = (Array.isArray(bank) && bank.length > 0) ? bank.length : 100;
@@ -975,10 +979,12 @@ export default function App() {
     const isOfficial = mode === 'official';
     const isReview = mode === 'failed';
     const isFavorites = mode === 'favorites';
+    const isDoubts = mode === 'doubts';
     const isLevel = mode === 'level';
 
+    // Las listas guardadas (falladas, favoritas, dudosas) no se filtran por tema
     let filteredQuestions = sourceQuestions;
-    if (!isReview && !isOfficial && !isFavorites && !isLevel && selectedBlock !== 'Todos') {
+    if (!isReview && !isOfficial && !isFavorites && !isDoubts && !isLevel && selectedBlock !== 'Todos') {
       filteredQuestions = sourceQuestions.filter(q => q.bloque === selectedBlock);
     }
 
@@ -1585,7 +1591,7 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
     onStartRandom={() => { if (allQuestions?.length) { updateStreak(); prepareAndStartTest(allQuestions, 'random'); } }}
   />}
   user={user}
-  onSelect={(id) => { if (id === 'adif') { setCurrentView('adif-selector'); } else { setConvocatoria(id); initializeGameLevels(id); setCurrentView('menu'); } }}
+  onSelect={(id) => { if (id === 'adif') { setCurrentView('adif-selector'); } else if (id === 'sanidad') { setCurrentView('sanidad-selector'); } else { setConvocatoria(id); initializeGameLevels(id); setCurrentView('menu'); } }}
   onGoToProfile={() => setCurrentView('profile')} nombre={userProfileData?.nombre} onGoToQuiz={() => setCurrentView(convocatoria ? 'level' : 'level-selector')}
   onLogout={handleLogout}
   isPremium={hasAccess}
@@ -1700,6 +1706,26 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
             </motion.div>
           )}
         </AnimatePresence>
+      </>
+    );
+  }
+
+  if (currentView === 'sanidad-selector') {
+    return (
+      <>
+        <style>{globalStyles}</style>
+        <AdifSelector
+          user={user}
+          puestos={PUESTOS_SANIDAD}
+          marca="Sanidad"
+          emojiMarca="🏥"
+          onSelect={(puestoId) => { const convId = `sanidad-${puestoId}`; setConvocatoria(convId); initializeGameLevels(convId); setCurrentView('menu'); }}
+          onBack={() => setCurrentView('selector')}
+          onGoToProfile={() => setCurrentView('profile')}
+          onLogout={handleLogout}
+          nombre={userProfileData?.nombre}
+          isPremium={hasAccess}
+        />
       </>
     );
   }

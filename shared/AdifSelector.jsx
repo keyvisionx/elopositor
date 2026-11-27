@@ -99,7 +99,7 @@ const itemVariants = {
   visible: { opacity: 1, y: 0, transition: { duration: 0.4, ease: "easeOut" } }
 };
 
-export default function AdifSelector({ onSelect, onBack, user, onGoToProfile, onLogout, nombre, isPremium }) {
+export default function AdifSelector({ onSelect, onBack, user, onGoToProfile, onLogout, nombre, isPremium, puestos = PUESTOS_ADIF, marca = 'Adif', emojiMarca = '🚉' }) {
   const [hovered, setHovered] = useState(null);
 
   const STYLES = `
@@ -159,7 +159,7 @@ export default function AdifSelector({ onSelect, onBack, user, onGoToProfile, on
             <ChevronLeft size={18} />
           </motion.button>
           <span style={{ fontFamily: "'Sora', system-ui", fontWeight: 800, fontSize: '1rem', color: 'white', letterSpacing: '-0.02em' }}>
-            Adif<span style={{ color: '#FFB300' }}>.</span>
+            {marca}<span style={{ color: '#FFB300' }}>.</span>
           </span>
         </div>
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
@@ -200,7 +200,7 @@ export default function AdifSelector({ onSelect, onBack, user, onGoToProfile, on
           fontSize: '0.78rem', fontWeight: 700, color: '#2dd4bf',
           letterSpacing: '0.06em', textTransform: 'uppercase', marginBottom: '1rem',
         }}>
-          🚉 Adif · {firstName}
+          {emojiMarca} {marca} · {firstName}
         </div>
         <h1 style={{
           fontFamily: "'Sora', system-ui",
@@ -223,7 +223,7 @@ export default function AdifSelector({ onSelect, onBack, user, onGoToProfile, on
         initial="hidden"
         animate="visible"
       >
-        {PUESTOS_ADIF.map((c) => {
+        {puestos.map((c) => {
           const isActive = c.estado === 'active';
           return (
             <motion.div
@@ -288,7 +288,7 @@ export default function AdifSelector({ onSelect, onBack, user, onGoToProfile, on
         initial="hidden"
         animate="visible"
       >
-        {PUESTOS_ADIF.map((c) => {
+        {puestos.map((c) => {
           const isActive = c.estado === 'active';
           return (
             <motion.div
