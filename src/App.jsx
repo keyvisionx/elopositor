@@ -239,6 +239,28 @@ export default function App() {
 
   const availableBlocks = React.useMemo(() => ['Todos', ...new Set(allQuestions.map(q => q.bloque))].filter(Boolean).sort(), [allQuestions]);
 
+  // Estadísticas por convocatoria: cada banco tiene IDs y bloques propios (no se solapan).
+  // Los tests nuevos guardan `convocatoria`; los antiguos se asignan por sus bloques.
+  const scopedStats = React.useMemo(() => {
+    const bankIds = new Set(allQuestions.map(q => q.id));
+    const bankBlocks = new Set(allQuestions.map(q => q.bloque));
+    const belongs = (rec) => {
+      if (rec.convocatoria) return rec.convocatoria === convocatoria;
+      const keys = Object.keys(rec.blockStats || {});
+      return keys.length > 0 && keys.every(k => bankBlocks.has(k));
+    };
+    return {
+      history: testHistory.filter(belongs),
+      failed: failedQuestions.filter(id => bankIds.has(id)),
+      favorites: favoriteQuestions.filter(id => bankIds.has(id)),
+      doubts: doubtQuestions.filter(id => bankIds.has(id)),
+    };
+  }, [testHistory, failedQuestions, favoriteQuestions, doubtQuestions, allQuestions, convocatoria]);
+  const scopedHistory = scopedStats.history;
+  const scopedFailed = scopedStats.failed;
+  const scopedFavorites = scopedStats.favorites;
+  const scopedDoubts = scopedStats.doubts;
+
   // ==================== SISTEMA DE MODALES ====================
   const [modal, setModal] = React.useState(null);
   const modalRef = React.useRef(null);
@@ -1230,7 +1252,8 @@ export default function App() {
       percentage: percentage,
       type: testTypeLabel,
       timeSpent: timeSpent,
-      blockStats: blockStats 
+      blockStats: blockStats,
+      convocatoria: convocatoria || null
     };
 
     if (user) {
@@ -1553,7 +1576,7 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
       
 <ConvocatoriaSelector
   planCard={<StudyPlanCard
-    testHistory={testHistory}
+    testHistory={scopedHistory}
     failedCount={failedQuestions.length}
     dueCount={dueFailedIds(failedQuestions, failedReview).length}
     userProfileData={userProfileData}
@@ -1780,7 +1803,7 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
           totalLevels={gameLevels.length}
           completedLevels={completedGameLevels}
           userLevel={userGameLevel}
-          testHistory={testHistory}
+          testHistory={scopedHistory}
           setCurrentView={setCurrentView}
           startLevel={startLevelTest}
           onGoBack={() => {
@@ -1807,10 +1830,10 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
       <MenuView
         globalStyles={globalStyles}
         modal={modal}
-        testHistory={testHistory}
-        failedQuestions={failedQuestions}
-        favoriteQuestions={favoriteQuestions}
-        doubtQuestions={doubtQuestions}
+        testHistory={scopedHistory}
+        failedQuestions={scopedFailed}
+        favoriteQuestions={scopedFavorites}
+        doubtQuestions={scopedDoubts}
         allQuestions={allQuestions}
         selectedBlock={selectedBlock}
         setSelectedBlock={setSelectedBlock}
@@ -1942,12 +1965,12 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
         user={user}
         userProfileData={userProfileData}
         isPremium={isPremium} premiumEnabled={PREMIUM_ENABLED}
-        testHistory={testHistory}
-        failedQuestions={failedQuestions}
-        favoriteQuestions={favoriteQuestions}
-        doubtQuestions={doubtQuestions}
+        testHistory={scopedHistory}
+        failedQuestions={scopedFailed}
+        favoriteQuestions={scopedFavorites}
+        doubtQuestions={scopedDoubts}
         allQuestions={allQuestions}
-        blockStats={calculateBlockStats(testHistory, availableBlocks)}
+        blockStats={calculateBlockStats(scopedHistory, availableBlocks)}
         availableBlocks={availableBlocks}
         newPassword={newPassword}
         setNewPassword={setNewPassword}
@@ -1979,7 +2002,7 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
         showSearch={showSearch}
         setShowSearch={setShowSearch}
         globalStyles={globalStyles}
-        testHistory={testHistory}
+        testHistory={scopedHistory}
         setCurrentView={setCurrentView}
         modal={modal}
       />
@@ -1992,7 +2015,7 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
       <ProgressionView
         globalStyles={globalStyles}
         userProgressData={{ totalXp, unlockedBadges }}
-        testHistory={testHistory}
+        testHistory={scopedHistory}
         currentView={currentView}
         showSearch={showSearch}
         setShowSearch={setShowSearch}
@@ -2058,8 +2081,8 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
         setShowSearch={setShowSearch}
         currentQuestions={currentQuestions}
         userAnswers={userAnswers}
-        favoriteQuestions={favoriteQuestions}
-        doubtQuestions={doubtQuestions}
+        favoriteQuestions={scopedFavorites}
+        doubtQuestions={scopedDoubts}
         globalStyles={globalStyles}
         toggleDoubt={toggleDoubt}
         toggleFavorite={toggleFavorite}
@@ -2084,8 +2107,8 @@ const hasAdSpace = viewsWithMenu.includes(currentView) && !isPremium && !showSea
           isReviewMode={isReviewMode}
           selectedBlock={selectedBlock}
           isSaving={isSaving}
-          doubtQuestions={doubtQuestions}
-          favoriteQuestions={favoriteQuestions}
+          doubtQuestions={scopedDoubts}
+          favoriteQuestions={scopedFavorites}
           toggleDoubt={toggleDoubt}
           toggleFavorite={toggleFavorite}
           handleOptionClick={handleOptionClick}
